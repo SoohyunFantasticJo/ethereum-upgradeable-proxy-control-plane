@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "_label": "proxy_owner()",
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000e0c92040af6615536cd2e870b0355fb601b865fb"
+    }
+  }
+]

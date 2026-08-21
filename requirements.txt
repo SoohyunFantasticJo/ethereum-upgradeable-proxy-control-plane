@@ -1,0 +1,14 @@
+db-dtypes==1.7.0
+duckdb==1.5.3
+eth-utils==6.0.0
+google-cloud-bigquery-storage==2.39.0
+google-cloud-bigquery==3.41.0
+matplotlib==3.11.0
+numpy==2.4.6
+pandas==3.0.3
+pyarrow==24.0.0
+python-dotenv==1.2.2
+requests==2.34.2
+scipy==1.18.0
+statsmodels==0.14.6
+web3==7.16.0

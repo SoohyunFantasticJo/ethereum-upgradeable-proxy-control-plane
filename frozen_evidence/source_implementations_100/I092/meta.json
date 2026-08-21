@@ -1,0 +1,20 @@
+{
+  "impl_id": "I092",
+  "proxy_address": "0x16631e53c20fd2670027c6d53efe2642929b285c",
+  "impl": "0xaec4a55077cd69e93c27567e40da6755983bb34c",
+  "domain": "Fee_Parameter",
+  "function": "setFeeTarget",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "4c5669549e6d235369bb622ac2b700b9fcb74ecf3c6fae245f124fb36d6e3e3c",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PToken",
+  "source_is_multifile": false,
+  "source_bytes": 115522,
+  "abi_sha256": "a273790806b7a692c8f74812ead6033e5671cc2a889b28f44f51d48914c25a40",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setFeeTarget(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000789e39e46117dfaf50a1b53a98c7ab64750f9ba3"
+}

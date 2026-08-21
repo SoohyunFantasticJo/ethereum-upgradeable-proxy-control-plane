@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "_label": "proxy_owner()",
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000c062024809d24619543df83282cc01586c70d96f"
+    }
+  },
+  {
+    "id": 2,
+    "_label": "admin_slot",
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000fab0b34536d95758c4d8910c769f7fbb94177a94"
+    }
+  }
+]

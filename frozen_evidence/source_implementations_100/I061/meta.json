@@ -1,0 +1,20 @@
+{
+  "impl_id": "I061",
+  "proxy_address": "0xc1edd0fc253cf3ee2165f15886f94f016ea46e26",
+  "impl": "0xfcb32c7c24ec382fff09b4bf421610e18680c551",
+  "domain": "Mint_Burn",
+  "function": "burn",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "8e74d8d41172d55f825efcfd2c382d0d4e0a545eb0b2c214a0ab4482e4f4264f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "Stablecoin",
+  "source_is_multifile": true,
+  "source_bytes": 87235,
+  "abi_sha256": "18ae09aa23b845c0d769724de6a3f280f9e5ea55065f49beb925e0a0b15f68ef",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "burn(uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000003b2495044e0feb738e13db453dfbe1c09de65bdb"
+}

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I028",
+  "proxy_address": "0x5b8d427b43d7757a38c82a35dbaf8aac4bf121f7",
+  "impl": "0xf24207b1a8aa9091bd1f8e8062c49582eeea72b8",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "b64f062f160f0effd0e5b1719a3a1b31a2e14ac3b34582f6a9cb8c3948cd7071",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DepositAddressMaker",
+  "source_is_multifile": true,
+  "source_bytes": 85496,
+  "abi_sha256": "5305d205eb9ff4430d90f896f78fb73ace9fa31542c07c793d1764241d7ecb20",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000389ba913d2da10624b2ac3b01bfb4e471c3ff205"
+}

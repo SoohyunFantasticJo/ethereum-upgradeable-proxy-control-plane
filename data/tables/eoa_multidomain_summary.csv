@@ -1,0 +1,6 @@
+metric,n,pct_of_eoa_pbs
+EOA PBS records total,17599.0,100.0
+n_detectable_domains >= 2,11667.0,66.3
+n_detectable_domains >= 3,8393.0,47.7
+owner_matches_controller=True,8814.0,50.1
+domains>=3 / domains>=2,,71.9

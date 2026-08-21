@@ -1,0 +1,4 @@
+tx_threshold,n_candidates,note,pct_eoa,pct_governance,pct_uups_opaque,median_tx,pct_cr1
+1,310186,activity.parquet only; no controller info,,,,2,
+10,39628,risk_metrics,44.4,20.4,0.0,38,86.5
+100,12988,risk_metrics,45.3,28.5,0.0,475,84.0

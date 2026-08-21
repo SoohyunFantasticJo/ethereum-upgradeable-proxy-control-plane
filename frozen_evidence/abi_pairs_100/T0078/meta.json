@@ -1,0 +1,19 @@
+{
+  "transition_id": "T0078",
+  "proxy_address": "0x028204276f36d6dfa78ad90dadcdc0c747334da9",
+  "proxy_type": "UUPS",
+  "transition_idx": 1,
+  "impl_old": "0x1948645cd9f10162eae7823cd0a7986c61b4b89e",
+  "impl_new": "0xb7e8f6367f342a4d6e714d07a63e8eaea3759541",
+  "pipeline_class_WITHHELD": true,
+  "old_abi_sha256": "3eb44610fa34f8d312f1606b11dbdbe68982ae8f8d3ad1a71846e5c6c4c77afe",
+  "old_abi_source": "local_cache",
+  "old_abi_bytes": 7583,
+  "old_n_functions": 27,
+  "old_n_mutating": 10,
+  "new_abi_sha256": "d8e3380c826fe465fdbb4c39264f108051315b16c44d7a9fd08ac43c0b69228e",
+  "new_abi_source": "local_cache",
+  "new_abi_bytes": 7916,
+  "new_n_functions": 28,
+  "new_n_mutating": 11
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F065",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xf991405e647ec2ad874e6fdf645ddfa8ad9ad227",
+  "impl": "0x77a0e26028b5faa276be774f915cbf942dbba325",
+  "domain": "Mint_Burn",
+  "function": "mintFor",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "a4d910844e277c34b1abfbc9296e632181daef6d6de186654abe64b089ee0ee9",
+  "contract_name": "GarageToken",
+  "abi_sha256": "d35d3f63d7e8f847ac53da5f2a2639321d59114c40703840bd811b36dde0aabe"
+}

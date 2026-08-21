@@ -1,0 +1,16 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_call",
+    "params": [
+      {
+        "to": "0x423d607bd4e213e9b64a54b324ab7f632feec647",
+        "data": "0x8da5cb5b"
+      },
+      "0x187a739"
+    ],
+    "_label": "proxy_owner()",
+    "_at": "2026-08-02T13:06:10.125597+00:00"
+  }
+]

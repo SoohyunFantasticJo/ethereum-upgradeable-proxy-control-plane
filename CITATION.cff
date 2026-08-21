@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying article."
+title: "Replication artifact for Administrative Control-Plane Security in Ethereum Upgradeable Proxies"
+type: software
+version: "11.0.0"
+authors:
+  - family-names: "Jo"
+    given-names: "Soohyun"
+  - family-names: "In"
+    given-names: "Hoh Peter"
+license: "MIT"

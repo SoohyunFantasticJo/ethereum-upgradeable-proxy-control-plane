@@ -1,0 +1,20 @@
+{
+  "impl_id": "I056",
+  "proxy_address": "0xdfb820b95eee42a858f50befbf834d2d24621153",
+  "impl": "0xe60dbd797238a8073042f703e81f0b8bfc8d0314",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "fcab28b160cb675ef18065d8bdb6f8b8f219f488f5e4485bd733ad2317b67a00",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "BMIStaking",
+  "source_is_multifile": true,
+  "source_bytes": 48307,
+  "abi_sha256": "dedbc720cec98e0829303116d1b5f3cae2bf91f2d34f0e4c4e45a14480cc05b9",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000c97773e1df2cc54e51a005dff7cbbb6480ae2767"
+}

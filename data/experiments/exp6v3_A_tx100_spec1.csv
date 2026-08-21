@@ -1,0 +1,5 @@
+variable,odds_ratio,ci_lower,ci_upper,p_value,significant
+log_tx,1.121,1.0676,1.1771,0.0,*
+is_uups,0.432,0.3375,0.5528,0.0,*
+is_beacon,1.3777,0.4725,4.0173,0.5573,
+contract_age_mo,0.9762,0.9673,0.9852,0.0,*

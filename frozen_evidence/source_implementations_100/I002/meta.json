@@ -1,0 +1,20 @@
+{
+  "impl_id": "I002",
+  "proxy_address": "0xf991405e647ec2ad874e6fdf645ddfa8ad9ad227",
+  "impl": "0x77a0e26028b5faa276be774f915cbf942dbba325",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "a4d910844e277c34b1abfbc9296e632181daef6d6de186654abe64b089ee0ee9",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "GarageToken",
+  "source_is_multifile": true,
+  "source_bytes": 125728,
+  "abi_sha256": "d35d3f63d7e8f847ac53da5f2a2639321d59114c40703840bd811b36dde0aabe",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000004472a4b8f2194788dbfc717811392e0aa6b30bf5"
+}

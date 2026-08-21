@@ -1,0 +1,8 @@
+domain,decidable_unique_implementations,same_address,different_address,same_rate,wilson_ci_low,wilson_ci_high,interpretation
+Ownership_Role,179,129,50,0.72067,0.650834,0.781234,exploratory
+Treasury,41,33,8,0.804878,0.659861,0.897657,exploratory
+Pause,39,28,11,0.717949,0.562244,0.834567,exploratory
+Mint_Burn,37,25,12,0.675676,0.514634,0.803669,exploratory
+Fee_Parameter,16,11,5,0.6875,0.444039,0.858356,small_sample_no_comparison
+Oracle,6,5,1,0.833333,0.436491,0.969947,small_sample_no_comparison
+Bridge_Message,4,3,1,0.75,0.300636,0.954414,small_sample_no_comparison

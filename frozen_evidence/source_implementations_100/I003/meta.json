@@ -1,0 +1,20 @@
+{
+  "impl_id": "I003",
+  "proxy_address": "0x1c26f13ebb280e728db29ba0b49f2c8112abc69a",
+  "impl": "0x36e5ff2d09fb76732e3c32b2cda6f7b803cc6ca8",
+  "domain": "Fee_Parameter",
+  "function": "setRate",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "9366e44b45158d12c26c3c0d442b8619b6d0d4af579ecde142e7a33f9c27720f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "MotionCrowdsale",
+  "source_is_multifile": true,
+  "source_bytes": 65012,
+  "abi_sha256": "112158496ed458787158d7d4d68a51955fb01e246e9aaede24761ccbd69b7e78",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setRate(uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000175a6550a85c1854720176ef0cdfcd0b5692f059"
+}

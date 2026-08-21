@@ -1,0 +1,12 @@
+{
+  "fp_id": "F085",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x68592c5c98c4f4a8a4bc6da2121e65da3d1c0917",
+  "impl": "0x4b2bb29d769b0d2150ea65c6286ee421b338c28e",
+  "domain": "Pause",
+  "function": "unpause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "d50659120fb07150a01f7c9b96bb2c48f5d99806db616cc015ffda3369bd7f65",
+  "contract_name": "FiatTokenV2_1_L1_Arbitrum",
+  "abi_sha256": "023c06b4d2ff26ca980895a730468f9e1f15156916fb4651b17f72247d5ab3d5"
+}

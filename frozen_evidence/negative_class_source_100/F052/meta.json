@@ -1,0 +1,12 @@
+{
+  "fp_id": "F052",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xeb99c8c87c5e0c2dcb01e2a1e35aa01f5889f677",
+  "impl": "0x7c82666ce6c2dcfd8458148c98c8b156d6bc0d80",
+  "domain": "Mint_Burn",
+  "function": "setBurnAmount",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "aec7deb5138f84236eea20ccc1834b877b7472e798a12772361420d6a5d3a7a7",
+  "contract_name": "L1OpEURCBridgeAdapter",
+  "abi_sha256": "5b27eeefbf6e001fd82b91c124a0b1055bc19a0ed320bc149d2160a056268e31"
+}

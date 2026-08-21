@@ -1,0 +1,12 @@
+{
+  "fp_id": "F017",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x1aed6e67279c5669b4af8a52e65ea0283b79334c",
+  "impl": "0x5c9ce63077071c0b8790f7a312c8f689e2108945",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "6bc0c86f3f8be591bad8ab478c039c2101f5481821fbe2de90597641c7d4ef9e",
+  "contract_name": "stakingManagerV2",
+  "abi_sha256": "051fa8afeeea0fd0d9f142c0a708f8af4a77a781a25d5e70cf69070b5c928bd1"
+}

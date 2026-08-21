@@ -1,0 +1,12 @@
+{
+  "fp_id": "F080",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x2fb6256b066f4631580fbd25dde42f49dbae674c",
+  "impl": "0x0000cac5cd8e6c712ee5e2e128ade3587268a0a2",
+  "domain": "Pause",
+  "function": "freezeDefaultCreators",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "08f76b8a1e3037d27f64da0ca8e2baab7dadf477ea920a9d5c5319a56a4033da",
+  "contract_name": "RecometERC721",
+  "abi_sha256": "fc6334e826b7521682724c4092be8bbd36a95fb262c3335c8914f068980d39c7"
+}

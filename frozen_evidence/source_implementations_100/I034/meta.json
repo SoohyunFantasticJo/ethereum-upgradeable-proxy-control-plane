@@ -1,0 +1,20 @@
+{
+  "impl_id": "I034",
+  "proxy_address": "0x6c4f65d3e7da3bc1f00194aa81fc00fc4916f229",
+  "impl": "0x4fd7e62edcf34e4f31e99ca0f6af84130947d3d7",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "9c24d0ff6059bf19e23d4b9475f63222ba833afddb5890ddb444b925431aa89f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "BentCVXRewarder",
+  "source_is_multifile": true,
+  "source_bytes": 35849,
+  "abi_sha256": "df5aa8c48ebee4d993026f30bb3817474cd94663c244d7e2e2f64af03c41a99c",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000abb8b277f49de499b902a1e09a2aca727595b544"
+}

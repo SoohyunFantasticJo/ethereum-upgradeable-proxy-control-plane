@@ -1,0 +1,20 @@
+{
+  "impl_id": "I026",
+  "proxy_address": "0x423d607bd4e213e9b64a54b324ab7f632feec647",
+  "impl": "0x4f06a7ed7a5d3de9da4c5c6e23506975cb36dc90",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "1c643d7bc6408ec66ca857ab9b2f2434a82ad1ec43a74d5e9b7160d2b9071275",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "SmartHive",
+  "source_is_multifile": true,
+  "source_bytes": 193389,
+  "abi_sha256": "c4a93ca09c60f074acc94d0b9c925d189195dc3853ac44f466df24fa7f5de2c7",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000007bff45b11b0b652deb69256c2abf87771704dca3"
+}

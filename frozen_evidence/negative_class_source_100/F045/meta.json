@@ -1,0 +1,12 @@
+{
+  "fp_id": "F045",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x16631e53c20fd2670027c6d53efe2642929b285c",
+  "impl": "0xaec4a55077cd69e93c27567e40da6755983bb34c",
+  "domain": "Ownership_Role",
+  "function": "setAdminOperator",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "4c5669549e6d235369bb622ac2b700b9fcb74ecf3c6fae245f124fb36d6e3e3c",
+  "contract_name": "PToken",
+  "abi_sha256": "a273790806b7a692c8f74812ead6033e5671cc2a889b28f44f51d48914c25a40"
+}

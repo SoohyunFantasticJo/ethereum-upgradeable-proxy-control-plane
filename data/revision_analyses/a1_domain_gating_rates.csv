@@ -1,0 +1,8 @@
+domain,evaluated_functions,owner_gated,role_gated,other_modifier,msgsender_check,public_ungated,owner_or_role_rate,owner_or_role_ci,explicitly_gated_rate,public_ungated_rate
+Mint_Burn,273,70,36,4,101,59,0.3883,[33.2–44.7%],0.4029,0.2161
+Ownership_Role,205,199,0,3,1,2,0.9707,[93.8–98.7%],0.9854,0.0098
+Pause,161,75,24,15,5,42,0.6149,[53.8–68.7%],0.7081,0.2609
+Treasury,145,58,8,10,49,20,0.4552,[37.6–53.6%],0.5241,0.1379
+Fee_Parameter,28,19,2,0,2,5,0.75,[56.6–87.3%],0.75,0.1786
+Bridge_Message,21,10,0,0,8,3,0.4762,[28.3–67.6%],0.4762,0.1429
+Oracle,17,6,1,0,1,9,0.4118,[21.6–64.0%],0.4118,0.5294

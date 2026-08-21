@@ -1,0 +1,20 @@
+{
+  "impl_id": "I015",
+  "proxy_address": "0xcc069839654d10ebe29229a9f44bbb0a8056b28d",
+  "impl": "0x75d32e80c32012da98019cb76954fc37fda29576",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "143ca3ee8fc695c7a68f4e043be247d1751764deea3f4ff5427a7eb971757ff5",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PolygonBlockUpdater",
+  "source_is_multifile": true,
+  "source_bytes": 32263,
+  "abi_sha256": "e8b87ae40a267f3a544b6e0d4ff27523718aaf03abbffaa18ea407189cb8ff1f",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000a926f089e07a9fd7a1a9438b1bb801963807a6d7"
+}

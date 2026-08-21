@@ -1,0 +1,420 @@
+{
+  "generated_utc": "2026-08-21T09:01:19.614237+00:00",
+  "random_seed": 42,
+  "metrics": {
+    "PBS = 1 (all PBS-eligible), numerator": {
+      "paper": 27712,
+      "computed": 27712,
+      "paper_ref": "Fig. 5 / Table 11",
+      "match": true
+    },
+    "PBS = 1 (all PBS-eligible), denominator": {
+      "paper": 39699,
+      "computed": 39699,
+      "paper_ref": "Fig. 5 / Table 11",
+      "match": true
+    },
+    "PBS = 1 (>=2 domains), numerator": {
+      "paper": 12396,
+      "computed": 12396,
+      "paper_ref": "Fig. 5 / Table 11",
+      "match": true
+    },
+    "PBS = 1 (>=2 domains), denominator": {
+      "paper": 24383,
+      "computed": 24383,
+      "paper_ref": "Fig. 5 / Table 11",
+      "match": true
+    },
+    "PBS = 1 (>=3 domains), numerator": {
+      "paper": 8684,
+      "computed": 8684,
+      "paper_ref": "Fig. 5 / Table 11",
+      "match": true
+    },
+    "PBS = 1 (>=3 domains), denominator": {
+      "paper": 16654,
+      "computed": 16654,
+      "paper_ref": "Fig. 5 / Table 11",
+      "match": true
+    },
+    "CSW = 1 baseline, numerator": {
+      "paper": 34274,
+      "computed": 34274,
+      "paper_ref": "Table 15",
+      "match": true
+    },
+    "CSW = 1 baseline, denominator": {
+      "paper": 39628,
+      "computed": 39628,
+      "paper_ref": "Table 15",
+      "match": true
+    },
+    "direct-activity-filtered candidates": {
+      "paper": 46811,
+      "computed": 46811,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "implementation-history records": {
+      "paper": 45557,
+      "computed": 45557,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "PBS-eligible records": {
+      "paper": 39699,
+      "computed": 39699,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "controller-pipeline records": {
+      "paper": 39628,
+      "computed": 39628,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "PBS/controller intersection": {
+      "paper": 39626,
+      "computed": 39626,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "observable-controller-attributed": {
+      "paper": 30704,
+      "computed": 30704,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "type-axis-defined MCE records": {
+      "paper": 29677,
+      "computed": 29677,
+      "paper_ref": "Table 2",
+      "match": true
+    },
+    "transition NO_CHANGE": {
+      "paper": 116,
+      "computed": 116,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "transition ADDITION_ONLY": {
+      "paper": 109,
+      "computed": 109,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "transition FUNCTION_REMOVED": {
+      "paper": 80,
+      "computed": 80,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "transition SIGNATURE_CHANGED": {
+      "paper": 39,
+      "computed": 39,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "ABI-assessable transitions": {
+      "paper": 344,
+      "computed": 344,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "representative proxy records": {
+      "paper": 189,
+      "computed": 189,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "decidable address comparisons": {
+      "paper": 180,
+      "computed": 180,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "same address": {
+      "paper": 130,
+      "computed": 130,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "beacon events excluded": {
+      "paper": 12971,
+      "computed": 12971,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "beacon events before": {
+      "paper": 29619,
+      "computed": 29619,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "all-proxy compatibility before count": {
+      "paper": 6385,
+      "computed": 6385,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "all-proxy compatibility after count": {
+      "paper": 6033,
+      "computed": 6033,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "all-proxy compatibility denominator": {
+      "paper": 10745,
+      "computed": 10745,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "all-proxy compatibility before pct": {
+      "paper": 59.42,
+      "computed": 59.42,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "all-proxy compatibility after pct": {
+      "paper": 56.15,
+      "computed": 56.15,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "MCE rank Spearman after alignment": {
+      "paper": 0.9986,
+      "computed": 0.9986,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "onlyOwner agreement numerator": {
+      "paper": 62,
+      "computed": 62,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "onlyOwner agreement denominator": {
+      "paper": 65,
+      "computed": 65,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "unresolved mechanisms/hooks identified": {
+      "paper": 70,
+      "computed": 70,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "new addresses resolved in unresolved sample": {
+      "paper": 0,
+      "computed": 0,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Safe threshold = 1": {
+      "paper": 1008,
+      "computed": 1008,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Safe threshold >= 2": {
+      "paper": 5489,
+      "computed": 5489,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock d = 0": {
+      "paper": 71,
+      "computed": 71,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock 0 < d < 24": {
+      "paper": 347,
+      "computed": 347,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock d = 24": {
+      "paper": 478,
+      "computed": 478,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock 24 < d < 72": {
+      "paper": 243,
+      "computed": 243,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock d = 72": {
+      "paper": 136,
+      "computed": 136,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock 72 < d < 168": {
+      "paper": 5,
+      "computed": 5,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "Timelock d >= 168": {
+      "paper": 143,
+      "computed": 143,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "function-domain records": {
+      "paper": 1098,
+      "computed": 1098,
+      "paper_ref": "Table 10 / Sect. 5.3",
+      "match": true
+    },
+    "function-domain unique implementations": {
+      "paper": 250,
+      "computed": 250,
+      "paper_ref": "Sect. 4.5 / Sect. 5.3",
+      "match": true
+    },
+    "ABI prompt-audit records": {
+      "paper": 100,
+      "computed": 100,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "ABI prompt-audit binary agreement": {
+      "paper": 100,
+      "computed": 100,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "ABI prompt-audit collapsed multiclass agreement": {
+      "paper": 87,
+      "computed": 87,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "owner-positive prompt-audit records": {
+      "paper": 100,
+      "computed": 100,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "owner-positive confirmed-owner judgments": {
+      "paper": 100,
+      "computed": 100,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "pipeline-negative prompt-audit records": {
+      "paper": 100,
+      "computed": 100,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "pipeline-negative owner-gated judgments": {
+      "paper": 11,
+      "computed": 11,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "pipeline-negative role-gated judgments": {
+      "paper": 8,
+      "computed": 8,
+      "paper_ref": "Sect. 4.5.1 / Sect. 5.3",
+      "match": true
+    },
+    "prompt-audit integrity-OK judgments": {
+      "paper": 300,
+      "computed": 300,
+      "paper_ref": "Sect. 4.5.1",
+      "match": true
+    },
+    "EOA multi-domain denominator": {
+      "paper": 11667,
+      "computed": 11667,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "EOA heuristic full-match numerator": {
+      "paper": 8814,
+      "computed": 8814,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "lineage compatibility numerator": {
+      "paper": 3610,
+      "computed": 3610,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "lineage compatibility denominator": {
+      "paper": 7364,
+      "computed": 7364,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "first-hop entities": {
+      "paper": 14641,
+      "computed": 14641,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "first-hop candidate-MCE Gini": {
+      "paper": 0.5819,
+      "computed": 0.5819,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "first-hop candidate-MCE N50": {
+      "paper": 1320,
+      "computed": 1320,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "terminal entities": {
+      "paper": 11996,
+      "computed": 11996,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "terminal candidate-MCE Gini": {
+      "paper": 0.6307,
+      "computed": 0.6307,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "terminal candidate-MCE N50": {
+      "paper": 819,
+      "computed": 819,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "activity-MCE Spearman": {
+      "paper": 0.9953,
+      "computed": 0.9953,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "activity-MCE Top100 overlap": {
+      "paper": 97,
+      "computed": 97,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "drop-single-domain-PBS Spearman": {
+      "paper": 0.9931,
+      "computed": 0.9931,
+      "paper_ref": "manuscript v11",
+      "match": true
+    },
+    "drop-single-domain-PBS Top100 overlap": {
+      "paper": 96,
+      "computed": 96,
+      "paper_ref": "manuscript v11",
+      "match": true
+    }
+  }
+}

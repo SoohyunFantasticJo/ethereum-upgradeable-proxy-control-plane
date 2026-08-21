@@ -1,0 +1,20 @@
+{
+  "impl_id": "I078",
+  "proxy_address": "0x871770e3e03bfaefa3597056e540a1a9c9ac7f6b",
+  "impl": "0x851bf5940ff334e9e5e6e240ca3f78057e287377",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "59051f3a8586b3357c12b0d7a5c5c519c357286f6b8fe2b04fd49336db2cb97e",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "BearXNFTStaking",
+  "source_is_multifile": false,
+  "source_bytes": 65353,
+  "abi_sha256": "1268bd48e0bde0a26b61d8244db21241a3102c6808353f5d7cf238b30f7402bf",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000ec94ad5ab6397cc0cac3cb82daa4faba24a6b1d2"
+}

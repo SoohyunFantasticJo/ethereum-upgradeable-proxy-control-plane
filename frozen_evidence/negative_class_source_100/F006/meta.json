@@ -1,0 +1,12 @@
+{
+  "fp_id": "F006",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x282b7efecd4e53112fd330c1aa21fa9459d65ec9",
+  "impl": "0x1baf5746a78e80b3f3232d5a06029d81a6db68a8",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "af7be8ece0f033c3da0b70d57d1a9c7b885623948eacbe031aa3da95295e86ac",
+  "contract_name": "TimeLock",
+  "abi_sha256": "db4437ac61d2a6d5c7bd8b981d46193bc6ecb61c8717024740c49a887ca2c541"
+}

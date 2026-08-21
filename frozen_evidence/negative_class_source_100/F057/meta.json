@@ -1,0 +1,12 @@
+{
+  "fp_id": "F057",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xdac306d72f48dbad805a11cbf7a512a277c084c9",
+  "impl": "0x2f712f52389bfb82963d47a2de3efad6f2963284",
+  "domain": "Mint_Burn",
+  "function": "increaseMinterAllowance",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "f0078ce1eb1a0469f9012914d9dc11c6ecaebf2d97dd3db2d0f51f9374b9f90f",
+  "contract_name": "FiatTokenV2_1",
+  "abi_sha256": "b311aed3191debb6394dd1dd25a1840d0520c35784808e363e01e7f5a3310988"
+}

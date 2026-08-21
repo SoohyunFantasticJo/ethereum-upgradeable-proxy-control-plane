@@ -1,0 +1,20 @@
+{
+  "impl_id": "I090",
+  "proxy_address": "0x7df0df1d6107895797aee9370f2b1e5b1db75228",
+  "impl": "0x029431288819b69d10118f873ac605c780c6cd79",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "0a00e7b9cc6e93c6e863d823c0bfdf8a9311cd8e5ee723c20554a6fb90dada04",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PassengersArmory",
+  "source_is_multifile": true,
+  "source_bytes": 66406,
+  "abi_sha256": "e81365eefb50da62dedc7e816f91c87b6e9d45937f2b1138ffe7af857d50428e",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000000ff1f05f6405df77b7bb9edeee227c0c8fc51ed3"
+}

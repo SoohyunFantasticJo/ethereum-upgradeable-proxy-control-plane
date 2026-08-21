@@ -1,0 +1,12 @@
+{
+  "fp_id": "F069",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x044e874f23f9a7e5dad696554a116c4bb62fecb7",
+  "impl": "0x6cf0f8a64ed69ed35761d7c4de091517bb2ed160",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "bad0ff699980c96801cf350436c443467da7d20efe805d4abdda51c82516ccec",
+  "contract_name": "GMIToken",
+  "abi_sha256": "9ccfb568e559c63a90e69ddf839cc0bfe23b15a5fcab53f070aecb14f5689c24"
+}

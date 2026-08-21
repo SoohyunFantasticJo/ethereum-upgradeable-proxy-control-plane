@@ -1,0 +1,2 @@
+beacon_proxies,events_before,events_after,events_excluded_rate,unique_impl_pairs_evaluated,interface_break_beacon_before,interface_break_beacon_after,interface_break_all_before,interface_break_all_after,csw_at_max_rate_before,csw_at_max_rate_after,gini_before,gini_after,nakamoto50_before,nakamoto50_after,mce_rank_spearman_before_after
+5218,29619,16648,0.4379,496,0.9403,0.6973,0.5942,0.545,0.8649,0.8581,0.6307,0.6241,819,871,0.9733

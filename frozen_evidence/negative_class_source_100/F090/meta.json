@@ -1,0 +1,12 @@
+{
+  "fp_id": "F090",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x37f3855ef805739189cc2dd9f1435a6cd8af87ce",
+  "impl": "0x195e970a68e14ebe8d27cdf92286443cd8122eb2",
+  "domain": "Treasury",
+  "function": "withdrawERC20",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "67c145faac247373863a6a94877917149b763118aedd9ab9b10258af19766b91",
+  "contract_name": "Balance",
+  "abi_sha256": "003249e2e6d97bf9d913a01e03993464d2218e97976d72b6f30f7bc9e6878f90"
+}

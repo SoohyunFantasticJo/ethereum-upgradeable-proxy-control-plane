@@ -1,0 +1,20 @@
+{
+  "impl_id": "I040",
+  "proxy_address": "0xdd0f9295c2e0b4e36ef722ffd4e80cea056f91a1",
+  "impl": "0x1837bb50fc66a002a69322f614ae0e63aa8ec966",
+  "domain": "Mint_Burn",
+  "function": "setMaxMintable",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "6eaa28ce36b0ad11c5a5dfb66dbb88d69236320d5ea3df3e849b38640fe7af73",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "RexV3",
+  "source_is_multifile": true,
+  "source_bytes": 114163,
+  "abi_sha256": "4b105270092968bcbac476480b159c802977ddc83a199abb003dacbaee0e9081",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setMaxMintable(uint16)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000001da576c6ef9205daa8ad2fa254b223e90396f55d"
+}

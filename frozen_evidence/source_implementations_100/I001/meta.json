@@ -1,0 +1,20 @@
+{
+  "impl_id": "I001",
+  "proxy_address": "0x89a8fe072c1193a1c4cfbe4f3787f5681babf9ae",
+  "impl": "0x5ab4a3008e33d8b349ff7fd219f75c01d34ce0dc",
+  "domain": "Mint_Burn",
+  "function": "onnaMushaMint",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "361d4bef928c0d22cf0453447ba8cd9c1b1ec9f3d180699587490e04a3cd7416",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "SamuRise",
+  "source_is_multifile": true,
+  "source_bytes": 96807,
+  "abi_sha256": "8f3b9f78f6530246ee461402ca4e99800e22a73aeadc3aeccdb19327b4f1a1ff",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "onnaMushaMint()",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000e1ed506d54d67be5169c37bccda027c3dd6624f4"
+}

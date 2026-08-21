@@ -1,0 +1,20 @@
+{
+  "impl_id": "I091",
+  "proxy_address": "0x047aa75eceb91f619220c44257156906e00db230",
+  "impl": "0xc791f7a9cf805494ccb189b2399ccab7af294cb9",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "bd96106b8bf648d5a4b3e3ededb1d06b6bad51f8f9519342f3a749bef2832d27",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "MEP",
+  "source_is_multifile": true,
+  "source_bytes": 112116,
+  "abi_sha256": "573c8373f1be7d8c2ed0caf2916e2263a83b0b986f6de7c82d838726e3741160",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000cce5352d93d14b345cf6abe9288c0f9ddfbc66bf"
+}

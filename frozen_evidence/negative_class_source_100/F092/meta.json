@@ -1,0 +1,12 @@
+{
+  "fp_id": "F092",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x842ffbf1ad5314503904626122376f71603a3cf9",
+  "impl": "0x4b1576df8d8911d2f404391a7f8facefa7f4b6da",
+  "domain": "Treasury",
+  "function": "withdrawAdminFees",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "fd3a5efa3a68a14db96a52578523623be7a06f78c7df135fb72390b67ce44aa0",
+  "contract_name": "WeightedRateERC1155CollectionPool",
+  "abi_sha256": "a90380f3fcaf81252914d4057014e555bfa81af6c99bf3bef22b20e58a4ee925"
+}

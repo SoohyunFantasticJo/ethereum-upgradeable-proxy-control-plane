@@ -1,0 +1,12 @@
+{
+  "fp_id": "F028",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x495b01c1bc3b9203fde4362d9913c692fb661f3f",
+  "impl": "0xa378b259d98cacf287f61c8867cb9e22c4b54f54",
+  "domain": "Mint_Burn",
+  "function": "returnAndMint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "ac590e4a1cc2f2ae0a14842c0b8967074d52895d7f47418c6d46645293db81bc",
+  "contract_name": "YureiPass",
+  "abi_sha256": "f71350a0cbf5622ed58eb4ae0607c1e66d45dc81044b8f69523b3025676ef45f"
+}

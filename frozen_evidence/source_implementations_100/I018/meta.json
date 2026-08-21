@@ -1,0 +1,20 @@
+{
+  "impl_id": "I018",
+  "proxy_address": "0xf933f97d4d1f3a245401d0f70769ead59d34b047",
+  "impl": "0x32ef5e7e1b7c917998033b3368d5001e4a6d7525",
+  "domain": "Mint_Burn",
+  "function": "setPublicMintSettings",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "e77849393c542367d5f01536dc8f59821e5586dcbe0e130eace97dcae18dea40",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "MountainNFT",
+  "source_is_multifile": true,
+  "source_bytes": 164675,
+  "abi_sha256": "5bc730dd159d2b9d9d2ea7a1efbc377e04c44ee52ea190fb610ee4dcbdf434f7",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setPublicMintSettings(uint8,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000006d1eebad7eff9d1dfa600f4fc42f8f74d1f5e91e"
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F037",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xf933f97d4d1f3a245401d0f70769ead59d34b047",
+  "impl": "0x32ef5e7e1b7c917998033b3368d5001e4a6d7525",
+  "domain": "Mint_Burn",
+  "function": "swordMint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "e77849393c542367d5f01536dc8f59821e5586dcbe0e130eace97dcae18dea40",
+  "contract_name": "MountainNFT",
+  "abi_sha256": "5bc730dd159d2b9d9d2ea7a1efbc377e04c44ee52ea190fb610ee4dcbdf434f7"
+}

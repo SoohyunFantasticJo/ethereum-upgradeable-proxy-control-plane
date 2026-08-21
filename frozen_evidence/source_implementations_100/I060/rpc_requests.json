@@ -1,0 +1,28 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_call",
+    "params": [
+      {
+        "to": "0xc9a0b20d522aeeac5d8d6ba13146a073a97b326a",
+        "data": "0x8da5cb5b"
+      },
+      "0x187a739"
+    ],
+    "_label": "proxy_owner()",
+    "_at": "2026-08-02T13:06:40.407131+00:00"
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "method": "eth_getStorageAt",
+    "params": [
+      "0xc9a0b20d522aeeac5d8d6ba13146a073a97b326a",
+      "0xa3f0ad74e5423aebfd80d3ef4346578335a9a72aeaee59ff6cb3582b35133d50",
+      "0x187a739"
+    ],
+    "_label": "beacon_slot",
+    "_at": "2026-08-02T13:06:40.965839+00:00"
+  }
+]

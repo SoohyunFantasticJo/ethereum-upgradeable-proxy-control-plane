@@ -1,0 +1,12 @@
+{
+  "fp_id": "F014",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x1fbb6c6251f22f5e852aeae965f5efd8a8eb12cd",
+  "impl": "0xd57dcd612c5f04797fccc24f22a43f42602bd8f2",
+  "domain": "Mint_Burn",
+  "function": "burn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "dc35f4262cf11746eda499ec783f6df7221bc440ed34aa2933866b03a41c55ba",
+  "contract_name": "ERC721BurnableV3",
+  "abi_sha256": "7c273811b0b562d2eead8196f40907337202d5a2ffa68ecfa24513a648102c6d"
+}

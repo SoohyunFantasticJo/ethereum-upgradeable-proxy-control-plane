@@ -1,0 +1,7 @@
+controller_type,n_sampled,confirmed_Y,confirmed_Partial,misclassified_N,precision_strict,precision_inclusive,note
+EOA,20,20,0,0,20/20 (100%),20/20 (100%),
+Safe,20,20,0,0,20/20 (100%),20/20 (100%),
+Timelock,20,20,0,0,20/20 (100%),20/20 (100%),
+DAO/Governor,10,0,10,0,0/10 (0%),10/10 (100%),ABI unverified on Etherscan; contract existence confirmed
+Contract/Other,10,10,0,0,10/10 (100%),10/10 (100%),
+ALL,80,70,10,0,70/80 (88%),80/80 (100%),

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F002",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x8644c0fded361d1920e068ba4b09996e26729435",
+  "impl": "0xf972f71332af1b7967ad21921b8ef4de84c94e72",
+  "domain": "Treasury",
+  "function": "withdrawAtMaturity",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "58852c74322a57d82400c9a09aaa7db87b5ce0da831cfe62a480454ecd0c7dbb",
+  "contract_name": "Market",
+  "abi_sha256": "2f6a0bd07c7447f5042a590b09515269f4e8a66a6f45c023bc6d0cf9ef333491"
+}

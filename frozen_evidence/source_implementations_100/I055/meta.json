@@ -1,0 +1,20 @@
+{
+  "impl_id": "I055",
+  "proxy_address": "0xcfd13ad3d50e657d1e788e1992f31ca5c7efddf5",
+  "impl": "0x580b338fa29d5deeb44257696117762f5d39f058",
+  "domain": "Mint_Burn",
+  "function": "updateMinters",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "d6b9dd568438a35c2f4bc51e919912ec66891fe7ef8bf6c74c3ffd307d9faa49",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "Access",
+  "source_is_multifile": true,
+  "source_bytes": 38547,
+  "abi_sha256": "4a7438eacc497caecde2bf67bce69f30c46dfc64ffdd5368d3fb59a7bad3b82a",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "updateMinters(address,bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000af21843ffe9c9f7b53171c6cbbf03e7eb28b2691"
+}

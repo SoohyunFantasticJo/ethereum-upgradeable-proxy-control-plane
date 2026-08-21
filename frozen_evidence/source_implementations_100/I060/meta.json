@@ -1,0 +1,20 @@
+{
+  "impl_id": "I060",
+  "proxy_address": "0xc9a0b20d522aeeac5d8d6ba13146a073a97b326a",
+  "impl": "0x423c8b7d2eb692d1a234d697e529ca670c7105f1",
+  "domain": "Mint_Burn",
+  "function": "addMinter",
+  "proxy_type": "Beacon",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "54e6f6c3232aa32aab97f9416c1a522630fd7b5e6e46b3e01e11780b511aad1b",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DeNFT",
+  "source_is_multifile": true,
+  "source_bytes": 89892,
+  "abi_sha256": "86015f68cecda2615607171c36511f79fdde17cc16a12f6c42bf788faf438992",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "addMinter(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000bd98952165a0384dfdbe4922567364600ce9f05e"
+}

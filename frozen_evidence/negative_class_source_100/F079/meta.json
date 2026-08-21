@@ -1,0 +1,12 @@
+{
+  "fp_id": "F079",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x883860178f95d0c82413edc1d6de530cb4771d55",
+  "impl": "0xaaf173e6b65aa4473c830edb402d26b7a33c5e94",
+  "domain": "Pause",
+  "function": "unpause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "c7c20a5d0f54811413d3868415c4d5e0e1b0e2c6e2c86c46a82499333dfa5335",
+  "contract_name": "Rewards",
+  "abi_sha256": "81dc6d045b7e05445944537dcf55dca35b16ffc68c52c2373dde6fc1b9087cfd"
+}

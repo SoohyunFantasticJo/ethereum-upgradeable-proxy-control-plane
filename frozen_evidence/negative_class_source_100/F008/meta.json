@@ -1,0 +1,12 @@
+{
+  "fp_id": "F008",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xd64430085ca6b1563fb10c67c120d14a643df876",
+  "impl": "0xc720b746f5363374754905bfb42b85c5565a414a",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "abf97e13846da07dd4cd7c6893a0d478520985113b78f78ab892a68179533579",
+  "contract_name": "Vesting",
+  "abi_sha256": "e9f4a97a2edb3ac84d5b093e72784661b0c99d1a0d8167980bc973e41e4f4dc9"
+}

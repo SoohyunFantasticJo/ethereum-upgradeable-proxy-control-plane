@@ -1,0 +1,20 @@
+{
+  "impl_id": "I099",
+  "proxy_address": "0x9365c17b918ef2c2d66b7f92bcd617f726397727",
+  "impl": "0xffd8c94ad0882cddc128c7150109bd64952c67db",
+  "domain": "Mint_Burn",
+  "function": "setIsPublicMintActive",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "79ef9c223c42eff282e245c2ee370440218c4d03bafb415cf59f2ca75c97d22b",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DMMC",
+  "source_is_multifile": true,
+  "source_bytes": 149337,
+  "abi_sha256": "a339c142c63d05752654569972ecee851e5795ab7323b18b83c69600871e95a1",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setIsPublicMintActive(bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000a885468fb21c77930b3e973e47c09a49b57e9489"
+}

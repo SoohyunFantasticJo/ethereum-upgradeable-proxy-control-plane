@@ -1,0 +1,20 @@
+{
+  "impl_id": "I019",
+  "proxy_address": "0x00aadc47d91fd9cac3369e6045042f9f99216b98",
+  "impl": "0x201480bdb1d4308d0db8d9cfccc1848ff65aa343",
+  "domain": "Mint_Burn",
+  "function": "decreasePartnerBurnLimit",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "e525f647823acd24c0a4b4a0f5f4a4cdfca2713a17a49f0ea114582e4a060b5e",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "VaderMinterUpgradeableV3",
+  "source_is_multifile": false,
+  "source_bytes": 38563,
+  "abi_sha256": "db8b94ee361156305ed30b6b70dc44c36b3870f3f5ac15c996ab724a96203112",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "decreasePartnerBurnLimit(address,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000fd9ad7f8b72fc133543cb7ccc2f11c03b81726f9"
+}

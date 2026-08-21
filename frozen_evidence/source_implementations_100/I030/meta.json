@@ -1,0 +1,20 @@
+{
+  "impl_id": "I030",
+  "proxy_address": "0xeae00e3db728c4f3f99dae8a69856730549808c3",
+  "impl": "0x942125201dbdf53841d7b7433c3e8be0511cdd45",
+  "domain": "Fee_Parameter",
+  "function": "setConfig",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "91d6a6b6d4a8964164f813aeec0e59db879b2a14447f7835e7a1db08782e8d8e",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "LayerZeroHandle",
+  "source_is_multifile": true,
+  "source_bytes": 68489,
+  "abi_sha256": "853ca5d924f83fd4c67d0805dfcab69e687d04f78931c516d936bb448e222ce9",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setConfig(uint16,uint16,uint256,bytes)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000a926f089e07a9fd7a1a9438b1bb801963807a6d7"
+}

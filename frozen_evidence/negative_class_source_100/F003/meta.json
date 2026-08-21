@@ -1,0 +1,12 @@
+{
+  "fp_id": "F003",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x386b76d9ca5f5fb150b6bfb35cf5379b22b26dd8",
+  "impl": "0x25df2d6ddca09c0f9fce19373896be075f4f7d98",
+  "domain": "Bridge_Message",
+  "function": "bridgeETHTo",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "99b39144187a49bfb320d28e2cb56caf435588492b882d74a2c7d6e77cc64750",
+  "contract_name": "L1StandardBridge",
+  "abi_sha256": "9415eb036a59fe14688e5ee940770481949ffa059838dc6935d168c9df455e3e"
+}

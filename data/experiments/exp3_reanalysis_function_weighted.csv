@@ -1,0 +1,4 @@
+unit,numerator,denominator,rate_pct,wilson_ci,cluster_bootstrap_ci,n_clusters,note
+function-weighted,303,429,70.6,[66.2–74.7%],[62.5–78.4%],189,CI must use impl clustering
+unique implementation (ALL functions match),133,189,70.4,[63.5–76.4%],[63.5–76.7%],189,PRIMARY RESULT
+unique implementation (ANY function matches),133,189,70.4,[63.5–76.4%],,189,secondary

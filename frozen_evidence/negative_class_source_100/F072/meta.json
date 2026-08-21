@@ -1,0 +1,12 @@
+{
+  "fp_id": "F072",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xcc5460cf8f81caa790b87910364e67ddb50e242b",
+  "impl": "0x83e8e110a18e1d40b40a4b7b4ecad1d5f8ee4930",
+  "domain": "Pause",
+  "function": "unpause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "a2ad8b1b4a47ca8413790f7f77d9e1188adf8fdcb28423d3c3ba25823169c065",
+  "contract_name": "EigenpiePreDepositHelper",
+  "abi_sha256": "dd23d146d575f1717051c89c4c61c58cf3ff409afb1f14e73068d7135f8a6eb0"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "_label": "proxy_owner()",
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000bd98952165a0384dfdbe4922567364600ce9f05e"
+    }
+  },
+  {
+    "id": 2,
+    "_label": "beacon_slot",
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x00000000000000000000000051c6847a6c2988d6e5aa0aa2db98aa4f42009a15"
+    }
+  }
+]

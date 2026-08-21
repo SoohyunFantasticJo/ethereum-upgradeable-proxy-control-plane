@@ -1,0 +1,12 @@
+{
+  "fp_id": "F047",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xb48c6b24f36307c7a1f2a9281e978a9ef2902ba5",
+  "impl": "0x39eacef0ee562109df742c989e9d5227d4c17d2e",
+  "domain": "Mint_Burn",
+  "function": "burnFrom",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "e1627001a6122c4b0729de9441b7b80b010c7bc2acf77cedc4fc092beff08406",
+  "contract_name": "IMU",
+  "abi_sha256": "c1ea0a713b1de3a683332b033aa035b84ab7f8263b36807a730a740608359ba2"
+}

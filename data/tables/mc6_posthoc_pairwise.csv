@@ -1,0 +1,11 @@
+group_a,group_b,U,p_raw,p_bonferroni,rank_biserial_r
+EOA,Safe,48305879.0,0.0,0.0,0.1551
+EOA,Timelock,10101310.0,0.0,0.0,0.1933
+EOA,DAO/Governor,1519873.0,0.718843,1.0,-0.016
+EOA,Contract/Other,47456379.0,0.0,0.0,-0.0754
+Safe,Timelock,4452858.0,0.029764,0.297642,0.0367
+Safe,DAO/Governor,655639.0,3e-05,0.000299,-0.1872
+Safe,Contract/Other,19918946.0,0.0,0.0,-0.2227
+Timelock,DAO/Governor,148636.0,1e-06,1e-05,-0.2289
+Timelock,Contract/Other,4494547.0,0.0,0.0,-0.2596
+DAO/Governor,Contract/Other,454394.0,0.142763,1.0,-0.066

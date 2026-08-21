@@ -1,0 +1,4 @@
+auth_class,n,pct_of_sample,denominator
+owner(),170,56.7,300
+Opaque/Neither,109,36.3,300
+DEFAULT_ADMIN_ROLE (AccessControl),21,7.0,300

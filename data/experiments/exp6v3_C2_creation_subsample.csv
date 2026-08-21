@@ -1,0 +1,4 @@
+variable,odds_ratio,ci_lower,ci_upper,p_value,significant
+log_tx,1.19,1.1498,1.2316,0.0,*
+log_callers,0.9321,0.9024,0.9629,0.0,*
+contract_age_mo,0.9888,0.9858,0.9918,0.0,*

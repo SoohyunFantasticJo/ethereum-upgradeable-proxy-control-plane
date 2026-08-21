@@ -1,0 +1,8 @@
+domain,n_implementations,all_match,rate_pct,wilson_ci,status
+Ownership_Role,187,131,70.1,[63.1–76.2%],reportable
+Treasury,42,34,81.0,[66.7–90.0%],reportable
+Mint_Burn,40,25,62.5,[47.0–75.8%],reportable
+Pause,40,29,72.5,[57.2–83.9%],reportable
+Fee_Parameter,16,11,68.8,[44.4–85.8%],exploratory (n<20)
+Oracle,6,5,83.3,[43.6–97.0%],exploratory (n<20)
+Bridge_Message,4,3,75.0,[30.1–95.4%],exploratory (n<20)

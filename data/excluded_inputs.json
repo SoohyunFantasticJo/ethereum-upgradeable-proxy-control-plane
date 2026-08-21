@@ -1,0 +1,17 @@
+{
+  "upgrades.parquet": {
+    "size_mb": 124.0,
+    "rows": 1772089,
+    "reason": "Full-population subset of 1,772,089 ERC-1967-related event candidates with at least one constructed implementation-change history; not limited to the direct-activity-filtered analysis population. Replaced in the distributed artifact by upgrades_population.parquet, upgrade_events_population_long.parquet, and upgrades_sampled_lineages.parquet."
+  },
+  "upgrades_preBeacon.parquet": {
+    "size_mb": 123.4,
+    "reason": "Superseded by the beacon-aligned version."
+  },
+  "raw event and transaction tables": {
+    "reason": "Retrieved from a public blockchain dataset. Queries are in sql/. Not redistributed."
+  },
+  "source and ABI cache": {
+    "reason": "Retrieved from a block explorer. Subsets used for classification are in frozen_evidence/."
+  }
+}

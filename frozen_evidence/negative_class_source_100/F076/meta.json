@@ -1,0 +1,12 @@
+{
+  "fp_id": "F076",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x4766913e7a519c1c6d7718e47688b256ca20d0cc",
+  "impl": "0xf7f9ad482550f04ad3e2fd7b78ed199ff6377dde",
+  "domain": "Pause",
+  "function": "pause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "e03761accf6290871a634f632414f6d8ac391f49b75abad6301d7befcd8db815",
+  "contract_name": "PaymentV1",
+  "abi_sha256": "9c5bfc14ff6694e6e6ec77c98a14058ff841167358127feada52dc238e5bd315"
+}

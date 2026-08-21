@@ -1,0 +1,6 @@
+label,count,denominator,rate_pct
+2-3 upgrades,1866,4827,38.7
+4-9 upgrades,1402,2136,65.6
+10+ upgrades,342,401,85.3
+All lineages: compatibility change,3610,7364,49.0
+All lineages: ABI unavailable,3947,10062,39.2

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F030",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x75571a52de30e2d7160af134798acfb80cc9c0be",
+  "impl": "0x2e5c2246531dc4b2f7637ddd92da2798ee0c9faa",
+  "domain": "Mint_Burn",
+  "function": "burnFrom",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "a341e8bac25ccaa1a49732ca852062f5d0e8b11af83120ab4883942c39690e2e",
+  "contract_name": "WNAV",
+  "abi_sha256": "95e52d30962bcb8eac3954728735c3eb7492d1cf9c64b520842ffe1aa8a15791"
+}

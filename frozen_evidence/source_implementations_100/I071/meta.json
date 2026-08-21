@@ -1,0 +1,20 @@
+{
+  "impl_id": "I071",
+  "proxy_address": "0x1c44f9be658bde68e7b4091e9bd349fc64724450",
+  "impl": "0xdac8654b397ced488dce2a5429d1530724857456",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "4ad73583228c6a3c0cc3596e7283c20a3d6d64db8e8e9ea3b316e6f79b02aeac",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PendleXStocksSY",
+  "source_is_multifile": true,
+  "source_bytes": 102966,
+  "abi_sha256": "b0f3de14d27e686a65acb9523a61d4a69951d4b754eeb239c7c1364ac5c17e5a",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address,bool,bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000002ad631f72fb16d91c4953a7f4260a97c2fe2f31e"
+}

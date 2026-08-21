@@ -1,0 +1,20 @@
+{
+  "impl_id": "I004",
+  "proxy_address": "0xec176cd0a6d6dd372aef3700b12a86b49e267bf1",
+  "impl": "0x48b54231b0fd99484014a78c1170ff7486d86415",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "16a175eb20fc760d89da90f82f7749e1729d9897c9266f312f5b4f813ddf84a8",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "VestingModule",
+  "source_is_multifile": true,
+  "source_bytes": 43705,
+  "abi_sha256": "d33fe7a7435c84de8bce4fa9f4ec72433e5d6fcd76e87c93baf574b8f7628ff4",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000010969b80cc138228e58e234a2c6e4c90c9c45184"
+}

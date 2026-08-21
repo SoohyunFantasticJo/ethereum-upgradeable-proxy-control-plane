@@ -1,0 +1,13 @@
+domain,gating,functions,comparable,same,same_rate
+Bridge_Message,OWNER,10,10,7,70.0
+Fee_Parameter,OWNER,19,19,12,63.2
+Fee_Parameter,ROLE,2,1,1,100.0
+Mint_Burn,OWNER,70,70,43,61.4
+Mint_Burn,ROLE,36,8,4,50.0
+Oracle,OWNER,6,6,5,83.3
+Oracle,ROLE,1,0,0,
+Ownership_Role,OWNER,199,193,137,71.0
+Pause,OWNER,75,75,53,70.7
+Pause,ROLE,24,4,4,100.0
+Treasury,OWNER,58,56,46,82.1
+Treasury,ROLE,8,0,0,

@@ -1,0 +1,4 @@
+proxy_type,excluded,assessable,total,assessable_rate
+Beacon,4,1,5,0.2
+Transparent,197,268,465,0.5763
+UUPS,145,75,220,0.3409

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I033",
+  "proxy_address": "0xc5b07a55501014f36ec5d39d950a321439f6dd76",
+  "impl": "0x00463e35640fdec2b4ea7175bb882bb766b95c39",
+  "domain": "Mint_Burn",
+  "function": "ownerMint",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "b01c2f46890b91f8e3698644944184eb5cd33b5c7912da76a18dd21132ede725",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "MetaMoja",
+  "source_is_multifile": true,
+  "source_bytes": 190681,
+  "abi_sha256": "5b2eef9e1644ea0f48e9189af40bbe22f9a21d7074d100938a7129551647ac79",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "ownerMint(address,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000021bf73a085467ac12e3a3d8cbb8ee4fcfd1003e9"
+}

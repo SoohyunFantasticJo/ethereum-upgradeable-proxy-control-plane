@@ -1,0 +1,10 @@
+metric,observed_n,total_n,coverage_rate
+act,24096,39628,0.6081
+cci_a,24096,39628,0.6081
+glr,1423,39628,0.0359
+pbs,39626,39628,0.9999
+mis_observed,38601,39628,0.9741
+exposure_base,39628,39628,1.0
+control_risk_complete,29677,39628,0.7489
+mce_complete,29677,39628,0.7489
+mce_lower_bound,39628,39628,1.0

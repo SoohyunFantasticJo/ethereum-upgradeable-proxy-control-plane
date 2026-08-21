@@ -1,0 +1,20 @@
+{
+  "impl_id": "I016",
+  "proxy_address": "0x330ab637d68808896e1e3be2d9fc85152c6bf35d",
+  "impl": "0xa2673f5e85cabd69a2bc66ab1cf7f1a866a14652",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "0c5646270b47034d9fff577ef5c17bab66e4554d4ab664c18c3237823eb6e8dc",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "SunriseAuctionHouse",
+  "source_is_multifile": true,
+  "source_bytes": 44211,
+  "abi_sha256": "a675f78ea2cc73ea0e77bd34c52c7c2690e541274be6631bef463a8fb72b41f5",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000d55ac2574f70314579bc7009c009e84a1e7faaf3"
+}

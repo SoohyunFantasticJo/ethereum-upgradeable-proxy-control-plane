@@ -1,0 +1,8 @@
+score,n_common,spearman_vs_exp,kendall_tau,top100_overlap,median_shift,p90_shift,p99_shift
+"MCE (base, max)",11996,0.9953,0.987,97,40.0,60.0,680.5
+MCE drop single-domain PBS,11979,0.9931,0.9818,96,61.0,78.0,905.1
+MCE drop CCI-A,11996,0.9849,0.9639,97,130.0,165.0,2999.6
+MCE drop MIS,11995,0.9553,0.9223,78,265.0,317.0,5655.6
+"MCE common axes (PBS,MIS)",11996,0.9849,0.9636,97,131.0,166.0,2999.6
+MCE type-aware mean,11996,0.9706,0.8885,86,416.0,1021.8,3294.1
+MCE type-aware geometric mean,11996,0.9393,0.8427,80,594.5,1505.5,4664.0

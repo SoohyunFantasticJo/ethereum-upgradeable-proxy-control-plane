@@ -1,0 +1,100 @@
+F001 | MSGSENDER_SPECIFIC | m | contract=DepositWithdrawToken | evidence=_checkPermissions(msg.sender) | msg.sender is restricted to a specific non-owner address or mapping
+F002 | SELF_SERVICE | h | contract=Market | evidence=fixedDepositPositions[maturity][owner] | The function operates only on the caller's own assets or position
+F003 | PUBLIC_UNGATED | h | contract=StandardBridge | evidence=_initiateBridgeETH(msg.sender, _to, msg.value, ...) | No caller access-control check is present
+F004 | SELF_SERVICE | h | contract=ERC1155BurnableUpgradeable | evidence=require(account == _msgSender() | The function operates only on the caller's own assets or position
+F005 | SELF_SERVICE | h | contract=ITEM | evidence=address caller = _msgSender(); burn(caller, ...) | The function operates only on the caller's own assets or position
+F006 | SELF_SERVICE | h | contract=TimeLock | evidence=boxPool[_poolName][_msgSender()][lockBoxNumber] | The function operates only on the caller's own assets or position
+F007 | MSGSENDER_SPECIFIC | h | contract=UnikuraMembership | evidence=if (msg.sender != burnAddress) revert BurnIncorrectSender | msg.sender is restricted to a specific non-owner address or mapping
+F008 | SELF_SERVICE | h | contract=Vesting | evidence=records[msg.sender][name] | The function operates only on the caller's own assets or position
+F009 | PUBLIC_UNGATED | h | contract=DXNPotUUPS_V2 | evidence=external nonReentrant, checks state conditions only | No caller access-control check is present
+F010 | SELF_SERVICE | h | contract=AllocatorVaultV3_3 | evidence=if (msg.sender != owner) _spendAllowance(owner, msg.sender, shares) | The function operates only on the caller's own assets or position
+F011 | SELF_SERVICE | h | contract=SimpleSmartTrendVault | evidence=collateral.safeTransfer(_msgSender(), totalPayoff) | The function operates only on the caller's own assets or position
+F012 | MSGSENDER_SPECIFIC | h | contract=DeNFT | evidence=modifier onlyMinter { if (!hasMinterAccess(msg.sender)) revert } | msg.sender is restricted to a specific non-owner address or mapping
+F013 | PUBLIC_UNGATED | h | contract=OracleProtectionManager | evidence=public returns (bool) | No caller access-control check is present
+F014 | SELF_SERVICE | h | contract=ERC721BurnableUpgradeable | evidence=require(_isApprovedOrOwner(_msgSender(), tokenId)) | The function operates only on the caller's own assets or position
+F015 | ROLE_GATED | h | contract=Pausable | evidence=modifier onlyPauser { require(pauserRegistry.isPauser(msg.sender)) } | The function uses a role-based authorization check
+F016 | SELF_SERVICE | h | contract=ERC4626Upgradeable | evidence=_deposit(_msgSender(), receiver, assets, shares) | The function operates only on the caller's own assets or position
+F017 | SELF_SERVICE | h | contract=stakingManagerV2 | evidence=PoolStaker memory staker = poolStakers[msg.sender] | The function operates only on the caller's own assets or position
+F018 | OWNER_GATED | h | contract=DfFinanceDeposits | evidence=modifier onlyOwnerOrAdmin { require(msg.sender == owner | The modifier or function body resolves to an owner-address comparison
+F019 | PUBLIC_UNGATED | h | contract=TokenRun | evidence=public payable, require(msg.value >= mintPrice) | No caller access-control check is present
+F020 | ROLE_GATED | h | contract=ManageableVault | evidence=modifier onlyVaultAdmin { _onlyRole(vaultRole(), msg.sender) } | accessControl.hasRole
+F021 | MSGSENDER_SPECIFIC | h | contract=CosmicGearsbyFrankMullerImpl | evidence=minters[msg.sender]; if(m.minterType != 1) revert notMinter() | msg.sender is restricted to a specific non-owner address or mapping
+F022 | MSGSENDER_SPECIFIC | h | contract=Mint_ | evidence=require(msg.sender == server_address) | msg.sender is restricted to a specific non-owner address or mapping
+F023 | MSGSENDER_SPECIFIC | h | contract=EspTokenV2 | evidence=require(msg.sender == rewardClaim, OnlyRewardClaim()) | msg.sender is restricted to a specific non-owner address or mapping
+F024 | PUBLIC_UNGATED | h | contract=Grumpies | evidence=external; checks only saleState and remaining commit allowance | No caller access-control check is present
+F025 | SELF_SERVICE | h | contract=SoftVault | evidence=_burn(msg.sender, shareAmount) | The function operates only on the caller's own assets or position
+F026 | SELF_SERVICE | h | contract=AllocatorVaultV3_3 | evidence=safeTransferFrom(msg.sender, address(this), _underlying) | The function operates only on the caller's own assets or position
+F027 | PUBLIC_UNGATED | h | contract=ArtTokenUpgradeable | evidence=isWhitelisted(_proof, _max) | No caller access-control check is present
+F028 | SELF_SERVICE | h | contract=YureiPass | evidence=require(ownerOf(tokenId) == msg.sender) | The function operates only on the caller's own assets or position
+F029 | MSGSENDER_SPECIFIC | h | contract=AgentVaultManagerOFT | evidence=if (msg.sender != address(this)) revert CallerNotSelf() | msg.sender is restricted to a specific non-owner address or mapping
+F030 | SELF_SERVICE | h | contract=ERC20BurnableUpgradeable | evidence=allowance(account, _msgSender()).sub(amount) | The function operates only on the caller's own assets or position
+F031 | SELF_SERVICE | h | contract=AlignedLayerServiceManager | evidence=batchersBalances[msg.sender] -= amount | The function operates only on the caller's own assets or position
+F032 | PUBLIC_UNGATED | h | contract=Grumpies | evidence=external payable; checks only whitelist proof and price | No caller access-control check is present
+F033 | PUBLIC_UNGATED | h | contract=Raccoons | evidence=modifier onlyRemaining, onlyWhitelisted (merkle proof) | No caller access-control check is present
+F034 | SELF_SERVICE | h | contract=stakingManagerV1 | evidence=PoolStaker memory staker = poolStakers[msg.sender] | The function operates only on the caller's own assets or position
+F035 | PUBLIC_UNGATED | h | contract=SamuRise | evidence=callerIsUser, validatePreSaleActive, correctAmountSent(1) | No caller access-control check is present
+F036 | SELF_SERVICE | h | contract=ERC721BurnableUpgradeable | evidence=require(_isApprovedOrOwner(_msgSender(), tokenId)) | The function operates only on the caller's own assets or position
+F037 | PUBLIC_UNGATED | h | contract=MountainNFT | evidence=require(__swordContract.balanceOf(_msgSender(), swordId) >= qty) | No caller access-control check is present
+F038 | SELF_SERVICE | h | contract=MultiReward | evidence=userStaked[msg.sender] -= amount | The function operates only on the caller's own assets or position
+F039 | ROLE_GATED | h | contract=ManageableVault | evidence=modifier onlyVaultAdmin { _onlyRole(vaultRole(), msg.sender) } | accessControl.hasRole
+F040 | SELF_SERVICE | h | contract=MetaMoja | evidence=require(_msgSender() == ownerOf(_tokenId), "Invalid owner") | The function operates only on the caller's own assets or position
+F041 | ROLE_GATED | h | contract=ManageableVault | evidence=modifier onlyVaultAdmin { _onlyRole(vaultRole(), msg.sender) } | accessControl.hasRole
+F042 | MSGSENDER_SPECIFIC | h | contract=FiatTokenV1 | evidence=modifier onlyMinters { require(minters[msg.sender]) } | msg.sender is restricted to a specific non-owner address or mapping
+F043 | PUBLIC_UNGATED | h | contract=MerkleWhitelistMintBase | evidence=checks whitelistClaimed[_msgSender()] and verifies a Merkle proof | No caller access-control check is present
+F044 | MSGSENDER_SPECIFIC | h | contract=RelayerRegistry | evidence=modifier onlyTornadoRouter { require(msg.sender == tornadoRouter) } | msg.sender is restricted to a specific non-owner address or mapping
+F045 | MSGSENDER_SPECIFIC | h | contract=ERC777WithAdminOperatorUpgreadable | evidence=require(_msgSender() == adminOperator) | msg.sender is restricted to a specific non-owner address or mapping
+F046 | PUBLIC_UNGATED | h | contract=NFTSale | evidence=require(_canMintFree(_msgSender()), "mint limited") | No caller access-control check is present
+F047 | SELF_SERVICE | h | contract=ERC20BurnableUpgradeable | evidence=_spendAllowance(account, _msgSender(), value) | The function operates only on the caller's own assets or position
+F048 | SELF_SERVICE | h | contract=stakingManagerV1 | evidence=PoolStaker memory staker = poolStakers[msg.sender] | The function operates only on the caller's own assets or position
+F049 | PUBLIC_UNGATED | h | contract=NFTSale | evidence=external payable, require(msg.value >= _salePrice) | No caller access-control check is present
+F050 | SELF_SERVICE | h | contract=BearXNFTStaking | evidence=transferFrom(msg.sender, ...), mintToken(msg.sender, ...) | The function operates only on the caller's own assets or position
+F051 | PUBLIC_UNGATED | h | contract=BAGMembership | evidence=external payable, require(mintPrice <= msg.value) | No caller access-control check is present
+F052 | MSGSENDER_SPECIFIC | h | contract=L1OpEURCBridgeAdapter | evidence=modifier onlyLinkedAdapter { if (msg.sender != MESSENGER ...) revert } | msg.sender is restricted to a specific non-owner address or mapping
+F053 | PUBLIC_UNGATED | h | contract=LevErc20 | evidence=external, require(mintAmount > 0) | No caller access-control check is present
+F054 | PUBLIC_UNGATED | h | contract=ABDrop6 | evidence=MerkleProof.verify(_proof, phase.merkle, ...) | No caller access-control check is present
+F055 | PUBLIC_UNGATED | h | contract=NFT721Mint | evidence=public, require(tokenCreatorPaymentAddress != address(0)) | No caller access-control check is present
+F056 | OWNER_GATED | h | contract=GMIToken | evidence=modifier onlyMintersOrOwner { require(minters[msg.sender] | The modifier or function body resolves to an owner-address comparison
+F057 | MSGSENDER_SPECIFIC | h | contract=FiatTokenV2_1 | evidence=modifier onlyMasterMinter { require(msg.sender == masterMinter) } | msg.sender is restricted to a specific non-owner address or mapping
+F058 | SELF_SERVICE | h | contract=AssetContract | evidence=require(_ownsTokenAmount(_from, _ids[i], _quantities[i])) | The function operates only on the caller's own assets or position
+F059 | PUBLIC_UNGATED | h | contract=NFT721Mint | evidence=public, no access control | No caller access-control check is present
+F060 | MSGSENDER_SPECIFIC | h | contract=FiatTokenV1 | evidence=modifier onlyMasterMinter { require(msg.sender == masterMinter) } | msg.sender is restricted to a specific non-owner address or mapping
+F061 | PUBLIC_UNGATED | h | contract=ERC721Base | evidence=external, require(isSignatureValid, signatureErrorMessage) | No caller access-control check is present
+F062 | PUBLIC_UNGATED | h | contract=ERC721Orderinbox | evidence=if (isPrivate) require(owner() == data.creators[0].account) | No caller access-control check is present
+F063 | PUBLIC_UNGATED | h | contract=TokenMessengerV2 | evidence=external notDenylistedCallers | No caller access-control check is present
+F064 | PUBLIC_UNGATED | h | contract=MetaMoja | evidence=external payable mintCompliance saleCompliance | No caller access-control check is present
+F065 | MSGSENDER_SPECIFIC | h | contract=GarageToken | evidence=modifier onlyFactory { require(msg.sender == factory) } | msg.sender is restricted to a specific non-owner address or mapping
+F066 | MSGSENDER_SPECIFIC | h | contract=FractionalToken | evidence=modifier onlyTreasury { require(msg.sender == treasury) } | msg.sender is restricted to a specific non-owner address or mapping
+F067 | MSGSENDER_SPECIFIC | h | contract=DeNFT | evidence=modifier onlyMinter { if (!hasMinterAccess(msg.sender)) revert } | msg.sender is restricted to a specific non-owner address or mapping
+F068 | PUBLIC_UNGATED | h | contract=ERC721Mint | evidence=external, no access control | No caller access-control check is present
+F069 | OWNER_GATED | h | contract=GMIToken | evidence=modifier onlyMintersOrOwner { require(minters[msg.sender] | The modifier or function body resolves to an owner-address comparison
+F070 | ROLE_GATED | h | contract=ERC721Drop | evidence=modifier onlyRoleOrAdmin { if (!hasRole(DEFAULT_ADMIN_ROLE, _msgSender()) && !hasRole(role, _msgSender())) revert } | AccessControl
+F071 | PUBLIC_UNGATED | h | contract=MetaMoja | evidence=require(_verify(_to, _maxMintableAmount, _merkleProof)) | No caller access-control check is present
+F072 | ROLE_GATED | h | contract=EigenpiePreDepositHelper | evidence=modifier onlyDefaultAdmin { if (!hasRole(DEFAULT_ADMIN_ROLE, msg.sender)) revert } | AccessControl
+F073 | OWNER_GATED | h | contract=CampaignFactory | evidence=_requireOnlyOwner() | The modifier or function body resolves to an owner-address comparison
+F074 | MSGSENDER_SPECIFIC | h | contract=Pausable | evidence=modifier onlyPauser { require(msg.sender == pauser) } | msg.sender is restricted to a specific non-owner address or mapping
+F075 | OWNER_GATED | h | contract=IdleCDO | evidence=_checkOnlyOwnerOrGuardian() | The modifier or function body resolves to an owner-address comparison
+F076 | MSGSENDER_SPECIFIC | h | contract=Pausable | evidence=modifier onlyPauser { require(_msgSender() == pauser) } | msg.sender is restricted to a specific non-owner address or mapping
+F077 | OWNER_GATED | h | contract=AbsInbox | evidence=modifier onlyRollupOrOwner { address rollupOwner = rollup.owner(); if (msg.sender != rollupOwner) revert } | The modifier or function body resolves to an owner-address comparison
+F078 | ROLE_GATED | h | contract=Pausable | evidence=modifier onlyPauseAdmin { _onlyRole(pauseAdminRole(), msg.sender) } | accessControl.hasRole
+F079 | OWNER_GATED | h | contract=Rewards | evidence=modifier onlyOwnerOrAdmin { if (!(owner() == _msgSender() | The modifier or function body resolves to an owner-address comparison
+F080 | OWNER_GATED | m | contract=ERC721Base | evidence=modifier onlyAdminOrOwner { _validateAdminOrOwner(sender) } | The modifier or function body resolves to an owner-address comparison
+F081 | PUBLIC_UNGATED | m | contract=RollupAdminLogic | evidence=external override, no gating | No caller access-control check is present
+F082 | OWNER_GATED | h | contract=IdleCDO | evidence=_checkOnlyOwnerOrGuardian() | The modifier or function body resolves to an owner-address comparison
+F083 | OWNER_GATED | h | contract=ERC20SwapEscrowV2UUPS | evidence=modifier onlyAdminOrOwner { _checkRolesOrOwner(ADMIN_ROLE) } | The modifier or function body resolves to an owner-address comparison
+F084 | MSGSENDER_SPECIFIC | h | contract=BasePool | evidence=modifier onlyDao { if (msg.sender != dao) revert } | msg.sender is restricted to a specific non-owner address or mapping
+F085 | MSGSENDER_SPECIFIC | h | contract=Pausable | evidence=modifier onlyPauser { require(msg.sender == pauser) } | msg.sender is restricted to a specific non-owner address or mapping
+F086 | MSGSENDER_SPECIFIC | h | contract=VerifyingPaymaster | evidence=modifier onlyPauser { require(msg.sender == pauser, InvalidPauser(msg.sender)) } | msg.sender is restricted to a specific non-owner address or mapping
+F087 | MSGSENDER_SPECIFIC | h | contract=JAave | evidence=modifier onlyAdmins { require(IJAdminTools(adminToolsAddress).isAdmin(msg.sender)) } | msg.sender is restricted to a specific non-owner address or mapping
+F088 | MSGSENDER_SPECIFIC | h | contract=Core | evidence=modifier onlyBoutique { _checkBoutique() } | msg.sender is restricted to a specific non-owner address or mapping
+F089 | SELF_SERVICE | h | contract=IdleCDO | evidence=external, _withdraw(_amount, AATranche) | The function operates only on the caller's own assets or position
+F090 | MSGSENDER_SPECIFIC | h | contract=Balance | evidence=modifier onlyWithdrawalAddress { require(msg.sender == _withdrawalAddress) } | msg.sender is restricted to a specific non-owner address or mapping
+F091 | MSGSENDER_SPECIFIC | h | contract=BentCVXRewarder | evidence=modifier onlyBentCVXStaking { require(bentCVXStaking == _msgSender()) } | msg.sender is restricted to a specific non-owner address or mapping
+F092 | PUBLIC_UNGATED | h | contract=Pool | evidence=external nonReentrant, no access control | No caller access-control check is present
+F093 | SELF_SERVICE | h | contract=UZV1Staking | evidence=external whenNotPaused, _withdraw(activeTokens[0], _amount) | The function operates only on the caller's own assets or position
+F094 | PUBLIC_UNGATED | h | contract=XAnchorBridge | evidence=require(oraclePriceVM.emitterAddress == TERRA_ANCHOR_BRIDGE_ADDRESS) | No caller access-control check is present
+F095 | ROLE_GATED | h | contract=PythPriceProvider | evidence=modifier onlyModerator { require(hasRole(MODERATOR_ROLE, msg.sender)) } | AccessControl
+F096 | PUBLIC_UNGATED | h | contract=OracleProtectionManager | evidence=public virtual, no access control | No caller access-control check is present
+F097 | MSGSENDER_SPECIFIC | h | contract=BasePool | evidence=modifier onlyDao { if (msg.sender != dao) revert } | msg.sender is restricted to a specific non-owner address or mapping
+F098 | OWNER_GATED | h | contract=IdleCDO | evidence=_checkOnlyOwner() | The modifier or function body resolves to an owner-address comparison
+F099 | MSGSENDER_SPECIFIC | h | contract=StandardBridge | evidence=modifier onlyOtherBridge { require(msg.sender == address(messenger) && ...) } | msg.sender is restricted to a specific non-owner address or mapping
+F100 | PUBLIC_UNGATED | h | contract=Pool | evidence=external, no access control | No caller access-control check is present

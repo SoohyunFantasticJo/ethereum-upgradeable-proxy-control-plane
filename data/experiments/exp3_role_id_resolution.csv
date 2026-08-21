@@ -1,0 +1,4 @@
+category,count,denominator
+confirmed (source constant or DEFAULT_ADMIN_ROLE),58,71
+inferred by keccak(role-name) convention,5,71
+unresolved,8,71

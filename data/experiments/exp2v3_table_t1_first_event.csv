@@ -1,0 +1,2 @@
+population,n,first_event_block_eq_creation_block,rate_pct,wilson_ci,interpretation,caveat
+"non-Beacon, determinable",9682,8058,83.2,[82.5–84.0%],consistent with initial assignment (not confirmed),same-block separate-tx upgrade cannot be excluded without tx index

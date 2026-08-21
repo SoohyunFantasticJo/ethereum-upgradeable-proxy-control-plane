@@ -1,0 +1,12 @@
+{
+  "fp_id": "F023",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x031de51f3e8016514bd0963d0b2ab825a591db9a",
+  "impl": "0x0500e355c5342efa9dbc958d129a6949cc38794d",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "9191a42e072fa02924240bbec0af59118d94db112dc6822dda323a1f6a113240",
+  "contract_name": "EspTokenV2",
+  "abi_sha256": "a587488fabab3bbcc36db52075cd37b8cd34fffb9cee0eb9ec80e30a98c7fdff"
+}

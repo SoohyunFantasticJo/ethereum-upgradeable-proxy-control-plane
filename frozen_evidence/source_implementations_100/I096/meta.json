@@ -1,0 +1,20 @@
+{
+  "impl_id": "I096",
+  "proxy_address": "0x4dddbe38f61d71c308cd7bbb6cc1dacaaad288f2",
+  "impl": "0x3970ed6c82d7f8193c6a92ad8174113960905e32",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "b16181f4a62a86cbd759de07398671a57c9bb2b3d004068d99cd96461297f157",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PALMTerms",
+  "source_is_multifile": true,
+  "source_bytes": 141263,
+  "abi_sha256": "60dca562c2be90c61e236885d6994884a431595407137ca5dbbf6678a436bb98",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000005108ef86cf493905bcd35a3736e4b46decd7de58"
+}

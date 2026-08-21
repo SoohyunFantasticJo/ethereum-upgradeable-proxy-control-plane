@@ -1,0 +1,12 @@
+{
+  "fp_id": "F036",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xe107b144728dcac0250a6ee7ba09512ff8f8059f",
+  "impl": "0x0253179c8a6a564624ac1ee462119133345d6cbe",
+  "domain": "Mint_Burn",
+  "function": "burn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "f1fc40a65a023066a36596feae6506d427e448c6d4577e3479c9b73ee60be12a",
+  "contract_name": "ElseVerseFoundersPass",
+  "abi_sha256": "865b89cd32cd8b15802a984cf2f13fde8615d60e94b8c11bf50a32a5a3b98af2"
+}

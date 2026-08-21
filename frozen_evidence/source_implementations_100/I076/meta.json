@@ -1,0 +1,20 @@
+{
+  "impl_id": "I076",
+  "proxy_address": "0x86d1b857b2165592a946eec7e53cc1596ecedf09",
+  "impl": "0x517213b0d4f3b356ef087b1dc4250a8f088f9105",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "461ad11db6fb9dc8a05d75c08b1dd5d95e3aed9a02a1ae45d252f0cbcacb566c",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "MultiReward",
+  "source_is_multifile": false,
+  "source_bytes": 42703,
+  "abi_sha256": "53addd11cf62c297fd67a4ba92db7561b8e4ba0beba3df8f43a20b7530114bea",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000cf6f383ea84ed1089f350d21e676ceb5277feb64"
+}

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I075",
+  "proxy_address": "0x691150d2776a524859124122ae76be1736cd95e4",
+  "impl": "0x3386f8bb9f7b707b583d729122b6c2720744011b",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "4e39d41401389c3afcf41396ac41b430b45072896d76f62d460064222a86fe77",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "Dao",
+  "source_is_multifile": true,
+  "source_bytes": 62114,
+  "abi_sha256": "5355341feef074d0a51553b603b0483052cb958e4ec4e3ac1a0983b94a409cff",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000055b5b4cb250bcf77bc1a13254952067a810e1966"
+}

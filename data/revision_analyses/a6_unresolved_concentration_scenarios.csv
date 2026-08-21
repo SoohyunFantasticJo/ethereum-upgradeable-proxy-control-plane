@@ -1,0 +1,4 @@
+scenario,n_controllers,gini,note
+exclude unresolved (reported),11996,0.6307,value reported in the manuscript
+lower bound: each unresolved is a distinct controller,20920,0.5674,minimum-concentration scenario
+upper bound: all unresolved share one controller,11997,0.7062,maximum-concentration scenario

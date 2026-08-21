@@ -1,0 +1,20 @@
+{
+  "impl_id": "I011",
+  "proxy_address": "0x32b2a50a93ce946fb447ea5cff37e3571e2ab8e0",
+  "impl": "0x9cadd64555e5eb74437bb54ec652b7cd85739e12",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "590f1dd658d5452ac6bc976354af19655958060f4d53896a3e942b2642427958",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "WrappedTokenScaled",
+  "source_is_multifile": true,
+  "source_bytes": 90551,
+  "abi_sha256": "4af2b2fb15bde238c781302c3a93f678365872a91e07b70eb8a806fe9b3c6dd3",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000000e4e519691021d930072ff13c503a50626e31a8e"
+}

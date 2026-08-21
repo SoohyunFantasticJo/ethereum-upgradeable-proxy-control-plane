@@ -1,0 +1,4 @@
+variable,assessable_n,assessable_median,assessable_mean,excluded_n,excluded_median,excluded_mean
+upgrade_count,344,6.0,7.99,346,8.0,16.21
+tx_count,344,534.0,6241.89,346,297.0,9981.79
+unique_callers,344,73.5,1417.97,346,10.0,1756.7

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I094",
+  "proxy_address": "0xae447c1f7d2d504ad6dce2dd28f35aa0f1bff9cf",
+  "impl": "0x629308c617f75e985efb93c9c3685ab16c7d8b57",
+  "domain": "Fee_Parameter",
+  "function": "setFeePercentage",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "b2987b43526d13c1eb3393d0a4581ed8deff18b2383743a72d6ec1ad4cae91b3",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "RockPaperScissorsV3",
+  "source_is_multifile": true,
+  "source_bytes": 60800,
+  "abi_sha256": "61d764a8aabea580da9a7166227d819606a3237f98eb90c7e76cf71376120ee5",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setFeePercentage(uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000089b5fb6bc1f04c3512be0fd83ea2449561ad1fc"
+}

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I041",
+  "proxy_address": "0xf0b5b6126ec7ec4b12e52ce184a47d59bba752b0",
+  "impl": "0xb668497be5b320791099b740b5f6a75bce3ee306",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "a8508520572c8947629980d5a66cfe21cb29413e0a984a9271c9ac4a2dbe2be8",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "ZKCPool",
+  "source_is_multifile": true,
+  "source_bytes": 98603,
+  "abi_sha256": "83d50ef1afaf014a600d61edbe288792b92be756149de83549d45f278b263d1e",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000588a5cfefe75238d1ec4101145944eb98c88b17a"
+}

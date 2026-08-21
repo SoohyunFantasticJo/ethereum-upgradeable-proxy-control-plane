@@ -1,0 +1,6 @@
+item,correct,incorrect
+analysis unit,consecutive implementation pairs represented by observed Upgraded events,all actual implementation transitions
+interface scope,non-view (state-changing) function selectors,all function selectors
+transition CI,lineage-cluster bootstrap,Wilson (assumes independence)
+first-event verdict,consistent with initial assignment,confirmed initial assignment
+comparability to prior 49.0%,not directly comparable (different construct and unit),same interface-break prevalence

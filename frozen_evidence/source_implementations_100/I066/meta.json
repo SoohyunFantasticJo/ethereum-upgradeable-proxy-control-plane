@@ -1,0 +1,20 @@
+{
+  "impl_id": "I066",
+  "proxy_address": "0x2b5b36597be376221a098361ceedaaf426c3fd01",
+  "impl": "0x532d3ca61a4cd0c7993f658a47c1e30481bfbe87",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "9f3b0e52558222342d3b708b4fc7217ebd38ca226ac54b4d9b642de7fc434b0b",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "WETHPaymentReceiverEzETH",
+  "source_is_multifile": true,
+  "source_bytes": 36885,
+  "abi_sha256": "cb0010116bb69801f966c8e624707d90f9396d4e09d7d7720fbba2b5e6f3c5cc",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000d1e6626310fd54eceb5b9a51da2ec329d6d4b68a"
+}

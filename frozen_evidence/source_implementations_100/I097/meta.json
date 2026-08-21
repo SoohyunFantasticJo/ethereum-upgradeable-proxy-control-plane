@@ -1,0 +1,20 @@
+{
+  "impl_id": "I097",
+  "proxy_address": "0xbf3f63d8ac133b16d7d50c015036b33219dd8d23",
+  "impl": "0x5af203018e9043f2aaa5622c3f5014b0aa82904c",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "d62c1d54fbf0ae6c926f27e47a15a00526895c14da1c5af6ec1ba6c6da4e9b8c",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "KpkToken",
+  "source_is_multifile": true,
+  "source_bytes": 208637,
+  "abi_sha256": "9b8511c7ea4ab0684a983b1fde9344dca49673baf3019727092409338f6ff642",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "mint(address,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000058e6c7ab55aa9012eacca16d1ed4c15795669e1c"
+}

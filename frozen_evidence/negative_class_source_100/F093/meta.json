@@ -1,0 +1,12 @@
+{
+  "fp_id": "F093",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xb202ccbebb4c472657f16f30bf277d3be7f4781a",
+  "impl": "0xebe9ad0be3ec72c3df0389b51471d4d3ab441a28",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "bfdf0f13e223283754e663962f496f860eed9e18937fa0351d134a1b74e02d25",
+  "contract_name": "UZV1Staking",
+  "abi_sha256": "a7aec4eca167b605fc74b355d6ec5b12159c5901ef6c942df42f1aaf0078945c"
+}

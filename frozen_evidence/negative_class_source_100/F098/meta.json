@@ -1,0 +1,12 @@
+{
+  "fp_id": "F098",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xf52834404a51f5af1cdbeedaa95b60c8b2187ba0",
+  "impl": "0xc3d127c37957492955c11e15ccf1d2f20010230f",
+  "domain": "Fee_Parameter",
+  "function": "setFeeReceiver",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "32f498cf345b28f8bd2a6793888c6041966a5cc2b48ee56955136a87a6e1adb5",
+  "contract_name": "IdleCDOInstadappLiteVariant",
+  "abi_sha256": "4cb07a68480bad9468a9f1a863c79efdf18e958125e426c0e03dd6972b4bb888"
+}

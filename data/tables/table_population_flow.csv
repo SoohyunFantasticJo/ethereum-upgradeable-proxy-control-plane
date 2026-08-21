@@ -1,0 +1,12 @@
+stage,addresses,share_of_46811_pct
+ERC-1967 event candidates,1973215,
+Candidates with direct activity,310186,
+Direct-activity-filtered candidates,46811,100.0
+Candidates with observed implementation-change history,45557,97.3
+Standard UUPS/Transparent/Beacon union,39701,84.8
+Implementation-resolved PBS-eligible records,39699,84.8
+Controller-pipeline records,39628,84.7
+PBS/controller-analysis intersection,39626,84.7
+Activity-sensitivity processing subset,12988,27.7
+Observable-controller-attributed records,30704,65.6
+Type-axis-defined MCE records,29677,63.4

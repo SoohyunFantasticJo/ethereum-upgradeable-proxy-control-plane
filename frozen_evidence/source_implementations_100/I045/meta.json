@@ -1,0 +1,20 @@
+{
+  "impl_id": "I045",
+  "proxy_address": "0xae03a16647824a4d80186c8c1837a3888ac17966",
+  "impl": "0x774ea6eaab1bd2ed8885c655907929fe0b5a738d",
+  "domain": "Mint_Burn",
+  "function": "editMinter",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "be129137bde78e4f127c7652b6a6f7deee8ac08bb608129f08273c0ff433d08f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "CosmicGearsbyFrankMullerImpl",
+  "source_is_multifile": true,
+  "source_bytes": 149795,
+  "abi_sha256": "6b20a8f182d93520a173a1cde9318cfa5e1e959e20585dbfcf98d563238c6651",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "editMinter(address,uint256,uint256,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000994899087b2d35da8493129d7269d2b90c2b6a2a"
+}

@@ -1,0 +1,4 @@
+group,n_controllers,n_proxies,pct_eoa,median_tx_life,median_tx_30d,pct_inactive_30d
+rank_up_100+ (recent-heavy),5958,7330,69.1,26.0,0.0,52.9
+rank_down_100+ (legacy-heavy),5699,18332,65.0,57.0,0.0,91.4
+all,11996,30704,57.3,44.0,0.0,75.7

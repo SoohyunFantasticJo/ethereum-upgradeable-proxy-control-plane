@@ -1,0 +1,2 @@
+beacon_proxies,beacon_events_before,beacon_events_after,beacon_exclusion_rate,impl_pairs_evaluated,ib_beacon_before,ib_beacon_after,ib_all_before,ib_all_after,csw_max_rate_before,csw_max_rate_after,gini_before,gini_after,nakamoto50_before,nakamoto50_after,mce_rank_spearman,all_proxy_compat_count_before,all_proxy_compat_count_after,all_proxy_compat_n
+5218,29619,16648,0.4379,496,0.9403,0.7786,0.5942,0.5615,0.8649,0.8589,0.6307,0.6298,819,825,0.9986,6385,6033,10745

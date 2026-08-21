@@ -1,0 +1,10 @@
+comparison,n_common,spearman,kendall_tau,top100_overlap,median_shift,p90_shift
+MCE(life) vs exposure(life),11996,0.9953,0.987,97,40.0,60.0
+MCE(365d) vs exposure(365d),6850,0.9987,0.9926,97,14.0,21.0
+MCE(90d) vs exposure(90d),4605,0.9978,0.9904,98,12.5,17.5
+MCE(30d) vs exposure(30d),3416,0.9973,0.9886,98,11.5,19.0
+MCE(life) vs MCE(365d),11996,0.4364,0.3286,45,2439.8,5906.5
+MCE(life) vs MCE(90d),11996,0.3183,0.2379,32,2441.5,6872.5
+MCE(life) vs MCE(30d),11996,0.3206,0.2444,30,2411.0,6428.2
+MCE(365d) vs MCE(90d),6850,0.6793,0.5432,74,844.0,2463.6
+MCE(90d) vs MCE(30d),4605,0.8211,0.6885,85,352.0,1209.0

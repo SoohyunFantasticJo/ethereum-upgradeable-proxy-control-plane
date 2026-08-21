@@ -1,0 +1,12 @@
+{
+  "fp_id": "F091",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x6c4f65d3e7da3bc1f00194aa81fc00fc4916f229",
+  "impl": "0x4fd7e62edcf34e4f31e99ca0f6af84130947d3d7",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "9c24d0ff6059bf19e23d4b9475f63222ba833afddb5890ddb444b925431aa89f",
+  "contract_name": "BentCVXRewarder",
+  "abi_sha256": "df5aa8c48ebee4d993026f30bb3817474cd94663c244d7e2e2f64af03c41a99c"
+}

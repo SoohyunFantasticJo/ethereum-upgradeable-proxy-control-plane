@@ -1,0 +1,7 @@
+controller_type,count,tx_median,tx_mean,pct_of_resolved
+EOA,17599,39,8932,57.3
+Contract/Other,5015,32,4527,16.3
+Safe,6497,75,9584,21.2
+Timelock,1423,91,6156,4.6
+DAO/Governor,170,35,192,0.6
+UUPS-Opaque,8924,28,1954,

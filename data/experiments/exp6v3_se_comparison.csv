@@ -1,0 +1,5 @@
+variable,OR,p_standard,p_clustered,sig_changes
+log_tx,1.1591,0.0,0.0,
+is_uups,0.2914,0.0,0.0,
+is_beacon,1.2601,0.0,0.6347,YES
+contract_age_mo,0.9852,0.0,0.0151,

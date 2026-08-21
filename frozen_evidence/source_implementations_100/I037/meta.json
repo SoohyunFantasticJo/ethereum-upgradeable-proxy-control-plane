@@ -1,0 +1,20 @@
+{
+  "impl_id": "I037",
+  "proxy_address": "0xd6ab2de4b7e207f0e393c067cde7cc03bc770aab",
+  "impl": "0xf398303b3e682f930b063ab093c29e50c5eb533e",
+  "domain": "Mint_Burn",
+  "function": "safeMint",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "e0c4584b4180fd2d76d57c11d8793c17dc8a442af91694664eba690c98b709c8",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "SignPass",
+  "source_is_multifile": true,
+  "source_bytes": 155735,
+  "abi_sha256": "836fae778ebbc3826abacff9d98f36d8fbccd601373bfa7e5b61a98df0d19eac",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "safeMint(address,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000055d22d83752a9be59b8959f97fcf3b2cabca5094"
+}

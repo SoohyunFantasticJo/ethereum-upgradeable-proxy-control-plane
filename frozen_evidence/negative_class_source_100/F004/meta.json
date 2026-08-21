@@ -1,0 +1,12 @@
+{
+  "fp_id": "F004",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x6802df79bcbbf019fe5cb366ff25720d1365cfd3",
+  "impl": "0x4465f6f545ce5654362960e56d80ca6315de0072",
+  "domain": "Mint_Burn",
+  "function": "burn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "4e3c6b338d27064de586b7c6f4edf87a622e918342fa30d7237e5c85bd027c6e",
+  "contract_name": "BottoAccessPasses",
+  "abi_sha256": "7077df42680ea57a311f03ec10eb8febe79721d17bcd9dce9297e17d14d79cc5"
+}

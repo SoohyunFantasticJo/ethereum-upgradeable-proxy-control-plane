@@ -1,0 +1,12 @@
+{
+  "fp_id": "F001",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x32b2a50a93ce946fb447ea5cff37e3571e2ab8e0",
+  "impl": "0x9cadd64555e5eb74437bb54ec652b7cd85739e12",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "590f1dd658d5452ac6bc976354af19655958060f4d53896a3e942b2642427958",
+  "contract_name": "WrappedTokenScaled",
+  "abi_sha256": "4af2b2fb15bde238c781302c3a93f678365872a91e07b70eb8a806fe9b3c6dd3"
+}

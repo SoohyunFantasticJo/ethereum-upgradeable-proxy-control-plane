@@ -1,0 +1,165 @@
+{
+  "activity.parquet": {
+    "rows": 310186,
+    "size_mb": 17.12,
+    "columns": {
+      "contract_address": "str",
+      "tx_count": "Int64",
+      "unique_callers": "Int64",
+      "first_seen": "datetime64[us, UTC]",
+      "last_seen": "datetime64[us, UTC]",
+      "active_days": "Int64"
+    }
+  },
+  "controllers.parquet": {
+    "rows": 39628,
+    "size_mb": 5.14,
+    "columns": {
+      "proxy_address": "str",
+      "controller_address": "str",
+      "controller_type": "str",
+      "act": "str",
+      "resolution_depth": "int64",
+      "resolution_path": "str",
+      "safe_threshold": "float64",
+      "safe_owner_count": "float64",
+      "timelock_delay_hours": "float64",
+      "confidence": "str"
+    }
+  },
+  "creation_blocks.parquet": {
+    "rows": 40853,
+    "size_mb": 2.23,
+    "columns": {
+      "address": "str",
+      "creation_block": "Int64",
+      "creation_ts": "datetime64[us, UTC]"
+    }
+  },
+  "mis_components.parquet": {
+    "rows": 14582,
+    "size_mb": 0.62,
+    "columns": {
+      "proxy_address": "str",
+      "n_impls": "int64",
+      "n_transitions": "int64",
+      "interface_break": "float64",
+      "unverified_new_impl": "float64",
+      "n_unverified_impls": "int64"
+    }
+  },
+  "pbs.parquet": {
+    "rows": 39699,
+    "size_mb": 2.17,
+    "columns": {
+      "proxy_address": "str",
+      "controller_address": "str",
+      "controller_type": "str",
+      "n_detectable_domains": "int64",
+      "n_controlled_domains": "int64",
+      "controlled_domains": "object",
+      "pbs": "float64",
+      "attribution_method": "str",
+      "owner_matches_controller": "object",
+      "abi_available": "bool"
+    }
+  },
+  "privilege_domains.parquet": {
+    "rows": 39699,
+    "size_mb": 2.59,
+    "columns": {
+      "proxy_address": "str",
+      "impl": "str",
+      "proxy_type": "str",
+      "abi_available": "bool",
+      "domains": "str",
+      "n_domains": "int64"
+    }
+  },
+  "proxies.parquet": {
+    "rows": 46811,
+    "size_mb": 3.0,
+    "columns": {
+      "proxy_address": "str",
+      "is_contract": "bool",
+      "implementation_address": "str",
+      "admin_address": "str",
+      "beacon_address": "str",
+      "proxy_type": "str",
+      "has_eip1967_impl": "bool",
+      "has_eip1967_admin": "bool",
+      "has_eip1967_beacon": "bool",
+      "detection_method": "str"
+    }
+  },
+  "risk_metrics.parquet": {
+    "rows": 39628,
+    "size_mb": 3.53,
+    "columns": {
+      "proxy_address": "str",
+      "proxy_type": "str",
+      "controller_address": "str",
+      "controller_type": "str",
+      "act": "float64",
+      "cci_a": "float64",
+      "delay_hours": "float64",
+      "glr": "float64",
+      "pbs": "float64",
+      "n_detectable_domains": "float64",
+      "n_controlled_domains": "float64",
+      "attribution_method": "str",
+      "upgrade_count": "Int64",
+      "upgrade_frequency_percentile": "Float64",
+      "interface_break": "float64",
+      "unverified_new_impl": "float64",
+      "mis_observed": "Float64",
+      "mis_complete": "float64",
+      "exposure_base": "float64",
+      "control_risk_observed": "Float64",
+      "control_risk_complete": "float64",
+      "mce_lower_bound": "Float64",
+      "mce_complete": "float64",
+      "risk_component_count": "int64",
+      "risk_component_coverage": "float64",
+      "applicable_observed": "int64",
+      "applicable_total": "int64",
+      "tx_count": "Int64",
+      "unique_callers": "Int64",
+      "safe_threshold": "float64",
+      "safe_owner_count": "float64"
+    }
+  },
+  "upgrade_events_population_long.parquet": {
+    "rows": 99005,
+    "size_mb": 2.32,
+    "columns": {
+      "proxy_address": "str",
+      "seq": "int64",
+      "block_number": "int64",
+      "new_impl": "str"
+    }
+  },
+  "upgrades_population.parquet": {
+    "rows": 45557,
+    "size_mb": 1.63,
+    "columns": {
+      "proxy_address": "str",
+      "upgrade_count": "Int64",
+      "first_upgrade_ts": "datetime64[us, UTC]",
+      "last_upgrade_ts": "datetime64[us, UTC]",
+      "via_beacon": "str"
+    }
+  },
+  "upgrades_sampled_lineages.parquet": {
+    "rows": 200,
+    "size_mb": 0.04,
+    "columns": {
+      "proxy_address": "str",
+      "upgrade_count": "Int64",
+      "first_upgrade_ts": "datetime64[us, UTC]",
+      "last_upgrade_ts": "datetime64[us, UTC]",
+      "lineage": "object",
+      "via_beacon": "str"
+    }
+  }
+}

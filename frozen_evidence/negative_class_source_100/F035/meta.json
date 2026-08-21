@@ -1,0 +1,12 @@
+{
+  "fp_id": "F035",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x89a8fe072c1193a1c4cfbe4f3787f5681babf9ae",
+  "impl": "0x5ab4a3008e33d8b349ff7fd219f75c01d34ce0dc",
+  "domain": "Mint_Burn",
+  "function": "preSaleMint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "361d4bef928c0d22cf0453447ba8cd9c1b1ec9f3d180699587490e04a3cd7416",
+  "contract_name": "SamuRise",
+  "abi_sha256": "8f3b9f78f6530246ee461402ca4e99800e22a73aeadc3aeccdb19327b4f1a1ff"
+}

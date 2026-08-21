@@ -1,0 +1,12 @@
+{
+  "fp_id": "F063",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x28b5a0e9c621a5badaa536219b3a228c8168cf5d",
+  "impl": "0x555e272506c06e7e559d57418563742afe363ec8",
+  "domain": "Mint_Burn",
+  "function": "depositForBurn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "5c2f3009856c38d83df1f66e1899fd622999396e32f63e4dd78485776ff16d60",
+  "contract_name": "TokenMessengerV2",
+  "abi_sha256": "7b9276ba1f1da0628205bd275fb9b2b13acbd85180120bb108272f29d572a9b0"
+}

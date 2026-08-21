@@ -1,0 +1,12 @@
+{
+  "fp_id": "F058",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x4660e2026c64358addd648755001a620a8914e52",
+  "impl": "0xe889652901c555f3f9c921c5b9fb94e57c188134",
+  "domain": "Mint_Burn",
+  "function": "batchBurn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "5c193045283b2f0266adc1e7402165717e24fe83b2f87073acf50f9d70c20ec9",
+  "contract_name": "AssetContractShared",
+  "abi_sha256": "82320422c89af41abb5033fb4efb603f6be8e8274d6960cba1b80760f1fad0a1"
+}

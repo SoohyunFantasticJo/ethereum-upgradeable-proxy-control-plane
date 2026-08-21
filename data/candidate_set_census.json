@@ -1,0 +1,15 @@
+{
+  "all_erc1967_related_event_candidates": 1973215,
+  "full_candidate_population_with_observed_implementation_change_history": 1772089,
+  "direct_activity_filtered_population": 46811,
+  "population_with_upgrade_records": 45557,
+  "upgrade_events_in_population": 99005,
+  "note": "The full 1,973,215-address ERC-1967-related event candidate set is not included as row-level data. The excluded full-population upgrades.parquet contains the 1,772,089 candidates with at least one constructed implementation-change history. SQL recollection procedures are in sql/. Row-level processed data are provided for the 46,811 direct-activity-filtered population used in the reported analyses.",
+  "direct_activity_filtered_without_observed_implementation_change_records": 1254,
+  "no_history_by_proxy_type": {
+    "Beacon": 830,
+    "Custom/Opaque": 227,
+    "Transparent": 195,
+    "UUPS": 2
+  }
+}

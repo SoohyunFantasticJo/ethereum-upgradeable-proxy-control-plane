@@ -1,0 +1,12 @@
+{
+  "fp_id": "F022",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xc243d5ce20e73e25bf3d20f4c2c7cdafbcfe2a95",
+  "impl": "0x6d6f8323d898e69dfe0c6286fef9c870ca355916",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "cfdffe6ba2127575f2420c52f939c15eb6ae18d4b6639172aac752a951d32854",
+  "contract_name": "Mint_",
+  "abi_sha256": "c477abaa1d93d55ad43eaf4ccac6879a42336ea3b4fb4fff2c1b0e592e610e87"
+}

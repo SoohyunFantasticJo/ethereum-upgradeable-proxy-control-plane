@@ -1,0 +1,12 @@
+{
+  "fp_id": "F029",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x294258fa3e2905f38c7a605fd37ff18985a89d4a",
+  "impl": "0x322d01a9c7d89df29d1d9adcdc7f56fe92ba4115",
+  "domain": "Bridge_Message",
+  "function": "bridgeOFT",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "bc78b59f17c46a3437ae0d66105d125c7c378b3cb1cc21060d9c5a9f4b14a300",
+  "contract_name": "AgentVaultManagerOFT",
+  "abi_sha256": "c40d458e821677d418414e1bd8412258881867cfe714e638b87ced9d141133f1"
+}

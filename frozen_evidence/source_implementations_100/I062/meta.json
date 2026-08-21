@@ -1,0 +1,20 @@
+{
+  "impl_id": "I062",
+  "proxy_address": "0xfff9d7b0b6312ead0a1a993bf32f373449006f2f",
+  "impl": "0x159cfc49eba8c6342e7208534b53e67c21a43009",
+  "domain": "Ownership_Role",
+  "function": "setAdminPermission",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "31d3eeb9f60647860c5e7a2bd03b93890e9cc68165249764e367bbf251a92e30",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DfFinanceDeposits",
+  "source_is_multifile": true,
+  "source_bytes": 84148,
+  "abi_sha256": "8257381c8a84f5455785cad752f773786db57d2829e6c3bac56780f1c9538a45",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setAdminPermission(address,bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000dae0aca4b9b38199408ffab32562bf7b3b0495fe"
+}

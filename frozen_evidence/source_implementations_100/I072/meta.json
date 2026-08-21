@@ -1,0 +1,20 @@
+{
+  "impl_id": "I072",
+  "proxy_address": "0x312853485a41f76f20a14f927cd0ea676588936c",
+  "impl": "0xd5e165c91b576e72baa1c71746996ace81146a47",
+  "domain": "Fee_Parameter",
+  "function": "setTreasury",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "00f789995887b31af40c8a0dcd557d558d892318b75db836cca788f10a1a9c70",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PoolFactory",
+  "source_is_multifile": true,
+  "source_bytes": 114735,
+  "abi_sha256": "103856ad493aa8dbe3b152ed9ed3a93a1bd2f803cdb1e2ba1eb18dd54b159dda",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setTreasury(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000043a43d3404eac5fa1ec4f4bb0879495d500e390b"
+}

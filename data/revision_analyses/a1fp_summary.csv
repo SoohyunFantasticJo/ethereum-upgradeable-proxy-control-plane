@@ -1,0 +1,2 @@
+measure,n_sampled,sample_definition,integrity_ok,owner_gated_missed,owner_miss_rate,owner_miss_ci,role_gated_missed,privileged_missed_total,privileged_miss_rate,non_privileged_confirmed,non_privileged_rate,note
+PBS gating classification validity (negative-class sample),100,"MSGSENDER_CHECK 50 + PUBLIC_UNGATED 50, domain-proportional, seed=42",100,11,0.11,[6.3–18.6%],8,19,0.19,54,0.54,AI-assisted item-by-item source inspection; not human manual review

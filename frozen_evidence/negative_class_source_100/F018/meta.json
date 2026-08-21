@@ -1,0 +1,12 @@
+{
+  "fp_id": "F018",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xfff9d7b0b6312ead0a1a993bf32f373449006f2f",
+  "impl": "0x159cfc49eba8c6342e7208534b53e67c21a43009",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "31d3eeb9f60647860c5e7a2bd03b93890e9cc68165249764e367bbf251a92e30",
+  "contract_name": "DfFinanceDeposits",
+  "abi_sha256": "8257381c8a84f5455785cad752f773786db57d2829e6c3bac56780f1c9538a45"
+}

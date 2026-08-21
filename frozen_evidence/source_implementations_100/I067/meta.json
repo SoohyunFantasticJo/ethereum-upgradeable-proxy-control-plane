@@ -1,0 +1,20 @@
+{
+  "impl_id": "I067",
+  "proxy_address": "0xe6616436ff001fe827e37c7fad100f531d0935f0",
+  "impl": "0x2504c51c87265d2c9ed6b0646e809b3729e1e023",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "aab90c8752dec4a878c860bf9fb8cfe762e7f95d1369cc25ea82e9c47a87e89e",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "RarePizzas",
+  "source_is_multifile": true,
+  "source_bytes": 74920,
+  "abi_sha256": "3542a38796b128a36cb5f33a24fa959af2fd92bd080a9fd9ef56011b731a4d55",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000e36d4abdb6fb6b3b3bca4f347c12eb8a71dce700"
+}

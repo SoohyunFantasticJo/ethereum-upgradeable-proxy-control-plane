@@ -1,0 +1,20 @@
+{
+  "impl_id": "I085",
+  "proxy_address": "0x8db1d28ee0d822367af8d220c0dc7cb6fe9dc442",
+  "impl": "0x9ed27d7f260ee52668b209a15159045011c8d007",
+  "domain": "Fee_Parameter",
+  "function": "setFeeExcluded",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "ba9d31672ae2b866a0e6568dc299718eee268b1eee1f8a72d9741002f91b0e15",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "ETHPAD",
+  "source_is_multifile": false,
+  "source_bytes": 38153,
+  "abi_sha256": "71cfb6884a560c113d3616bb38a073fa6d6148097634034fd164e7eb5c4ab7f3",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setFeeExcluded(address,bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000d209d4c50c68d6df9a6eca34deb6ac712697a8dc"
+}

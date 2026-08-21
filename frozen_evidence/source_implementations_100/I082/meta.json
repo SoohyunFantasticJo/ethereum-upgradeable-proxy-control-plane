@@ -1,0 +1,20 @@
+{
+  "impl_id": "I082",
+  "proxy_address": "0xd9744bd49248d78b424ac1052145017e5e821c10",
+  "impl": "0x3cc4b318a852c1c0a5a45abcd260fab136ab2784",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "b29d01efafd35324c16f1458b4899b3d095ec7900345051a401e6a73ae034f2b",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DCBLiqLocker",
+  "source_is_multifile": true,
+  "source_bytes": 67443,
+  "abi_sha256": "eadb5572e65ffa603b412832b18c6005f145c0ebd136bbc6dc88d715178029cf",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000006cedbcf28759056190d11344daa8874449fcab2b"
+}

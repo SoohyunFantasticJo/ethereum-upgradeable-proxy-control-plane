@@ -1,0 +1,12 @@
+{
+  "fp_id": "F032",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x4298449e248acdcb9da49bd452624b596ed56097",
+  "impl": "0xf04c3d441f3bb880adc5a73cb4c1b4a4048cbfa1",
+  "domain": "Mint_Burn",
+  "function": "presaleMintStep",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "859bff075b1ea3a1936f4553d05f420c72a1f1cf574009e11dc858b46b22a46b",
+  "contract_name": "Grumpies",
+  "abi_sha256": "dc53356b02c383fe739f40269dc2316b49db6c69677531958823478404baa2a7"
+}

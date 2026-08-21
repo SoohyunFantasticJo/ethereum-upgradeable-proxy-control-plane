@@ -1,0 +1,12 @@
+{
+  "fp_id": "F077",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xf51551afd112a50fc5eda0454111078fe6e6096e",
+  "impl": "0xd29ed48868e393248645680ee4432999812eb30e",
+  "domain": "Pause",
+  "function": "unpause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "b0674d57747c78da56b80978e486b89ffcec9479e67441b99abeeb5abec8753b",
+  "contract_name": "ERC20Inbox",
+  "abi_sha256": "5485d59ba0ca55dc3d3bd4b868a5050198a4f217d0a235ac8f88f75536d4935f"
+}

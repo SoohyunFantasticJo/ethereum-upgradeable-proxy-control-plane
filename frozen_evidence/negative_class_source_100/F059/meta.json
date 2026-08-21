@@ -1,0 +1,12 @@
+{
+  "fp_id": "F059",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x3b3ee1931dc30c1957379fac9aba94d1c48a5405",
+  "impl": "0xe7c29cba93ef8017c7824dd0f25923c38d08065c",
+  "domain": "Mint_Burn",
+  "function": "mintWithCreatorPaymentFactory",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "c69e176b4123fee136956309462d3bcb470e02f58bd9a74b321e7b5929414624",
+  "contract_name": "FNDNFT721",
+  "abi_sha256": "8115d735d06a454d484bcc978bb6ccf019cfd790488510e38bb9a2ab198d2b46"
+}

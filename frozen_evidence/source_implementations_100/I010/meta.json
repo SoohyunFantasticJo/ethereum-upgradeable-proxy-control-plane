@@ -1,0 +1,20 @@
+{
+  "impl_id": "I010",
+  "proxy_address": "0x0220b1ea1b56ece8e2b62c8965659f0a621e9ebd",
+  "impl": "0x0e50f686ce9cc8ec59dbe42f0e957716e2cec079",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "da31adf12154a730b9e367efb0a934e87d927e346c9de2dba0dcceec06cdaec2",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "HypXERC20Lockbox",
+  "source_is_multifile": true,
+  "source_bytes": 150802,
+  "abi_sha256": "cf6f0d35269d388e772ea536be35b3e13d69ebef68f9750ece1b46eb08d18411",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000d1e6626310fd54eceb5b9a51da2ec329d6d4b68a"
+}

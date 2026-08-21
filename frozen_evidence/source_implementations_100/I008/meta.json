@@ -1,0 +1,20 @@
+{
+  "impl_id": "I008",
+  "proxy_address": "0xff7c59e2b5e2b08731b7cd6d61f0155957875dc7",
+  "impl": "0x61b35af29c4430d9813690e339e9b61907badbc1",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "12880e3694a12010d2b2e190ab63ab307e30b8a7f4d4bcb29c2971de77619bce",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DXNPotUUPS_V2",
+  "source_is_multifile": true,
+  "source_bytes": 73564,
+  "abi_sha256": "7d42d2b2b3d80e7c1d39d82bab56fb177b7e45d76a9d90e1f000442c0e4b456c",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000026101b3ba6d52895ab38fd9423c0805f2de917e9"
+}

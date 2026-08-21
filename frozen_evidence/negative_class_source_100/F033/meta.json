@@ -1,0 +1,12 @@
+{
+  "fp_id": "F033",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x6828b40960a7ef5ac8efc0e9a139ceeb91dc9ebf",
+  "impl": "0x6bdb94790bc8c1eef0b18db29966e624cf372615",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "6a40826baad97597c64f4a1258f4e6766ae43e70288e192388195c4663f0694d",
+  "contract_name": "Raccoons",
+  "abi_sha256": "d1b9f7beb25fb6dea8a4af2936eb65c335306ec46710216d82c7e74adaeabe8d"
+}

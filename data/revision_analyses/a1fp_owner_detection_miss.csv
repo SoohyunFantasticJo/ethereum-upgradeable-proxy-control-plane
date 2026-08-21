@@ -1,0 +1,4 @@
+pipeline_class,n_sampled,review_owner_gated,review_role_gated,owner_miss_rate,owner_miss_ci,privileged_miss_rate,privileged_miss_ci
+MSGSENDER_CHECK,50,1,4,0.02,[0.4–10.5%],0.1,[4.3–21.4%]
+PUBLIC_UNGATED,50,10,4,0.2,[11.2–33.0%],0.28,[17.5–41.7%]
+TOTAL,100,11,8,0.11,[6.3–18.6%],0.19,[12.5–27.8%]

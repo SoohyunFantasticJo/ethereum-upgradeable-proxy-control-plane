@@ -1,0 +1,20 @@
+{
+  "impl_id": "I007",
+  "proxy_address": "0xada8bd41d5a5969a9797446425ae086cb9c506d9",
+  "impl": "0xf273008dd34e21039dcc23b7d1a4235d57ff9aa0",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "d8b6a58ee221004e29760248d183f566e2cae434bfc5f1f6bb169abc2468fc01",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PrizeVault",
+  "source_is_multifile": true,
+  "source_bytes": 73496,
+  "abi_sha256": "f3f53c735548446e54e5041f7fdc23759078b2b0d472cd76fd5b37a26be0e8e9",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000a45d808eafde8b8e6b6b078fd246e28ad13030e8"
+}

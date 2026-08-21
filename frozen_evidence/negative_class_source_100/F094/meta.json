@@ -1,0 +1,12 @@
+{
+  "fp_id": "F094",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x89b185485b9961a9177260174de6d95a5101be71",
+  "impl": "0x33c85f51b3d5b80d650add4e46255dbecd07c977",
+  "domain": "Oracle",
+  "function": "feedOraclePrice",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "54078457fb69bb1a119d25d2bc1a9d3f8fb6a350011b625099e8066e4b187b7b",
+  "contract_name": "XAnchorBridge",
+  "abi_sha256": "1566eafac991e3d065312b6ab5739d644dd8a3451aa88f67f0c03b75848d6661"
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F070",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x7492e30d60d96c58ed0f0dc2fe536098c620c4c0",
+  "impl": "0x7c74dfe39976dc395529c14e54a597809980e01c",
+  "domain": "Mint_Burn",
+  "function": "adminMintAirdrop",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "26788408d81b56475a612b25b9170aea5034b057fc5875085d53aadd3dfe4748",
+  "contract_name": "ERC721Drop",
+  "abi_sha256": "ccf447949fdef99755108f5916a80edfc1dd9e76190f2ae4849bb1c15b654d95"
+}

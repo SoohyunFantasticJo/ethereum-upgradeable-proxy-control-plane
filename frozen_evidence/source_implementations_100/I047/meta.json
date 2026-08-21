@@ -1,0 +1,20 @@
+{
+  "impl_id": "I047",
+  "proxy_address": "0x06e54ada21565c4f2ebe2bc1e3c4bd04262a4616",
+  "impl": "0x36b2224904dfa116e27194cc9877eb11aa474bb8",
+  "domain": "Bridge_Message",
+  "function": "setCrossChainGasLimit",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "538b3ad9b4bd397f2a8a696f8c29576bec0440d264830923e564526f80764173",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "L1Comptroller",
+  "source_is_multifile": true,
+  "source_bytes": 45268,
+  "abi_sha256": "2221328921b12911df7f2a50d0bc0bc13b6ee0d2fe86bad9bccb3c53afa82836",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setCrossChainGasLimit(uint32)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000b76e40277b79b78dfa954cbec863d0e4fd0656ca"
+}

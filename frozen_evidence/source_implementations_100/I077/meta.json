@@ -1,0 +1,20 @@
+{
+  "impl_id": "I077",
+  "proxy_address": "0x67051bb2602793e1b183bc414acdccebaa224433",
+  "impl": "0x6aa7557a9605c905d9372c8f30970d55fe35e505",
+  "domain": "Bridge_Message",
+  "function": "addBridge",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "05d5eb871b96ce7aedef54d4ee2c05b7a3d083883e76221ff1522f157dfb979d",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "HypNative",
+  "source_is_multifile": true,
+  "source_bytes": 161750,
+  "abi_sha256": "3313ed045442d2975c4f3eb0908912cdb206819f49447ddce1d4364dd6994271",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "addBridge(uint32,address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000df1d4b4279f41b24925314e726152bb252040156"
+}

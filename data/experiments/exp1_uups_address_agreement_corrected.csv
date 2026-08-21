@@ -1,0 +1,4 @@
+subset,n,match,mismatch,rate_pct,wilson_ci,note
+source-confirmed onlyOwner,65,62,3.0,95.4,[87.3–98.4%],PRIMARY — do not call this 'controller resolution precision'
+"ROLE-classified, resolved via owner() fallback",2,2,0.0,100.0,,excluded from primary result
+UUPS-Opaque address recovery,120,0,,0.0,[0.0–3.1%],under this study's owner/enumerable-role procedure only

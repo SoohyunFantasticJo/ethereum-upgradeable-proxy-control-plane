@@ -1,0 +1,20 @@
+{
+  "impl_id": "I069",
+  "proxy_address": "0xf52834404a51f5af1cdbeedaa95b60c8b2187ba0",
+  "impl": "0xc3d127c37957492955c11e15ccf1d2f20010230f",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "32f498cf345b28f8bd2a6793888c6041966a5cc2b48ee56955136a87a6e1adb5",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "IdleCDOInstadappLiteVariant",
+  "source_is_multifile": true,
+  "source_bytes": 112896,
+  "abi_sha256": "4cb07a68480bad9468a9f1a863c79efdf18e958125e426c0e03dd6972b4bb888",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000fb3bd022d5dacf95ee28a6b07825d4ff9c5b3814"
+}

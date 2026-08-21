@@ -1,0 +1,12 @@
+{
+  "fp_id": "F025",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x55573fa1aa85ee3d4e85156c38a02d4deca95ced",
+  "impl": "0x9aa2ecbdaa3d2c678ddd84751e0ad428a6383266",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "cd8d966c41552e56da372a28d5bf978f6b5f8c6cd476298900387f9f5a234bc5",
+  "contract_name": "SoftVault",
+  "abi_sha256": "0b0d7ea8318819778af5f1f312ca01e240a1137f70c84472d4516ca8b33385d5"
+}

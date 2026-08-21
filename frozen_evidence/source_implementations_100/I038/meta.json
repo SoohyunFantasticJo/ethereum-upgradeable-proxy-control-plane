@@ -1,0 +1,20 @@
+{
+  "impl_id": "I038",
+  "proxy_address": "0x16be924a3af57e1c293818894810b591adff82b1",
+  "impl": "0xe77d6f93c3bd95ac939c916771a0ceecabff90eb",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "2a5e98a7aba767746925ea6e7f7d876a1e75b4b4bc68cca0ad66ce42a9873a91",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "X404Hub",
+  "source_is_multifile": true,
+  "source_bytes": 123050,
+  "abi_sha256": "3abb5199bc3971c4172101c2d8c22151e37c9a1b795631bd2ba261f39ba68db5",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000093b7867a0de4de04ac7497db7c14a470e12516b0"
+}

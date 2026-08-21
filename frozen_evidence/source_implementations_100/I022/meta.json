@@ -1,0 +1,20 @@
+{
+  "impl_id": "I022",
+  "proxy_address": "0x37f3855ef805739189cc2dd9f1435a6cd8af87ce",
+  "impl": "0x195e970a68e14ebe8d27cdf92286443cd8122eb2",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "67c145faac247373863a6a94877917149b763118aedd9ab9b10258af19766b91",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "Balance",
+  "source_is_multifile": true,
+  "source_bytes": 92654,
+  "abi_sha256": "003249e2e6d97bf9d913a01e03993464d2218e97976d72b6f30f7bc9e6878f90",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000ea00a483b4cfc4b31977bd02eadaef0964a3c85c"
+}

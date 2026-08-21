@@ -1,0 +1,20 @@
+{
+  "impl_id": "I086",
+  "proxy_address": "0x968c9090a217786f414025cef11540f801f38ee1",
+  "impl": "0x7a4cdea27964491f32a09f835116614d2c8dbf69",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "4b2eaa222aae047a12258077b572085827db650857b4473f7373f6c865d643f2",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "LendingMigrator",
+  "source_is_multifile": true,
+  "source_bytes": 78886,
+  "abi_sha256": "20241bc2a052d84e5b7383850ab1807626c121285be7ef5d286390ad75cead61",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000e6b80f77a8b8fcd124ab748c720b7eaea83ddb4c"
+}

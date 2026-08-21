@@ -1,0 +1,12 @@
+{
+  "fp_id": "F005",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xd1b78d9c30671a8cf3a1fcc64de59d17f54a82c9",
+  "impl": "0x6710016c8dd9075f1be5f3f229a9439180019e0f",
+  "domain": "Mint_Burn",
+  "function": "burnForPhysical",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "c5e00564136b9851a9b7a8c8cc689825a397bd8bf88b3c3ab96a3c1383dd11d5",
+  "contract_name": "ITEM",
+  "abi_sha256": "a22b1b9a3d77ead1167fcc2d29fceb994c9f572bd666e345762b0d1d3dfbdbee"
+}

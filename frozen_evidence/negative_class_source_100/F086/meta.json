@@ -1,0 +1,12 @@
+{
+  "fp_id": "F086",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x813d0b40cf2022ccaf7451220abe7c7efb01d0ee",
+  "impl": "0x7a776fe72e75fece6ecab154e823b30f28653caa",
+  "domain": "Pause",
+  "function": "pause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "4584b3f31047cade874ddfe692ea09daf30c56ec8e36ae8af9f3ca53a3a99906",
+  "contract_name": "VerifyingPaymaster",
+  "abi_sha256": "16fe741e6684597446c602548ded94e5107c50a58d01656362ecde0b82845e24"
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F081",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x828c71bc1d7a34f32ffa624240633b6b7272c3d6",
+  "impl": "0x431ceb4ec80752304e7f19e72eb599074cf5a202",
+  "domain": "Pause",
+  "function": "pause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "9d4e25082e1904b5e8435b432251094fa75b498a80625b8f2a9e2e9335a33a12",
+  "contract_name": "RollupAdminLogic",
+  "abi_sha256": "c86586c5f0518ed91fbf8206201833286047ccbac22c9d8a030ba3e39687e0c5"
+}

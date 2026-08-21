@@ -1,0 +1,12 @@
+{
+  "fp_id": "F053",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xd0a12bc603da38c3f777a7ef8a6a070b59fb7b65",
+  "impl": "0x7afa57a10293afcbc20ca2272b5c7945b2e4f4a8",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "4ffa9868ec43074f9dc0408858c0197508c328cf990d95422c82f010ab0548c3",
+  "contract_name": "LevErc20",
+  "abi_sha256": "3e9080808329547e5c4d776ce1ff9f1e8262ab63db29ce7cd1c792ca5fa1c75a"
+}

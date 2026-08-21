@@ -1,0 +1,12 @@
+{
+  "fp_id": "F031",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xef2a435e5ee44b2041100ef8cbc8ae035166606c",
+  "impl": "0x4a5d61aba7d845bc71d4e2f2dd7c35d9c5fb55b8",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "65cea291e78d1e993d3a532f6d2433c92681e378d0ddbd82e8c95628d46ae7cf",
+  "contract_name": "AlignedLayerServiceManager",
+  "abi_sha256": "085a7a7db277ca715f97461c31bc37ca0a1dbd9009aedc9cecdff72f0192d56b"
+}

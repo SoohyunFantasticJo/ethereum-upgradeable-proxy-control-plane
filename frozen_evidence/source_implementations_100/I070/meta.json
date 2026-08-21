@@ -1,0 +1,20 @@
+{
+  "impl_id": "I070",
+  "proxy_address": "0xcaf7d2ae2c8de1512b2bd392eebb0b95192b2262",
+  "impl": "0x7545202873b706317ca8ccc7479fb4b21098b205",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "3ec41682f80a8fc66599f14e9ad3c9726d0f384b644f4e2e3f0e8c381ee18948",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "CampaignFactory",
+  "source_is_multifile": true,
+  "source_bytes": 51845,
+  "abi_sha256": "edc86c89951cb17a80c0bef22d7114c649fd5278097d5318ca03652b41c0c94f",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000003d305b896cc8f031118e0b535e3cd2078ef5a6d9"
+}

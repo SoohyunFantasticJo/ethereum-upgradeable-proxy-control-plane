@@ -1,0 +1,20 @@
+{
+  "impl_id": "I013",
+  "proxy_address": "0x8f051ca72a3440d83b18e71c3e59676203ab8f91",
+  "impl": "0xd5390300c5db71f80d46f0fa9983fc72d4d1e3da",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "ae27c6b614ba1246153b7e96f4f901c02e5c407d7ec814122a15247ad5b681e4",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "KATOFTUpgradeable",
+  "source_is_multifile": true,
+  "source_bytes": 174027,
+  "abi_sha256": "df18c3f305957ba4ba50d8f3d8851f760fca541fcc8cc0d4c74f8057ec566d54",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000d0673f989bc3ba9314d0aaf28bfc84e99b7898cc"
+}

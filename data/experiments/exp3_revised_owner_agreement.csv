@@ -1,0 +1,2 @@
+measure,n_total,n_comparable,n_same,rate_pct,wilson_ci,excluded_not_owner_authorized_uups,excluded_controller_unresolved,excluded_owner_unresolved,prior_reported,agreement_with_prior_pipeline,snapshot_block
+owner/controller same-address agreement (independent recheck),189,180,130,72.2,[65.3–78.2%],4,5,0,133/189 = 70.4%,179/180,25667393

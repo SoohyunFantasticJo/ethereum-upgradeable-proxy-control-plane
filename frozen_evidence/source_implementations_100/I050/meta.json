@@ -1,0 +1,20 @@
+{
+  "impl_id": "I050",
+  "proxy_address": "0x948b9645409072f75da0d023caf8044e01b37851",
+  "impl": "0x0c1d27f5ea7d6f4dd69976838e254091c3045ba1",
+  "domain": "Ownership_Role",
+  "function": "setAdmin",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "f2617fadd427240d1cf97f0fae87c973eee1ac0179bcfbb118b54fbdd3d90285",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PresaleV1",
+  "source_is_multifile": true,
+  "source_bytes": 58587,
+  "abi_sha256": "d46c2eb2d5e06b48bf1801800e4703f44713cfc8e591d2d073f1edaafa3894ab",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setAdmin(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000006a6217bba443130d2af479415934d7317591cc9d"
+}

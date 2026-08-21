@@ -1,0 +1,20 @@
+{
+  "impl_id": "I009",
+  "proxy_address": "0xfbccac20483da7c53bc95ec3e1ac4d26b5860b7a",
+  "impl": "0x47eae746d7582dad692b806fdca59da6fc6a7194",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "fc4f2e49a6ed66515ef874cbd28c5fb2a6a3749b007e04683355d1cc55a74ce6",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "NttManager",
+  "source_is_multifile": true,
+  "source_bytes": 313498,
+  "abi_sha256": "eb3e799679b34373d4b0d1d5b3ae98731d3a6c825589dffd70b6f63bd644b914",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000e0c92040af6615536cd2e870b0355fb601b865fb"
+}

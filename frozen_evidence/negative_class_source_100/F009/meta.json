@@ -1,0 +1,12 @@
+{
+  "fp_id": "F009",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xff7c59e2b5e2b08731b7cd6d61f0155957875dc7",
+  "impl": "0x61b35af29c4430d9813690e339e9b61907badbc1",
+  "domain": "Mint_Burn",
+  "function": "executeBuyBurn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "12880e3694a12010d2b2e190ab63ab307e30b8a7f4d4bcb29c2971de77619bce",
+  "contract_name": "DXNPotUUPS_V2",
+  "abi_sha256": "7d42d2b2b3d80e7c1d39d82bab56fb177b7e45d76a9d90e1f000442c0e4b456c"
+}

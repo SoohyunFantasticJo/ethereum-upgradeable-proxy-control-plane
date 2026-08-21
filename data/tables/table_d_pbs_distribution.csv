@@ -1,0 +1,2 @@
+n_proxies,pbs_mean,pbs_median,pbs_std,pbs_eq_1_count,pbs_eq_1_pct,single_owner_match_count,definitional_upgrade_only_count,pbs_eq_1_domains_ge2_count,pbs_eq_1_domains_ge2_total,pbs_eq_1_domains_ge2_pct,pbs_eq_1_domains_ge3_count,pbs_eq_1_domains_ge3_total,pbs_eq_1_domains_ge3_pct,som_mean_domains,som_domains_ge2_pct,som_domains_ge3_pct
+39699,0.8052778707392174,1.0,0.30235625816177575,27712,69.80528476787828,12396,27303,12396,24383,50.838699093630815,8684,16654,52.143629158160195,3.2512907389480477,100.0,70.05485640529203

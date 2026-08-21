@@ -1,0 +1,6 @@
+gating_kind,functions,addr_resolved,comparable,same_as_controller,same_rate
+OWNER,437,429,429,303,70.6
+ROLE,71,13,13,9,69.2
+OTHER_MODIFIER,32,0,0,0,
+MSGSENDER_CHECK,167,0,0,0,
+PUBLIC_UNGATED,140,0,0,0,

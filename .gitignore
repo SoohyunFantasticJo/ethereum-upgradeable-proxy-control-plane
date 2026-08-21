@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+.DS_Store
+.ipynb_checkpoints/
+build/
+dist/
+
+generated/

@@ -1,0 +1,2 @@
+model,n_before_fix,n_creation_missing,n_after_fix,issue
+cohort specification,30704,241,30463,missing deployment_year records were absorbed into reference-year dummy

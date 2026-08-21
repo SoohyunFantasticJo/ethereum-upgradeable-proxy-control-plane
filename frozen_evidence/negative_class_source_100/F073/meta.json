@@ -1,0 +1,12 @@
+{
+  "fp_id": "F073",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xcaf7d2ae2c8de1512b2bd392eebb0b95192b2262",
+  "impl": "0x7545202873b706317ca8ccc7479fb4b21098b205",
+  "domain": "Pause",
+  "function": "pause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "3ec41682f80a8fc66599f14e9ad3c9726d0f384b644f4e2e3f0e8c381ee18948",
+  "contract_name": "CampaignFactory",
+  "abi_sha256": "edc86c89951cb17a80c0bef22d7114c649fd5278097d5318ca03652b41c0c94f"
+}

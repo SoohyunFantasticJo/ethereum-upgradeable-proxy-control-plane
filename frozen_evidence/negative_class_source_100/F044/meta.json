@@ -1,0 +1,12 @@
+{
+  "fp_id": "F044",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x58e8dcc13be9780fc42e8723d8ead4cf46943df2",
+  "impl": "0x84b0c75c1f6211450fec7289c32d717adadd702a",
+  "domain": "Mint_Burn",
+  "function": "burn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "d32923d9ca26031420dfcf5ba8f3f71c28a442329394edc7fc591cac28bccf3f",
+  "contract_name": "RelayerRegistry",
+  "abi_sha256": "9ace24006d7af602fc9237cdeda1e948c10f58781b6a7da77b5c200bb64f3be3"
+}

@@ -1,0 +1,6 @@
+weighting,population,interface_break_judgable_n,interface_break_count,interface_break_pct,unverified_n,unverified_count,unverified_pct,proxies_with_history_total,upgraded_2plus_total
+proxy_weighted,all analyzed proxies (beacon lineage replicated per proxy),10745,6385,59.42298743601675,14582,5923,40.61857084076259,1772089,25633
+unique_weighted,direct proxies + one row per unique beacon,7364,3610,49.022270505160236,10062,3947,39.226793877956666,1772089,25633
+direct_only,non-beacon proxies (direct Upgraded events),7218,3533,48.947076752563035,9864,3867,39.20316301703163,1772089,25633
+beacon_proxy_weighted,beacon-propagated proxies (replicated),3527,2852,80.86192231358095,4718,2056,43.57778719796524,1772089,25633
+beacon_unique,unique beacons only,146,77,52.73972602739726,198,80,40.4040404040404,1772089,25633

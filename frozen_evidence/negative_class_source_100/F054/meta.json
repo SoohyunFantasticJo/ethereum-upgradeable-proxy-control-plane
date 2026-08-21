@@ -1,0 +1,12 @@
+{
+  "fp_id": "F054",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x65beec116a625e2f68b6c04313105fe10f510135",
+  "impl": "0xec077f77af3e23aed87bb57b397f6e807e22cc77",
+  "domain": "Mint_Burn",
+  "function": "mintAllowlist",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "4a5b5f3ce8028bf72aa475d148b09f5a969f9c5fdefa1e944c8ad86d61bec968",
+  "contract_name": "ABDrop6",
+  "abi_sha256": "bfa5716740dcebeafe77b16ea77e1439b619fb40c6917fdde8544d2ae67e8492"
+}

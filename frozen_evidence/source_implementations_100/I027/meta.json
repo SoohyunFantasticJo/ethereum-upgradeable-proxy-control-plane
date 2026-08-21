@@ -1,0 +1,20 @@
+{
+  "impl_id": "I027",
+  "proxy_address": "0xfba0e9a35b6eecf30cab7047f0dddb106cfc7a55",
+  "impl": "0x0dcb7c5f4020785ab4538a13b66b4990d0615e82",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "35b76404fd464944a60211e162d1bd22226253ee3158c5a39f9d34dabd40828e",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "BeaconTimelockTrigger",
+  "source_is_multifile": true,
+  "source_bytes": 151903,
+  "abi_sha256": "882e07dba6460369fa092f54702420a9380da24cf77615f3bc6ec8d86933343e",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000b4ff7e0830f8d2fcf1fa3778754149127c5b6e9b"
+}

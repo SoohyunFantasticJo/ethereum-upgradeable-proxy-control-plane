@@ -1,0 +1,6 @@
+rule,control_risk_eq1_n,observed_n,pct_of_total_39628,pct_of_observed,pct_of_full_pop_46811
+base,34274,39628,86.5,86.5,73.2
+drop_1dom_pbs,27299,39586,68.9,69.0,58.3
+drop_pbs,24888,39511,62.8,63.0,53.2
+drop_ccia,31856,39628,80.4,80.4,68.1
+drop_both,21147,39296,53.4,53.8,45.2

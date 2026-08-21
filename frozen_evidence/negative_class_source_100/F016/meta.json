@@ -1,0 +1,12 @@
+{
+  "fp_id": "F016",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xc1d7a926635081d24f232969379556e08d87e10a",
+  "impl": "0xaf46a10963620ef537031ce71303354692f18615",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "3b0f1d9c8d65abcdaa753e13500596dc87939d4267212e678ba847b69d90ee5d",
+  "contract_name": "SpectraWrappedAuraVault",
+  "abi_sha256": "7e9f4c10173e1f096c4b157d5adf2dbe72e69ee7c077bd756bb1e3b6bb55c72c"
+}

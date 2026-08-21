@@ -1,0 +1,12 @@
+{
+  "fp_id": "F046",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x5c28366e45e73c3c651642b07af612fc75bd9bf7",
+  "impl": "0x5273b493d81c1d2edff9093c8dc634637918317d",
+  "domain": "Mint_Burn",
+  "function": "freeMint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "dd3c0320214ebccdd56785f5d60e89698791c0c5b1e43dc957eb1c89ca628d61",
+  "contract_name": "NFTSale",
+  "abi_sha256": "340bcb2d8e88e7502120343500b80d3d85cd44d6d823d676338e8e9aef859a75"
+}

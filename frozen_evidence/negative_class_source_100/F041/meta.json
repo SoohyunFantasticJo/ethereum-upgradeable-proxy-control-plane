@@ -1,0 +1,12 @@
+{
+  "fp_id": "F041",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xd0bbc3a811e3a3502a07b130346dcc4cc9355c95",
+  "impl": "0xb9e65b8319233351acc93a1bd0bc0b4220fb6bc4",
+  "domain": "Treasury",
+  "function": "withdrawToken",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "645720a67c8968b1ab930c141b2021513645d34adc4b34c560fe6d7c76c80308",
+  "contract_name": "MSlDepositVault",
+  "abi_sha256": "0f0b6eec55b95faceb6c904f6a7a200d15b7fe72a8fa77ff5e258083a3ad0af4"
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F051",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x6e8c260cb878489c8066dd75536e5e9b5ca4c288",
+  "impl": "0xca6f24a651bc4ab545661a41a81ef387086a34c2",
+  "domain": "Mint_Burn",
+  "function": "mintMembership",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "89ff663e83227689c5e6b56243207300441f827ff57b59e872966ef8b6e13a92",
+  "contract_name": "BAGMembership",
+  "abi_sha256": "9cd18660a1385320511d1e7df0558b4772f47544721155c83df9dc8429debee0"
+}

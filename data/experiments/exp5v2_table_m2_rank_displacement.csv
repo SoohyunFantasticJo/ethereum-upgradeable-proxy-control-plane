@@ -1,0 +1,2 @@
+metric,n_controllers,median,p90,p95,p99,n_shift_gt100,pct_shift_gt100,n_shift_gt1000,top100_overlap
+rank displacement (Exposure vs MCE_base),11996,40.0,60.0,65.0,680.5,498,4.2,75,97

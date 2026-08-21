@@ -1,0 +1,8 @@
+definition,n_max_risk,pct_processed,mean_value,median_value
+"Base (max, observed)",34260.0,86.5,0.9809,1.0
+Mean of axes,,,0.8556,0.9612
+Geometric mean of axes,,,0.8247,0.9596
+"Max, drop binary MIS",31361.0,79.1,0.8761,1.0
+GLR cap 24h (Timelock only),,,0.2262,0.0
+GLR cap 72h (Timelock only),,,0.343,0.2498
+GLR cap 168h (Timelock only),,,0.4338,0.3725

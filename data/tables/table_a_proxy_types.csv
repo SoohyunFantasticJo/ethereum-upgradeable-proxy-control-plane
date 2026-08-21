@@ -1,0 +1,6 @@
+proxy_type,n_proxies,pct
+UUPS,19497,41.65
+Transparent,14152,30.23
+Custom/Opaque,6843,14.62
+Beacon,6052,12.93
+EOA/NonContract,267,0.57

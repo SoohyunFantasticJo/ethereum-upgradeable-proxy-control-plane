@@ -1,0 +1,5 @@
+controller_type,n,effective,not_effective,effective_rate,criterion
+Safe,6497,5489,1008,0.8449,threshold >= 2
+Timelock,1423,1005,418,0.7063,delay >= 24h
+DAO/Governor,170,0,170,0.0,execution path unverified - excluded
+TOTAL (governance),8090,6494,1596,0.8027,

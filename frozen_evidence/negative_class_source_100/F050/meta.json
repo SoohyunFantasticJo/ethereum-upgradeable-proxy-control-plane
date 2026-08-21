@@ -1,0 +1,12 @@
+{
+  "fp_id": "F050",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x871770e3e03bfaefa3597056e540a1a9c9ac7f6b",
+  "impl": "0x851bf5940ff334e9e5e6e240ca3f78057e287377",
+  "domain": "Mint_Burn",
+  "function": "BurnRootx_mintSrootx",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "59051f3a8586b3357c12b0d7a5c5c519c357286f6b8fe2b04fd49336db2cb97e",
+  "contract_name": "BearXNFTStaking",
+  "abi_sha256": "1268bd48e0bde0a26b61d8244db21241a3102c6808353f5d7cf238b30f7402bf"
+}

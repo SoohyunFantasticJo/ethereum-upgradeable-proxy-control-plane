@@ -1,0 +1,4 @@
+measure,gini,n50
+Direct activity only,0.6342,796
+Candidate MCE baseline,0.6307,819
+Candidate MCE type-axis-defined,0.625,852

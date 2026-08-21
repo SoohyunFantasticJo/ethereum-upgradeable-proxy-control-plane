@@ -1,0 +1,12 @@
+{
+  "fp_id": "F078",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xfe8de16f2663c61187c1e15fb04d773e6ac668cc",
+  "impl": "0xd0402b29d7bbafebbcee32970cac3a5234b8515d",
+  "domain": "Pause",
+  "function": "unpause",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "7fbcf8b10eb4aba2d064dff723d144845221c0a2d8b42920988303c09abbc0d3",
+  "contract_name": "MEdgeDepositVault",
+  "abi_sha256": "317d76cce7c8389e9e567fa41df19094ac0d4a9b48ef1f5d32b1d7b7277865f6"
+}

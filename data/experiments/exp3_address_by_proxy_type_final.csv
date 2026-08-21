@@ -1,0 +1,5 @@
+proxy_type,decidable,same_address,different_address,same_rate,wilson_ci_low,wilson_ci_high
+Transparent,115,65,50,0.565217,0.473956,0.652262
+UUPS,63,63,0,1.0,0.942527,1.0
+Beacon,2,2,0,1.0,0.342372,1.0
+TOTAL,180,130,50,0.722222,0.652665,0.782492

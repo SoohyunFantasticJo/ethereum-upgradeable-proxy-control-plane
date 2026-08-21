@@ -1,0 +1,70 @@
+paper_ref,metric,paper_value,computed_value,match
+Fig. 5 / Table 11,"PBS = 1 (all PBS-eligible), numerator",27712,27712,True
+Fig. 5 / Table 11,"PBS = 1 (all PBS-eligible), denominator",39699,39699,True
+Fig. 5 / Table 11,"PBS = 1 (>=2 domains), numerator",12396,12396,True
+Fig. 5 / Table 11,"PBS = 1 (>=2 domains), denominator",24383,24383,True
+Fig. 5 / Table 11,"PBS = 1 (>=3 domains), numerator",8684,8684,True
+Fig. 5 / Table 11,"PBS = 1 (>=3 domains), denominator",16654,16654,True
+Table 15,"CSW = 1 baseline, numerator",34274,34274,True
+Table 15,"CSW = 1 baseline, denominator",39628,39628,True
+Table 2,direct-activity-filtered candidates,46811,46811,True
+Table 2,implementation-history records,45557,45557,True
+Table 2,PBS-eligible records,39699,39699,True
+Table 2,controller-pipeline records,39628,39628,True
+Table 2,PBS/controller intersection,39626,39626,True
+Table 2,observable-controller-attributed,30704,30704,True
+Table 2,type-axis-defined MCE records,29677,29677,True
+manuscript v11,transition NO_CHANGE,116,116,True
+manuscript v11,transition ADDITION_ONLY,109,109,True
+manuscript v11,transition FUNCTION_REMOVED,80,80,True
+manuscript v11,transition SIGNATURE_CHANGED,39,39,True
+manuscript v11,ABI-assessable transitions,344,344,True
+manuscript v11,representative proxy records,189,189,True
+manuscript v11,decidable address comparisons,180,180,True
+manuscript v11,same address,130,130,True
+manuscript v11,beacon events excluded,12971,12971,True
+manuscript v11,beacon events before,29619,29619,True
+manuscript v11,all-proxy compatibility before count,6385,6385,True
+manuscript v11,all-proxy compatibility after count,6033,6033,True
+manuscript v11,all-proxy compatibility denominator,10745,10745,True
+manuscript v11,all-proxy compatibility before pct,59.42,59.42,True
+manuscript v11,all-proxy compatibility after pct,56.15,56.15,True
+manuscript v11,MCE rank Spearman after alignment,0.9986,0.9986,True
+manuscript v11,onlyOwner agreement numerator,62,62,True
+manuscript v11,onlyOwner agreement denominator,65,65,True
+manuscript v11,unresolved mechanisms/hooks identified,70,70,True
+manuscript v11,new addresses resolved in unresolved sample,0,0,True
+manuscript v11,Safe threshold = 1,1008,1008,True
+manuscript v11,Safe threshold >= 2,5489,5489,True
+manuscript v11,Timelock d = 0,71,71,True
+manuscript v11,Timelock 0 < d < 24,347,347,True
+manuscript v11,Timelock d = 24,478,478,True
+manuscript v11,Timelock 24 < d < 72,243,243,True
+manuscript v11,Timelock d = 72,136,136,True
+manuscript v11,Timelock 72 < d < 168,5,5,True
+manuscript v11,Timelock d >= 168,143,143,True
+Table 10 / Sect. 5.3,function-domain records,1098,1098,True
+Sect. 4.5 / Sect. 5.3,function-domain unique implementations,250,250,True
+Sect. 4.5.1 / Sect. 5.3,ABI prompt-audit records,100,100,True
+Sect. 4.5.1 / Sect. 5.3,ABI prompt-audit binary agreement,100,100,True
+Sect. 4.5.1 / Sect. 5.3,ABI prompt-audit collapsed multiclass agreement,87,87,True
+Sect. 4.5.1 / Sect. 5.3,owner-positive prompt-audit records,100,100,True
+Sect. 4.5.1 / Sect. 5.3,owner-positive confirmed-owner judgments,100,100,True
+Sect. 4.5.1 / Sect. 5.3,pipeline-negative prompt-audit records,100,100,True
+Sect. 4.5.1 / Sect. 5.3,pipeline-negative owner-gated judgments,11,11,True
+Sect. 4.5.1 / Sect. 5.3,pipeline-negative role-gated judgments,8,8,True
+Sect. 4.5.1,prompt-audit integrity-OK judgments,300,300,True
+manuscript v11,EOA multi-domain denominator,11667,11667,True
+manuscript v11,EOA heuristic full-match numerator,8814,8814,True
+manuscript v11,lineage compatibility numerator,3610,3610,True
+manuscript v11,lineage compatibility denominator,7364,7364,True
+manuscript v11,first-hop entities,14641,14641,True
+manuscript v11,first-hop candidate-MCE Gini,0.5819,0.5819,True
+manuscript v11,first-hop candidate-MCE N50,1320,1320,True
+manuscript v11,terminal entities,11996,11996,True
+manuscript v11,terminal candidate-MCE Gini,0.6307,0.6307,True
+manuscript v11,terminal candidate-MCE N50,819,819,True
+manuscript v11,activity-MCE Spearman,0.9953,0.9953,True
+manuscript v11,activity-MCE Top100 overlap,97,97,True
+manuscript v11,drop-single-domain-PBS Spearman,0.9931,0.9931,True
+manuscript v11,drop-single-domain-PBS Top100 overlap,96,96,True

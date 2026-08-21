@@ -1,0 +1,20 @@
+{
+  "impl_id": "I005",
+  "proxy_address": "0x87f229720ee2b7e004bca44f1a494f270b260485",
+  "impl": "0xe99935b1dab33ba19c94898d3ca7573b15ef527f",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "4a5d375b50ef370e9d4930342787365aeb971081e1866a17f724b35b3177129f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "QuantusVault",
+  "source_is_multifile": true,
+  "source_bytes": 215254,
+  "abi_sha256": "d8ce847a859033934bb624b5181648ddf175433ce6897aae42e9622f2b28db6a",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000015ee3141e69483cd8fe366f6092ab123fd04fa12"
+}

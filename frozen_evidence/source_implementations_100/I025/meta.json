@@ -1,0 +1,20 @@
+{
+  "impl_id": "I025",
+  "proxy_address": "0x87cf56f5888705bcbed82462a26e602306852e8b",
+  "impl": "0x73c76a8a6b1d49377d85d4adf213b28b069cf16e",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "ab749c7872d9b4e6090b2fa1618ea96e9078f2003cab7b911eb28a31f0a0e038",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "BubbleStaking",
+  "source_is_multifile": true,
+  "source_bytes": 50098,
+  "abi_sha256": "18576d767ea4bb3701c60c4110d84da531b97e4c02f7fd26d326f678f92145e3",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000009742702192a5292d3001dad58a58f426c954ea2a"
+}

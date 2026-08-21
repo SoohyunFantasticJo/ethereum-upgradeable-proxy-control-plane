@@ -1,0 +1,20 @@
+{
+  "impl_id": "I042",
+  "proxy_address": "0x861d6a03520fdf9d7b974a06161a151416362f2d",
+  "impl": "0x7265432765e4ecaec77c452b3c4beed6367f8325",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "6220ed536743276f5dc2c87b6177bedaafb5c3c6489f590eda26ce9545748691",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DelegationTracker",
+  "source_is_multifile": true,
+  "source_bytes": 57769,
+  "abi_sha256": "3527002952806b290e59b4c4abf443480594393af46986019222626d9cdaead8",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000fad69bd739c64cc8e3f1c3bb3b60fe4f160174cc"
+}

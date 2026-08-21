@@ -1,0 +1,12 @@
+{
+  "fp_id": "F010",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xd50c71394cd6c27918d77cfcf1945b9ab588650e",
+  "impl": "0x28a8a1f917a9f8895874e8138cb52d9dc3497081",
+  "domain": "Treasury",
+  "function": "withdraw",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "dd111f1af7551d26b58cd9c11250d4f8f26d9bdde8338c0ea116588497a8c00c",
+  "contract_name": "AllocatorVaultV3_3",
+  "abi_sha256": "98fe24deb21d2e3142061ea3f1560a0392761bb6a2be45cd20a5508ff4f60768"
+}

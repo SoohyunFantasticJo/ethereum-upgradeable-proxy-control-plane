@@ -1,0 +1,20 @@
+{
+  "impl_id": "I081",
+  "proxy_address": "0x6828b40960a7ef5ac8efc0e9a139ceeb91dc9ebf",
+  "impl": "0x6bdb94790bc8c1eef0b18db29966e624cf372615",
+  "domain": "Mint_Burn",
+  "function": "mintAdmin",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "6a40826baad97597c64f4a1258f4e6766ae43e70288e192388195c4663f0694d",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "Raccoons",
+  "source_is_multifile": true,
+  "source_bytes": 55596,
+  "abi_sha256": "d1b9f7beb25fb6dea8a4af2936eb65c335306ec46710216d82c7e74adaeabe8d",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "mintAdmin(address,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000006108c1efc9b14948d4822943c0e3ddd41195ba92"
+}

@@ -1,0 +1,8 @@
+domain,n_sampled,non_privileged,non_privileged_rate,non_privileged_ci,owner_gated_missed
+Mint_Burn,51,35,0.6863,[55.0–79.7%],2
+Treasury,21,13,0.619,[40.9–79.2%],1
+Pause,16,1,0.0625,[1.1–28.3%],7
+Oracle,4,3,0.75,[30.1–95.4%],0
+Bridge_Message,3,1,0.3333,[6.1–79.2%],0
+Fee_Parameter,3,0,0.0,[0.0–56.2%],1
+Ownership_Role,2,1,0.5,[9.5–90.5%],0

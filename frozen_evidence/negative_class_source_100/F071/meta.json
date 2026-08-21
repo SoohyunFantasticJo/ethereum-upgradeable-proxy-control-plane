@@ -1,0 +1,12 @@
+{
+  "fp_id": "F071",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xc5b07a55501014f36ec5d39d950a321439f6dd76",
+  "impl": "0x00463e35640fdec2b4ea7175bb882bb766b95c39",
+  "domain": "Mint_Burn",
+  "function": "preMint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "b01c2f46890b91f8e3698644944184eb5cd33b5c7912da76a18dd21132ede725",
+  "contract_name": "MetaMoja",
+  "abi_sha256": "5b2eef9e1644ea0f48e9189af40bbe22f9a21d7074d100938a7129551647ac79"
+}

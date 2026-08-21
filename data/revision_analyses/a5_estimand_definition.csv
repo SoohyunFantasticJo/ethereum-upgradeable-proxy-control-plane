@@ -1,0 +1,2 @@
+estimand,population,sampling_unit,sample_size_lineages,random_seed,total_transitions_in_sample,assessable_transitions,excluded_transitions,denominator_for_reported_rate,duplicate_removal,note
+state-changing interface-break rate,observed Upgraded events representing consecutive implementation pairs,unique lineage (direct proxy + unique beacon),200,42,690,344,346,344,"same (impl_old, impl_new) pair deduplicated; max 2 per lineage","34.6% is conditional on ABI availability, not a population-wide rate"

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I063",
+  "proxy_address": "0xc4181dc7bb31453c4a48689ce0cbe975e495321c",
+  "impl": "0x99d64871c9848fda3b3ff1ec2fc84033401ccd5b",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "949e5322940c5053ee6ae7a4fc3b017db89f39c948603c1647424c804b5229cc",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "InceptionVault_EL",
+  "source_is_multifile": true,
+  "source_bytes": 118296,
+  "abi_sha256": "04389bef7981864319b51203e593413f229a78c92ea0ee329ec459636f0a647f",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000008e6c8799b542e507bfddca1a424867e885d96e79"
+}

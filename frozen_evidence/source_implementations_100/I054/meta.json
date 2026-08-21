@@ -1,0 +1,20 @@
+{
+  "impl_id": "I054",
+  "proxy_address": "0xa73fb4f3a3f3889e41387973afc542fa06785981",
+  "impl": "0x428e901a2b293a3cb8b6f5ff9a4ae6ab8bd4c3a5",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "7c0ad0b0d03ab9dbe098211d9f8a65117d823b5528faaa368c6c80096167f1e8",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "PendleERC4626WithAdapterSY",
+  "source_is_multifile": true,
+  "source_bytes": 212353,
+  "abi_sha256": "10ec08e0578200ccd8406d06740a23f66f93d124457fe70ccf28b00f98fae739",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address,bool,bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000002ad631f72fb16d91c4953a7f4260a97c2fe2f31e"
+}

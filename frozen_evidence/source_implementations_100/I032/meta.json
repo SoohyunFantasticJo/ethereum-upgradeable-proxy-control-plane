@@ -1,0 +1,20 @@
+{
+  "impl_id": "I032",
+  "proxy_address": "0x8da875700e63a5ebbc72e6f1949b345f09199bd2",
+  "impl": "0xbe0cc18cc61e01d9a5f87ca4d446e6a5a46a6883",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "b3653f86f4f222cce25bbfde00cb85d677201a43080652560d1f772716d40d5e",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "TTRewards",
+  "source_is_multifile": true,
+  "source_bytes": 46447,
+  "abi_sha256": "b308a308ab47781d35efcf264701f8e3ce3c3b78ba9427c8814d655fb9019e67",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000fe07855a88ca3765031f9c647527586f16fc7a0f"
+}

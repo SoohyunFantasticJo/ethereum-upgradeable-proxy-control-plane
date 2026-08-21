@@ -1,0 +1,12 @@
+{
+  "fp_id": "F011",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x2bdbdb994fb7e7772eaa16ccc41430e095d0706a",
+  "impl": "0xe02a2ccadab3e071ec43c3ee350a79b7a09d8155",
+  "domain": "Mint_Burn",
+  "function": "burnBatch",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "6f58f75798e9afd79ff33136dc8b401ae67c219f603d6fdc19f7376e0e27e63c",
+  "contract_name": "SimpleSmartTrendVault",
+  "abi_sha256": "fba2236c8be3f71342bf7bf23c9fb8185dcecebecf597a97e5c6c0251ac3efe9"
+}

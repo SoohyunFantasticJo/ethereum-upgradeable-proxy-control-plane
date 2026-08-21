@@ -1,0 +1,20 @@
+{
+  "impl_id": "I039",
+  "proxy_address": "0x2be273b49404410c1cd7f5c605e9846e780afd21",
+  "impl": "0x60d847d937a1a77893f030fbfcf2b03b8f9dce8f",
+  "domain": "Mint_Burn",
+  "function": "setMaxSupplyForMint",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "9f8f5b1eb6be400254e8baa4b868f47f8283fc1cb2924e4a9dd52a4751d9dc70",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "CreepyFriends",
+  "source_is_multifile": true,
+  "source_bytes": 142001,
+  "abi_sha256": "8ee9236596b14ca57938abf5765701dc8a7118c11865c9796a92f94321c858a2",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setMaxSupplyForMint(uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000f3d0752e8b668191b47c127729d1213d062334d4"
+}

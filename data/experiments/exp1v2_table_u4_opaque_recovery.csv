@@ -1,0 +1,3 @@
+metric,count,denominator,rate_pct
+mechanism identified in source,70,120,58.3
+controller ADDRESS actually resolved,0,120,0.0

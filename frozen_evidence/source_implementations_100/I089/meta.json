@@ -1,0 +1,20 @@
+{
+  "impl_id": "I089",
+  "proxy_address": "0x292055a9b947646d49006eb051640717b84725e5",
+  "impl": "0x590c2fc9928cdfc98869c47a69015c4b908a5c49",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "29ffa7e8fb3e78b8c4390abb3c13c038c6c7a75037f4bb4f8ecfd42b2fccdd97",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "RevenueSplitFactory",
+  "source_is_multifile": true,
+  "source_bytes": 21702,
+  "abi_sha256": "bbf3ff9ee5d43e7ad8b73017ab36e2640aeaa842a6fb88b54434ec1a77ffa3e5",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000053dcccd6bc8c4e740bdd02f4db0a362902e767b0"
+}

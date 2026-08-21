@@ -1,0 +1,20 @@
+{
+  "impl_id": "I043",
+  "proxy_address": "0xe8e7a3073b79fc20b4c274f2cb2ca21151ac6831",
+  "impl": "0x25598594077e8f89404c318ab31e3ddf2fc76e94",
+  "domain": "Mint_Burn",
+  "function": "mintReservedTokens",
+  "proxy_type": "UUPS",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "013cb25b79a519597b22aadcfbaa4fd9546120281983ba6fd9e0684b6c2eb691",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "WealthCircle",
+  "source_is_multifile": true,
+  "source_bytes": 141489,
+  "abi_sha256": "8739d9fe6bc2d4472513747405e22ca943d091e831835a86442fe89a26164794",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "mintReservedTokens(uint8,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000669b08adce7f35ae23e458a605716847bd96f257"
+}

@@ -1,0 +1,8 @@
+gating_kind,label,n,pct_all,pct_evaluated
+OWNER,owner-gated,437,39.8,51.4
+EXCLUDED_STANDARD,standard AccessControl (excluded),248,22.6,
+MSGSENDER_CHECK,direct msg.sender check,167,15.2,19.6
+PUBLIC_UNGATED,public / ungated,140,12.8,16.5
+ROLE,role-gated,71,6.5,8.4
+OTHER_MODIFIER,other modifier,32,2.9,3.8
+UNCLEAR,unresolved,3,0.3,0.4

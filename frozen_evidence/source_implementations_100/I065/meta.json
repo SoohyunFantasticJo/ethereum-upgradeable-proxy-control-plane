@@ -1,0 +1,20 @@
+{
+  "impl_id": "I065",
+  "proxy_address": "0xdac306d72f48dbad805a11cbf7a512a277c084c9",
+  "impl": "0x2f712f52389bfb82963d47a2de3efad6f2963284",
+  "domain": "Mint_Burn",
+  "function": "updateMasterMinter",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "f0078ce1eb1a0469f9012914d9dc11c6ecaebf2d97dd3db2d0f51f9374b9f90f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "FiatTokenV2_1",
+  "source_is_multifile": true,
+  "source_bytes": 104369,
+  "abi_sha256": "b311aed3191debb6394dd1dd25a1840d0520c35784808e363e01e7f5a3310988",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "updateMasterMinter(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000d4b6543504df90faba649b80f8f669caffe0ad40"
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F097",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xf0b5b6126ec7ec4b12e52ce184a47d59bba752b0",
+  "impl": "0xb668497be5b320791099b740b5f6a75bce3ee306",
+  "domain": "Fee_Parameter",
+  "function": "setRateManager",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "a8508520572c8947629980d5a66cfe21cb29413e0a984a9271c9ac4a2dbe2be8",
+  "contract_name": "ZKCPool",
+  "abi_sha256": "83d50ef1afaf014a600d61edbe288792b92be756149de83549d45f278b263d1e"
+}

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I083",
+  "proxy_address": "0xf1376bcef0f78459c0ed0ba5ddce976f1ddf51f4",
+  "impl": "0x8a94866df557bb7fce88eff9917237286098e590",
+  "domain": "Mint_Burn",
+  "function": "setMintable",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "36f10fd39ce39326d40b73e3839039372a494d3c93e6a8465a0a784b351f3ada",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "RockXETH",
+  "source_is_multifile": true,
+  "source_bytes": 55714,
+  "abi_sha256": "cf9f670a4c78b58fb7a73c47fbdea64ec33cd63dc8b1a449aa6ce77acd815bc8",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setMintable(address,bool)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000aee017052df6ac002647229d58b786e380b9721a"
+}

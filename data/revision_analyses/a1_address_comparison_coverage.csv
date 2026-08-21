@@ -1,0 +1,2 @@
+total_records,excluded_standard,evaluated,address_comparable,address_comparable_rate_of_evaluated,note
+1098,248,850,442,0.52,"positive-only: the sample was drawn only from owner-classified records, so the false-positive rate was not measured"

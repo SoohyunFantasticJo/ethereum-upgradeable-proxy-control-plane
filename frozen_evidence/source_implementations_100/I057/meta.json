@@ -1,0 +1,20 @@
+{
+  "impl_id": "I057",
+  "proxy_address": "0x74efd06e318012cb89266f1af03a0520f694a674",
+  "impl": "0x9db8c107a4c2689ca2a63c88a7a4ebdf86398f59",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "09f45aa42a85e56cf0b70e393070bef62c7fe64ce172e2e0f3267aab6f2083a6",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "ElectroneumWrappedETN",
+  "source_is_multifile": true,
+  "source_bytes": 97321,
+  "abi_sha256": "752c1e98155d41fd820b3001d6bc4c101f279ac724fba70e658ca33f342dc1af",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "mint(address,uint256)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000f124d6a70c47d7334903769a39acc85f6cc47075"
+}

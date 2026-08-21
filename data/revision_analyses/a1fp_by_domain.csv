@@ -1,0 +1,8 @@
+domain,MSGSENDER_SPECIFIC,OWNER_GATED,PUBLIC_UNGATED,ROLE_GATED,SELF_SERVICE,total
+Mint_Burn,13,2,22,1,13,51
+Treasury,5,1,1,2,12,21
+Pause,5,7,1,3,0,16
+Oracle,0,0,3,1,0,4
+Bridge_Message,2,0,1,0,0,3
+Fee_Parameter,1,1,0,1,0,3
+Ownership_Role,1,0,1,0,0,2

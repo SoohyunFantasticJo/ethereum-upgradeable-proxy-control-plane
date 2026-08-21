@@ -1,0 +1,2 @@
+measure,n_sampled,n_decidable,n_confirmed,agreement_pct,wilson_ci,wrong_function_or_override,custom_gate,other_role_gated,inconclusive
+owner-gating positive agreement (item-by-item review),100,100,100,100.0,[96.3-100.0%],0,0,0,0

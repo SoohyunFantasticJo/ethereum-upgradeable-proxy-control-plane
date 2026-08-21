@@ -1,0 +1,12 @@
+fp_id,pattern,evidence
+F018,OR-combined modifier (owner OR other),modifier onlyOwnerOrAdmin { require(msg.sender == owner
+F056,OR-combined modifier (owner OR other),modifier onlyMintersOrOwner { require(minters[msg.sender]
+F069,OR-combined modifier (owner OR other),modifier onlyMintersOrOwner { require(minters[msg.sender]
+F073,body helper call (_checkOnlyOwner etc.),_requireOnlyOwner()
+F075,body helper call (_checkOnlyOwner etc.),_checkOnlyOwnerOrGuardian()
+F077,OR-combined modifier (owner OR other),modifier onlyRollupOrOwner { address rollupOwner = rollup.owner(); if (msg.sender != rollupOwner) revert }
+F079,OR-combined modifier (owner OR other),modifier onlyOwnerOrAdmin { if (!(owner() == _msgSender()
+F080,OR-combined modifier (owner OR other),modifier onlyAdminOrOwner { _validateAdminOrOwner(sender) }
+F082,body helper call (_checkOnlyOwner etc.),_checkOnlyOwnerOrGuardian()
+F083,OR-combined modifier (owner OR other),modifier onlyAdminOrOwner { _checkRolesOrOwner(ADMIN_ROLE) }
+F098,body helper call (_checkOnlyOwner etc.),_checkOnlyOwner()

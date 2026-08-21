@@ -1,0 +1,12 @@
+{
+  "fp_id": "F083",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x8ae82c0fecf6bd5ff05c24c5a5121fdbe1604ff2",
+  "impl": "0x045c05589ff983ef5db8d8ab1589ad42ebd215d1",
+  "domain": "Pause",
+  "function": "setPaused",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "1b85f2d05e39aff0a481c9f816af45ca64aa6a0f8c13ccc76ca852ffc835d85a",
+  "contract_name": "ERC20SwapEscrowV2UUPS",
+  "abi_sha256": "df911028f9589eb293e30d944f4617b8dfb5503dda5d7dcd1de882ea9a1e0e92"
+}

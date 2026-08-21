@@ -1,0 +1,12 @@
+{
+  "fp_id": "F095",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xda3cb1b836678255dda230c3853dc491296b2374",
+  "impl": "0x29c829792dba54d8532ad142e46cf929dc21f9a0",
+  "domain": "Oracle",
+  "function": "setPythOracle",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "26a0b30de499ed4e4e6a960bd053574345628ffc406c447053fb170dfdeddaa4",
+  "contract_name": "PythPriceProvider",
+  "abi_sha256": "87ef7d382fe5974e210c1d08f03340fefb2f377f9ab7e2f19a9c668837ecb722"
+}

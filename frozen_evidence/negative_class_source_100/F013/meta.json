@@ -1,0 +1,12 @@
+{
+  "fp_id": "F013",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0x80314d77e86d70a67126da86ec823f5fc018c010",
+  "impl": "0x58b8c376cbd6d57df0a5d495079f57b90fc82865",
+  "domain": "Oracle",
+  "function": "isOracleApprovedAllowEOA",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "e67639b70f49f5516af6c2fac038f3e7d28c58067f02f7e916c48e7cb29eaaa4",
+  "contract_name": "SmartCommitmentForwarder",
+  "abi_sha256": "78bf9f43c4f54113f4629ac92bf1ad963c6e2c6656a2bd99d84843ad6d916cbf"
+}

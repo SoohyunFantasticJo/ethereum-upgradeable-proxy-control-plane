@@ -1,0 +1,12 @@
+{
+  "fp_id": "F021",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xae03a16647824a4d80186c8c1837a3888ac17966",
+  "impl": "0x774ea6eaab1bd2ed8885c655907929fe0b5a738d",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "be129137bde78e4f127c7652b6a6f7deee8ac08bb608129f08273c0ff433d08f",
+  "contract_name": "CosmicGearsbyFrankMullerImpl",
+  "abi_sha256": "6b20a8f182d93520a173a1cde9318cfa5e1e959e20585dbfcf98d563238c6651"
+}

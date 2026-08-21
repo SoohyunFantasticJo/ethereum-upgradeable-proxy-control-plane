@@ -1,0 +1,12 @@
+{
+  "fp_id": "F066",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0xa9ad6830180f9c150349f2cecadd710586e35cb7",
+  "impl": "0x0a3a72b35bb62b12ca1d1610616f48aa6effda8b",
+  "domain": "Mint_Burn",
+  "function": "mint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "6c77565ecb6776b1b00c452a68997dfcb88662bdcd8153a8079029cc0ddba675",
+  "contract_name": "FractionalToken",
+  "abi_sha256": "efab6e3907755e30e03314cc6bcff87ac5c5ca6df9090e8af2d68f2dd753994f"
+}

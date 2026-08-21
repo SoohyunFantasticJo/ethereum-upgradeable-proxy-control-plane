@@ -1,0 +1,4 @@
+metric,n_controllers,gini,hhi,nakamoto_50,top20_share
+MCE (before),11996,0.6307,0.001854,819,0.1519
+MCE (after A4),11995,0.6241,0.001831,871,0.1484
+exposure,11996,0.6342,0.001871,796,0.1552

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I084",
+  "proxy_address": "0x868277d475e0e475e38ec5cda2d9c83b5e1d9fc8",
+  "impl": "0xdd23a50cf7503655283089b78c9369519de1c443",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "2af512876e7efef87cbb10344ed7db2047aa602991a0ac753faaed97f293544f",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "DToken",
+  "source_is_multifile": false,
+  "source_bytes": 49211,
+  "abi_sha256": "0b702139df9205c46313eb85a4cb2ed28bad6de2a4fbc73c874cd7e2531d2342",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000218c473dc036e77f9ec18b857cc872362964304f"
+}

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I087",
+  "proxy_address": "0x6ccff93746805649913be963dbfe58d7e0c14ff6",
+  "impl": "0xaf99899a43fc3e4a0d9ff82080321ededfa7a77e",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "a6f5240b03f1b56f449566bf7f62b3a62ee02103778197b77af54c3df59354a8",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "BPEGdBalancer",
+  "source_is_multifile": false,
+  "source_bytes": 41972,
+  "abi_sha256": "23e9acd3fd94b2797a710a3545b0f992e6c7685d52b0acd83742d52d118e8dbf",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x000000000000000000000000c062024809d24619543df83282cc01586c70d96f"
+}

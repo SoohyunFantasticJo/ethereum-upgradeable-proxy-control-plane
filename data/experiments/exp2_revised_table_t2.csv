@@ -1,0 +1,7 @@
+measure,count,denominator,rate_pct,cluster_bootstrap_ci
+non-view function removal,80,344,23.3,[18.5–28.4%]
+any breaking change,119,344,34.6,[28.7–41.3%]
+NO_CHANGE,116,344,33.7,
+ADDITION_ONLY,109,344,31.7,
+FUNCTION_REMOVED,80,344,23.3,
+SIGNATURE_CHANGED,39,344,11.3,

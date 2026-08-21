@@ -1,0 +1,5 @@
+comparison,agreement,denominator,rate_pct,ci_low,ci_high
+Transparent type,146,146,100.0,97.4,100.0
+Beacon type,31,31,100.0,89.0,100.0
+UUPS type,116,117,99.1,95.3,99.8
+Implementation address,289,289,100.0,98.7,100.0

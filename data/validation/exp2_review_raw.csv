@@ -1,0 +1,101 @@
+transition_id,prompt_class,confidence,claimed_n_removed,claimed_n_added,reason,source_file,actual_n_removed,actual_n_added,integrity_status
+T0001,MIXED_ADD_REMOVE,h,11,20,11 signature(s) were removed and 20 signature(s) were added,chunk_all.txt,11,20,OK
+T0002,MIXED_ADD_REMOVE,h,6,4,6 signature(s) were removed and 4 signature(s) were added,chunk_all.txt,6,4,OK
+T0003,MIXED_ADD_REMOVE,h,2,3,2 signature(s) were removed and 3 signature(s) were added,chunk_all.txt,2,3,OK
+T0004,MIXED_ADD_REMOVE,h,1,1,1 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,1,1,OK
+T0005,MIXED_ADD_REMOVE,h,7,1,7 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,7,1,OK
+T0006,MIXED_ADD_REMOVE,h,3,1,3 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,3,1,OK
+T0007,MIXED_ADD_REMOVE,h,2,1,2 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,2,1,OK
+T0008,FUNCTION_REMOVED,h,1,0,1 signature(s) were removed and none were added,chunk_all.txt,1,0,OK
+T0009,MIXED_ADD_REMOVE,h,1,1,1 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,1,1,OK
+T0010,MIXED_ADD_REMOVE,h,4,3,4 signature(s) were removed and 3 signature(s) were added,chunk_all.txt,4,3,OK
+T0011,FUNCTION_REMOVED,h,1,0,1 signature(s) were removed and none were added,chunk_all.txt,1,0,OK
+T0012,MIXED_ADD_REMOVE,h,2,8,2 signature(s) were removed and 8 signature(s) were added,chunk_all.txt,2,8,OK
+T0013,MIXED_ADD_REMOVE,h,3,1,3 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,3,1,OK
+T0014,MIXED_ADD_REMOVE,h,3,3,3 signature(s) were removed and 3 signature(s) were added,chunk_all.txt,3,3,OK
+T0015,MIXED_ADD_REMOVE,h,4,4,4 signature(s) were removed and 4 signature(s) were added,chunk_all.txt,4,4,OK
+T0016,MIXED_ADD_REMOVE,h,3,3,3 signature(s) were removed and 3 signature(s) were added,chunk_all.txt,3,3,OK
+T0017,FUNCTION_REMOVED,h,1,0,1 signature(s) were removed and none were added,chunk_all.txt,1,0,OK
+T0018,FUNCTION_REMOVED,h,1,0,1 signature(s) were removed and none were added,chunk_all.txt,1,0,OK
+T0019,MIXED_ADD_REMOVE,h,1,2,1 signature(s) were removed and 2 signature(s) were added,chunk_all.txt,1,2,OK
+T0020,FUNCTION_REMOVED,h,1,0,1 signature(s) were removed and none were added,chunk_all.txt,1,0,OK
+T0021,MIXED_ADD_REMOVE,h,18,22,18 signature(s) were removed and 22 signature(s) were added,chunk_all.txt,18,22,OK
+T0022,MIXED_ADD_REMOVE,h,2,1,2 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,2,1,OK
+T0023,MIXED_ADD_REMOVE,h,1,1,1 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,1,1,OK
+T0024,MIXED_ADD_REMOVE,h,5,1,5 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,5,1,OK
+T0025,MIXED_ADD_REMOVE,h,7,7,7 signature(s) were removed and 7 signature(s) were added,chunk_all.txt,7,7,OK
+T0026,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0027,MIXED_ADD_REMOVE,h,1,2,1 signature(s) were removed and 2 signature(s) were added,chunk_all.txt,1,2,OK
+T0028,MIXED_ADD_REMOVE,h,2,3,2 signature(s) were removed and 3 signature(s) were added,chunk_all.txt,2,3,OK
+T0029,MIXED_ADD_REMOVE,h,1,1,1 signature(s) were removed and 1 signature(s) were added,chunk_all.txt,1,1,OK
+T0030,MIXED_ADD_REMOVE,h,1,5,1 signature(s) were removed and 5 signature(s) were added,chunk_all.txt,1,5,OK
+T0031,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0032,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0033,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0034,MIXED_ADD_REMOVE,h,1,4,1 signature(s) were removed and 4 signature(s) were added,chunk_all.txt,1,4,OK
+T0035,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0036,MIXED_ADD_REMOVE,h,1,2,1 signature(s) were removed and 2 signature(s) were added,chunk_all.txt,1,2,OK
+T0037,MIXED_ADD_REMOVE,h,1,2,1 signature(s) were removed and 2 signature(s) were added,chunk_all.txt,1,2,OK
+T0038,SIGNATURE_CHANGED,h,2,2,2 removed and 2 added signature(s) retain the same function name(s),chunk_all.txt,2,2,OK
+T0039,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0040,SIGNATURE_CHANGED,h,2,2,2 removed and 2 added signature(s) retain the same function name(s),chunk_all.txt,2,2,OK
+T0041,MIXED_ADD_REMOVE,h,1,2,1 signature(s) were removed and 2 signature(s) were added,chunk_all.txt,1,2,OK
+T0042,SIGNATURE_CHANGED,h,2,2,2 removed and 2 added signature(s) retain the same function name(s),chunk_all.txt,2,2,OK
+T0043,MIXED_ADD_REMOVE,h,2,4,2 signature(s) were removed and 4 signature(s) were added,chunk_all.txt,2,4,OK
+T0044,MIXED_ADD_REMOVE,h,2,5,2 signature(s) were removed and 5 signature(s) were added,chunk_all.txt,2,5,OK
+T0045,MIXED_ADD_REMOVE,h,2,7,2 signature(s) were removed and 7 signature(s) were added,chunk_all.txt,2,7,OK
+T0046,MIXED_ADD_REMOVE,h,1,4,1 signature(s) were removed and 4 signature(s) were added,chunk_all.txt,1,4,OK
+T0047,SIGNATURE_CHANGED,h,1,1,1 removed and 1 added signature(s) retain the same function name(s),chunk_all.txt,1,1,OK
+T0048,SIGNATURE_CHANGED,h,2,2,2 removed and 2 added signature(s) retain the same function name(s),chunk_all.txt,2,2,OK
+T0049,SIGNATURE_CHANGED,h,2,2,2 removed and 2 added signature(s) retain the same function name(s),chunk_all.txt,2,2,OK
+T0050,MIXED_ADD_REMOVE,h,1,3,1 signature(s) were removed and 3 signature(s) were added,chunk_all.txt,1,3,OK
+T0051,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0052,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0053,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0054,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0055,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0056,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0057,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0058,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0059,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0060,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0061,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0062,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0063,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0064,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0065,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0066,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0067,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0068,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0069,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0070,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0071,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0072,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0073,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0074,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0075,NO_CHANGE,h,0,0,The non-view signature sets are identical,chunk_all.txt,0,0,OK
+T0076,ADDITION_ONLY,h,0,8,8 signature(s) were added and none were removed,chunk_all.txt,0,8,OK
+T0077,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0078,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0079,ADDITION_ONLY,h,0,3,3 signature(s) were added and none were removed,chunk_all.txt,0,3,OK
+T0080,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0081,ADDITION_ONLY,h,0,2,2 signature(s) were added and none were removed,chunk_all.txt,0,2,OK
+T0082,ADDITION_ONLY,h,0,2,2 signature(s) were added and none were removed,chunk_all.txt,0,2,OK
+T0083,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0084,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0085,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0086,ADDITION_ONLY,h,0,3,3 signature(s) were added and none were removed,chunk_all.txt,0,3,OK
+T0087,ADDITION_ONLY,h,0,2,2 signature(s) were added and none were removed,chunk_all.txt,0,2,OK
+T0088,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0089,ADDITION_ONLY,h,0,8,8 signature(s) were added and none were removed,chunk_all.txt,0,8,OK
+T0090,ADDITION_ONLY,h,0,7,7 signature(s) were added and none were removed,chunk_all.txt,0,7,OK
+T0091,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0092,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0093,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0094,ADDITION_ONLY,h,0,4,4 signature(s) were added and none were removed,chunk_all.txt,0,4,OK
+T0095,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0096,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK
+T0097,ADDITION_ONLY,h,0,7,7 signature(s) were added and none were removed,chunk_all.txt,0,7,OK
+T0098,ADDITION_ONLY,h,0,4,4 signature(s) were added and none were removed,chunk_all.txt,0,4,OK
+T0099,ADDITION_ONLY,h,0,12,12 signature(s) were added and none were removed,chunk_all.txt,0,12,OK
+T0100,ADDITION_ONLY,h,0,1,1 signature(s) were added and none were removed,chunk_all.txt,0,1,OK

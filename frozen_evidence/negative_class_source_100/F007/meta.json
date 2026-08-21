@@ -1,0 +1,12 @@
+{
+  "fp_id": "F007",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xe91e60bf51ea928518fd3e482c3ebc31e3b227ca",
+  "impl": "0x41eacd4f5d1d7df2657bee19ad988df5cfb14807",
+  "domain": "Mint_Burn",
+  "function": "burn",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "38083e1801d5c7b6310e8cca1d9b432da86cd22855e1c6cfd57d6df9a30ab9fc",
+  "contract_name": "UnikuraMembership",
+  "abi_sha256": "d81d4f6865d7c22ffde6152e34520c86b4f1906c37fecad4ce8ddf247491f5e3"
+}

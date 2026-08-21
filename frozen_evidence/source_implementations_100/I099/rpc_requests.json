@@ -1,0 +1,28 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "eth_call",
+    "params": [
+      {
+        "to": "0x9365c17b918ef2c2d66b7f92bcd617f726397727",
+        "data": "0x8da5cb5b"
+      },
+      "0x187a739"
+    ],
+    "_label": "proxy_owner()",
+    "_at": "2026-08-02T13:07:23.068378+00:00"
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "method": "eth_getStorageAt",
+    "params": [
+      "0x9365c17b918ef2c2d66b7f92bcd617f726397727",
+      "0xb53127684a568b3173ae13b9f8a6016e243e63b6e8ee1178d6a717850b5d6103",
+      "0x187a739"
+    ],
+    "_label": "admin_slot",
+    "_at": "2026-08-02T13:07:23.636832+00:00"
+  }
+]

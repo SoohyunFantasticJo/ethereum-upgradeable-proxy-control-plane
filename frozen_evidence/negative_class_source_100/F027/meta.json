@@ -1,0 +1,12 @@
+{
+  "fp_id": "F027",
+  "sample_group": "MSGSENDER_CHECK",
+  "proxy_address": "0xa4966da44b03b43a71826025f39d880de1f9cbeb",
+  "impl": "0x228818e932952144d8c6c674ce8bbc3dd8681ca8",
+  "domain": "Mint_Burn",
+  "function": "mintWithProof",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "d9d3dd3ff12a56d5255cd41fca6515181a5edcb4b57de127eb4684013536a960",
+  "contract_name": "ArtTokenUpgradeable",
+  "abi_sha256": "c84d0721faa840f64834e877cd88a251998f754e97fa23f6152a77caaf1e9459"
+}

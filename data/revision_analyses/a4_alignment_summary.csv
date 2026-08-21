@@ -1,0 +1,2 @@
+n_beacon_proxies,n_alignable,events_before_alignment,events_after_alignment,events_excluded,exclusion_rate,median_count_before,median_count_after,proxies_with_multiple_beacons
+5218,5218,29619,16648,12971,0.4379,4.0,1.0,0

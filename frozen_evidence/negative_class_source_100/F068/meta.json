@@ -1,0 +1,12 @@
+{
+  "fp_id": "F068",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x7154c18c6f37e8be33244a818034c326b5417c93",
+  "impl": "0xe31ecf67c4a2c27102a73c4c9e293766f865ad4e",
+  "domain": "Mint_Burn",
+  "function": "transferFromOrMint",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "229fd9656817c0870c1a4ac4a687f94f07b2eb7c88c690457e7588c5625580a9",
+  "contract_name": "ERC721Orderinbox",
+  "abi_sha256": "6c94ff6f8363785ce766ac3e4d03ff98a1c8baece5a60a8f5556a39ecdfa6393"
+}

@@ -1,0 +1,20 @@
+{
+  "impl_id": "I059",
+  "proxy_address": "0x5735e502d3568ddfadfc7a2fe4313b00f63d4f98",
+  "impl": "0xcb90454ad23d49ab43c24cb99a2b85c659b8e5a9",
+  "domain": "Ownership_Role",
+  "function": "transferOwnership",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "5c16b834f2c6d2948ad7b88bd437b9f2b45fbb8fb4165e9c0a47fe6b41e5c396",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "RoyaltiesRegistry",
+  "source_is_multifile": true,
+  "source_bytes": 100932,
+  "abi_sha256": "a6818ff317318171bf03d314c19348074a43bd6b20530b50a91a73ffc38445d2",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "transferOwnership(address)",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x00000000000000000000000060a59d7003345843be285c15c7c78b62b61e0d7c"
+}

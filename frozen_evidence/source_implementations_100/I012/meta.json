@@ -1,0 +1,20 @@
+{
+  "impl_id": "I012",
+  "proxy_address": "0x294258fa3e2905f38c7a605fd37ff18985a89d4a",
+  "impl": "0x322d01a9c7d89df29d1d9adcdc7f56fe92ba4115",
+  "domain": "Fee_Parameter",
+  "function": "setParameterAllowedValueBatch",
+  "proxy_type": "Transparent",
+  "snapshot_block": 25667385,
+  "pipeline_address_match_WITHHELD": true,
+  "source_sha256": "bc78b59f17c46a3437ae0d66105d125c7c378b3cb1cc21060d9c5a9f4b14a300",
+  "source_from": "local_cache",
+  "etherscan_contract_name": "AgentVaultManagerOFT",
+  "source_is_multifile": true,
+  "source_bytes": 228992,
+  "abi_sha256": "c40d458e821677d418414e1bd8412258881867cfe714e638b87ced9d141133f1",
+  "abi_from": "local_cache",
+  "canonical_function_signature": "setParameterAllowedValueBatch(address[],bytes4[],uint256[],bytes32[],bool[])",
+  "n_overloads_in_abi": 1,
+  "rpc_proxy_owner_raw": "0x0000000000000000000000009089ef7b48f3cdaec62ce83e05db15cce1dbee7d"
+}

@@ -1,0 +1,12 @@
+{
+  "fp_id": "F088",
+  "sample_group": "PUBLIC_UNGATED",
+  "proxy_address": "0x7e6e3efc9a69b06646a7227ddce396173129c98c",
+  "impl": "0x8ccd28b05cfc3d9082aaed8724753949b3531da3",
+  "domain": "Treasury",
+  "function": "withdrawCollateral",
+  "pipeline_gating_kind_WITHHELD": true,
+  "source_sha256": "41c3e681b31ae8ea9fa15f4acd9c84c1de633d26e6dcb70bc3fa7df88f37e68b",
+  "contract_name": "Core",
+  "abi_sha256": "19b567aa10f32a7233fbce180648020adee09f80e696a19e56900b1af36f02b6"
+}

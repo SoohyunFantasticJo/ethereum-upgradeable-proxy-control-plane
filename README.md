@@ -1,213 +1,32 @@
-# Replication Artifact
+# Online Resource 1
+## Administrative Control-Plane Security in Ethereum Upgradeable Proxies — A Large-Scale Measurement Study
 
-**Article:** Administrative Control-Plane Security in Ethereum Upgradeable Proxies: A Large-Scale Measurement Study  
-**Journal:** International Journal of Information Security  
-**Authors:** Soohyun Jo; Hoh Peter In
+**Journal** · International Journal of Information Security  
+**Authors** · Soohyun Jo and Hoh Peter In  
+**Corresponding author** · Hoh Peter In, Department of Computer Science and Engineering, Korea University, Seoul, Republic of Korea. Email: hoh_in@korea.ac.kr.
 
-This Git-ready package contains the frozen inputs, outputs, code, prompts, and
-numerical checks used for the manuscript. The exact paper snapshot should be
-identified by a Git release tag when the repository is published.
+**Supplement caption.** Frozen inputs, statistical routines, figure sources and reproducible aggregate checks for the v14 manuscript with the E13 authority audit. The source and state audit checks three components of the nominated authority on a stratified sample. The other analyses vary where proxy activity is grouped, compare original and re-queried candidate addresses, and determine how many histories had an opportunity for an ABI comparison.
 
----
+Run the commands below from the extracted supplement root. The full-archive option in a component README uses the published GitHub release ZIP from [v11.0](https://github.com/SoohyunFantasticJo/ethereum-upgradeable-proxy-control-plane/releases/tag/v11.0). Keep the archive intact. Paths with revision numbers preserve the scripts’ original directory layout. The computations use frozen observations or the archived counts identified below.
 
-## Layout
+### Manuscript results and how to reproduce them
 
-```
-sql/                  BigQuery queries for population construction
-src/                  Measurement pipeline
-  collect/            Event and activity collection
-  detect/             Proxy-type detection
-  resolve/            Controller resolution
-  metrics/            Score computation
-  history/            Upgrade lineage
-  report/             Table and figure generation
-  analysis/           Revision analyses
-  validation_tools/   Classification collection and verification
-config/               Event topics, storage slots, domain rules, example.env
-data/                 Row-level outputs and aggregate tables
-frozen_evidence/      Frozen inputs for the classification samples
-prompts/              Prompt templates, inputs as presented, and outputs
-manifests/            Sample and audit manifests
-expected_metrics/     Reported values checked against artifact outputs
-tests/                Structural, numerical, and classifier-reproduction checks
-docs/                 Reproduction notes for added analysis modules
-figures/              Figures
-```
-
----
-
-## Quick check
-
-```bash
-pip install -r requirements.txt
-python tests/smoke_test.py
-python tests/test_expected_metrics.py
-python tests/test_gating_classifier.py
-```
-
-`smoke_test.py` verifies directory structure, row counts of the row-level
-outputs, and the number of frozen evidence directories and prompt files.
-
-`test_expected_metrics.py` compares values reported in the manuscript
-against values recomputed from the artifact. Discrepancies are listed in
-`expected_metrics/paper_value_checks.csv` with both figures side by side.
-
-`test_gating_classifier.py` regenerates all 1,098 source-derived gating
-classifications from the complete 250-source subset and verifies zero mismatches
-against the frozen manuscript output.
-
----
-
-## Row-level outputs
-
-| File | Rows | Manuscript reference |
+| Location | Calculation and entry point | Expected result |
 |---|---|---|
-| `data/uups_source_diagnostic_240.csv` | 240 | UUPS authorization diagnostics |
-| `data/function_domain_diagnostic_1098.csv` | 1,098 | Automated source-level gating classifications |
-| `data/transitions_690.csv` | 690 | Implementation transitions |
-| `data/assessable_transitions_344.csv` | 344 | ABI-assessable implementation transitions used in Table 13 |
-| `data/controller_owner_address_comparison_189.csv` | 189 | Operational owner vs upgrade controller |
-| `data/negative_class_review_100.csv` | 100 | Prompt-assisted pipeline-negative audit |
-| `data/external_agreement_proxy_type.csv` | — | External cross-check, proxy type |
-| `data/external_agreement_controller_category.csv` | — | External cross-check, controller category |
-| `data/beacon_alignment_proxy_level.parquet` | — | Beacon reference-interval alignment |
-| `data/temporal_windows_proxy_level.parquet` | — | 30/90/365-day activity windows |
+| Table 3D/E and Table 14B | `python e13/check_e13.py` | 160 draws across seven paths. Of 150 nominations, 112 supported, ten contradicted and 28 undetermined. Ten beacon stops have no upstream nominee. On the 150 nominations the half-weight count stays at 42. On the 112 supported records it stays at 33. The checker recomputes arithmetic from archived aggregate tables. See [E13 audit and provenance](e13/README.md). |
+| Table 14A and §5.5 | `python revision_v14/wrapper_grouping.py --output grouping.csv` | Records and weights held fixed. Half-weight counts in order of the four baseline-weight rows: 1,320, 897, 1,236, 819. Complete comparisons are in `revision_v14/wrapper_grouping.csv`. |
+| Table 12C and §5.5 | `python revision_v14/source_recheck_grouping.py --output recheck.csv` | 189 selected and 180 decidable. Frozen final and re-queried upgrade candidate agree for 179. Across the 180 the half-weight counts are 51, 50 and 50. The 104 nested Transparent wrapper records give 31 under each rule. The accompanying README explains how to reconstruct the anonymous input from the public release. |
+| Table 13A | `python revision_v13/abi/paired_opportunity.py` | 3,610 flagged and 2,698 unflagged histories have documented comparison opportunities, 466 have only one verified step, and 590 remain undecided. This puts the comparable denominator between 6,308 and 6,898. The non-view fraction uses the 3,319 positives reported by the original full-cache run. |
+| Table 13A/B | `python revision_v13/abi/panel_crosswalk.py` | Of the same 100 selected comparisons, 49 are positive under both rules, 50 are negative under both, and one is positive only under the transition classifier. The primary 119/344 is the sum of the two positive transition classes. |
+| Table 13A, secondary score check | `python -B revision_v13/abi/portable/verify.py` | Independently recalculates ten pair-level summary fields and 22 complete-history fields on the included anonymous input. Among 71 complete histories, 34 history scores and seven composite weights change. |
+| Figure 7 and public path exclusions | `python revision_v13/address_grouping.py --output public_paths.csv` | Role exclusion: 1,299 to 803. Excluding the union of the three disputed paths: 1,331 to 819. Figure 7 distinguishes these public record calculations from its two historical fixed-block aggregates. |
+| Table 3, wrapper-source coverage | `python revision_v13/authority/wrapper_source_coverage.py --v11-zip /path/to/v11.zip` | The 11,845 Transparent wrapper records map to 6,707 distinct intermediary addresses. Zero are indexed as subjects of the release’s 250 archived implementation sources. |
+| §4.1, block-pinned collection | `python collection/check_fixed_block.py --v11-zip /path/to/v11.zip` | Applies the included patch in a temporary checkout and exercises the original collection entries with mocked transport. Checks block forwarding, resume isolation and block provenance. See `collection/README.md` for dependencies, installation and interpretation. |
+| Activity, regression, transition eligibility and unresolved-address scenarios | `offline_statistics/README.md` | Original record mappings, seeds, clustering, model specifications, commands and expected CSV files. Table 13B retains 651 eligible transitions, 344 assessable ones and 119 flags. |
+| Figures 1 through 8 | `python figure_sources/make_figures.py --output rebuilt_figures` | Eight vector PDFs generated from their shipped inputs. Source data and package versions are documented in `figure_sources/README.md`. |
 
-Aggregate tables are under `data/tables/`, `data/experiments/`,
-`data/validation/`, and `data/revision_analyses/`.
+The address-grouping scripts use pandas and NumPy. The portable ABI verifier and default aggregate-projection readers use the Python standard library. Reconstructing ABI opportunity cells from the underlying Parquet files requires the dependencies in `revision_v13/abi/README.md`. The original population ABI cache and final per-record validation membership are unavailable here. The published restricted counts of 1,200/730 and 867/511 can be plotted from the archived totals. The original fixed-block outcome totals do not identify individual members or provide a path-by-outcome cross-tabulation for the historical trace study. E13 adds source and state judgments on a separately drawn sample. Its aggregate tables support path-specific sample descriptions. The original population's common observation block remains unavailable. The 189-record address follow-up used block 25,667,393. The larger outcome assessment used block 25,290,492.
 
----
+### Evidence and disclosure
 
-## Data collection
-
-Processed Parquet inputs required to regenerate the reported tables and figures
-are included under `data/processed/`. Large raw chain extracts and API credentials
-are not redistributed. SQL recollection procedures are provided in `sql/`.
-
-Queries in `sql/` were extracted from the pipeline modules that issue them.
-Runtime substitutions appear as `{placeholders}`.
-
-| File | Produces |
-|---|---|
-| `collect_erc1967_candidates.sql` | Event candidates over the observation window |
-| `collect_activity.sql` | Direct transaction counts and unique callers |
-| `collect_upgrade_events.sql` | Upgrade, admin-change, and beacon-change events |
-| `collect_creation_blocks.sql` | Contract creation blocks |
-| `collect_recent_activity_and_beacon.sql` | Trailing-window activity; beacon reference intervals |
-
-Running these requires a Google Cloud project with BigQuery access, an
-archive-capable RPC endpoint, and a block-explorer API key. Copy
-`config/example.env` to `.env` and fill in the values.
-
----
-
-## Automated classification and prompt-assisted audits
-
-`data/function_domain_diagnostic_1098.csv` contains **1,098 automated
-source-level gating classifications** from 250 unique implementations. Release
-v11 includes the classifier implementation in
-`src/analysis/gating_classifier.py` and the complete verified-source subset in
-`data/gating_source_subset/source/`. The source-derived labels can be regenerated
-offline and checked with:
-
-```bash
-python src/analysis/gating_classifier.py
-python tests/test_gating_classifier.py
-```
-
-A successful run reproduces 1,098 records from 250 implementations with zero
-source-derived field mismatches. The automated labels produced the aggregate
-gating distribution and selected the owner-gated implementations used for the
-189-record deterministic source/RPC address comparison. They are not
-human-labeled ground truth.
-
-Three separate 100-record samples were audited with the service-displayed model
-label **Opus 5** under fixed prompt templates originally used for the audits, five records per chunk:
-
-- 100 ABI-difference records,
-- 100 automated owner-gating-positive records, and
-- 100 pipeline-negative records (50 `MSGSENDER_CHECK` and 50 `PUBLIC_UNGATED`).
-
-For international review, `prompts/templates/` and `prompts/inputs/` provide English translations prepared for international review of the original prompt materials, while `prompts/outputs/` and `data/validation/` provide English-translated rationale text with all structured labels, identifiers, copied fields, counts, and verdicts preserved. The translated prompts were not rerun. The
-automated or deterministic pipeline label was withheld from each audit prompt.
-A verification script checks copied identifiers and evidence fields; all 300
-audit judgments passed those integrity checks.
-
-The audits are model-assisted consistency diagnostics, not independent human
-validation. The provider-side model snapshot/API identifier, system context, and
-decoding parameters were not recorded, so generative rerun equivalence is not
-claimed. The package supports auditability through frozen prompts, inputs, outputs,
-and their links to evidence.
-
----
-
-## Reproduction scope
-
-Fully runnable from this artifact without external services:
-
-```bash
-python tests/smoke_test.py
-python src/report/make_framework_figure.py
-python src/report/make_figures.py
-python src/report/build_expected_metrics.py --check
-python tests/test_gating_classifier.py
-```
-
-These commands verify package structure, regenerate the conceptual framework and
-the seven data-dependent manuscript figures, recompute 69 manuscript checkpoints,
-and reproduce the 1,098 source-derived gating labels. A successful numerical check
-reports `mismatch: 0`, and the classifier check reports zero source-derived field
-mismatches.
-
-The artifact also includes the collection, classification, controller-resolution,
-history, and revision-analysis source modules used to produce the frozen outputs.
-The complete verified-source subset for the 250-implementation automated gating
-sample is redistributed, so the 1,098 source-derived labels are reproducible
-offline. The RPC-derived address-enrichment fields and the separate 189-record
-address follow-up remain snapshot-dependent; the live recollection procedure is
-provided in `src/analysis/address_recheck_189.py`, while the manuscript uses the
-frozen snapshot output.
-
-Other upstream stages are preserved for provenance rather than one-click full-
-population recollection: the complete source/ABI cache outside the 250-source
-subset, raw BigQuery exports, and archive-RPC responses are not redistributed.
-Their reduced analysis populations, sampled transitions, SQL recollection
-procedures, frozen evidence, and environment specification are included. Re-
-running those upstream stages requires BigQuery access, an archive-capable RPC
-endpoint, a block-explorer API key, and recollection of the excluded inputs listed
-in `data/excluded_inputs.json`.
-
-Sampling used `numpy.random.seed(42)`. Sample manifests are in `manifests/`.
-
----
-
-## Limitations
-
-- Role members cannot be enumerated for most implementations, so role-based
-  co-attribution is not measured.
-- ABI is unavailable for a substantial share of sampled transitions.
-- Address resolution is possible for a minority of domain functions.
-- Deployment block coverage is incomplete, and markedly lower for proxies
-  whose controller could not be resolved.
-- Controllers are observed at a single snapshot; event-time controllers are
-  not reconstructed for the full population.
-- An address does not establish organizational identity.
-- The automated gating classifier uses regular expressions and bounded brace matching rather than complete Solidity semantic analysis.
-
-
-## Manuscript analysis-set map
-
-The analysis sets are related but not nested. The standard-proxy union contains 39,701 records; the implementation-resolved PBS-eligible set contains 39,699; the controller-pipeline set contains 39,628; and their intersection contains 39,626. PBS figures use the 39,699-record PBS-eligible set, whereas controller and candidate-composite analyses use the 39,628-record controller-pipeline set. `data/tables/table_population_flow.csv` records the complete flow.
-
-## Citation and release
-
-The manuscript identifies this package as the public GitHub replication repository.
-Create the release tag `v11.0` for the submitted snapshot and provide the
-repository URL through the submission system. The source code, included processed
-inputs, frozen evidence, row-level outputs, and numerical checks define the released
-artifact snapshot.
-
-
-## English localization of prompt-assisted materials
-
-The prompt-assisted audits were originally conducted with non-English prompt text. For international review, this release provides English translations prepared for international review of all prompt templates, instantiated prompt files, model-output rationales, source-code comments, diagnostic messages, and explanatory data fields. Structured classifications, identifiers, copied evidence fields, counts, addresses, code snippets, and numerical results are unchanged. The translated prompts were not rerun; exact lexical or generative rerun equivalence is not claimed.
+The files in `revision_v13/authority/` include pooled outcomes and offline reducers for separately retained author-side observations. They can produce aggregate results if the corresponding original records become available. The source-coverage calculation uses the implementation-source index, and a match count of zero describes the contents of that index. Candidate identities and case-specific validation records are withheld pending source review and coordinated disclosure. The pre-existing public baseline contains administrative address keys for general population-level grouping.

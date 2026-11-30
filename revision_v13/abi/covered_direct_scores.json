@@ -1,0 +1,28 @@
+{
+  "frozen_implementation_abis": 190,
+  "qualifying_direct_histories_before_score_join": 71,
+  "covered_scored_direct_proxy_records": 71,
+  "distinct_ordered_implementation_sequences": 23,
+  "distinct_implementation_addresses_in_scored_histories": 45,
+  "adjacent_pair_occurrences": 86,
+  "all_function_flagged_pair_occurrences": 50,
+  "nonview_flagged_pair_occurrences": 14,
+  "all_function_flagged_records": 46,
+  "nonview_flagged_records": 12,
+  "all_function_max_absolute_residual_against_stored_scores": {
+    "mis": 0.0,
+    "csw": 0.0,
+    "mce": 0.0
+  },
+  "proxy_records_with_changed_MIS": 34,
+  "proxy_records_with_changed_CSW": 7,
+  "proxy_records_with_changed_MCE": 7,
+  "attributed_proxy_records": 42,
+  "attributed_proxy_records_with_changed_MIS": 27,
+  "attributed_proxy_records_with_changed_CSW": 0,
+  "attributed_proxy_records_with_changed_MCE": 0,
+  "distinct_controller_addresses": 39,
+  "controller_totals_changed": 0,
+  "controller_midranks_changed": 0,
+  "controller_spearman": 1.0
+}

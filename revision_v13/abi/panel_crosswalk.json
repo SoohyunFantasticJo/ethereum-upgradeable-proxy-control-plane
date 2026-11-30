@@ -1,0 +1,10 @@
+{
+  "pairs": 100,
+  "both_flagged": 49,
+  "neither_flagged": 50,
+  "only_table_13a_nonview": 0,
+  "only_table_13b_legacy": 1,
+  "table_13a_nonview": 49,
+  "table_13b_legacy": 50,
+  "panel_b_only_with_retained_readonly_selector": 1
+}

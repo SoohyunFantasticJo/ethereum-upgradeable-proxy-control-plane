@@ -1,0 +1,7 @@
+weight,address_grouping,address_count,gini,n50
+mce_lower_bound,first,14641,0.5818789297629448,1320
+mce_lower_bound,final,11996,0.630655832813593,819
+exposure_base,first,14641,0.5854895974001918,1284
+exposure_base,final,11996,0.6342096880764118,796
+mce_after,first,14641,0.5811495042586667,1329
+mce_after,final,11996,0.6297980115075803,825

@@ -1,0 +1,22 @@
+variable,group,n,median,mean,p_value
+upgrade_count,assessable,344,6.0,7.99,
+upgrade_count,eligible_unassessable,307,8.0,16.38,
+upgrade_count,excluded_same_impl,38,8.0,15.18,
+upgrade_count,excluded_missing_endpoint,1,2.0,2.0,
+upgrade_count,repeated_pair_(B only),1,6.0,6.0,
+upgrade_count,v11_pooled_non_assessable,346,8.0,16.21,
+upgrade_count,MWU assessable vs eligible_unassessable,651,,,1.0523893064979548e-06
+tx_count,assessable,344,534.0,6241.89,
+tx_count,eligible_unassessable,307,297.0,9559.66,
+tx_count,excluded_same_impl,38,297.0,13649.95,
+tx_count,excluded_missing_endpoint,1,187.0,187.0,
+tx_count,repeated_pair_(B only),1,16.0,16.0,
+tx_count,v11_pooled_non_assessable,346,297.0,9981.79,
+tx_count,MWU assessable vs eligible_unassessable,651,,,0.4324831618037529
+unique_callers,assessable,344,73.5,1417.97,
+unique_callers,eligible_unassessable,307,10.0,1889.62,
+unique_callers,excluded_same_impl,38,26.0,728.37,
+unique_callers,excluded_missing_endpoint,1,27.0,27.0,
+unique_callers,repeated_pair_(B only),1,2.0,2.0,
+unique_callers,v11_pooled_non_assessable,346,10.0,1756.7,
+unique_callers,MWU assessable vs eligible_unassessable,651,,,4.721182110439918e-11

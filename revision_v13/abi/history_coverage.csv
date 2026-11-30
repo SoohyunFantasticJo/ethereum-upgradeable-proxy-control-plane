@@ -1,0 +1,5 @@
+population,legacy_scored_histories,exactly_one_verified_step,one_step_direct,one_step_beacon,at_least_two_verified_steps,all_function_flagged,pct_flagged_legacy,pct_flagged_excluding_one_step
+all,7364,466,462,4,6898,3610,49.022,52.334
+events_2_3,4827,364,361,3,4463,1866,38.658,41.81
+events_4_9,2136,88,87,1,2048,1402,65.637,68.457
+events_10plus,401,14,14,0,387,342,85.287,88.372

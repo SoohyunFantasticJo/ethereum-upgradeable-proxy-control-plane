@@ -1,0 +1,6 @@
+panel_b_class,old_nonview_absent_new,retained_as_readonly,pairs
+ADDITION_ONLY,0,0,25
+FUNCTION_REMOVED,0,1,1
+FUNCTION_REMOVED,1,0,24
+NO_CHANGE,0,0,25
+SIGNATURE_CHANGED,1,0,25

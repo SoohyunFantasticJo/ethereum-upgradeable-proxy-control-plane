@@ -1,0 +1,9 @@
+final_outcome,records
+strict_differential_pass,21697
+additional_differential_revert,4968
+additional_structural,437
+rejected_tested_path,2186
+untestable_wrapper,413
+untestable_beacon,516
+designated_renunciation_address,70
+other_or_withheld,417

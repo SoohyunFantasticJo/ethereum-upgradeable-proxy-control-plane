@@ -1,0 +1,21 @@
+{
+  "legacy_histories": 7364,
+  "definitely_comparable_flagged": 3610,
+  "definitely_comparable_unflagged": 2698,
+  "witnessed_unflagged_direct": 2653,
+  "witnessed_unflagged_beacon": 45,
+  "definitely_unpaired_one_step": 466,
+  "remaining_unknown": 590,
+  "comparable_histories_min": 6308,
+  "comparable_histories_max": 6898,
+  "observed_all_function_flags": 3610,
+  "archived_nonview_flags": 3319,
+  "all_flag_pct_range": [
+    52.33,
+    57.23
+  ],
+  "nonview_flag_pct_range_conditional_on_archived_count": [
+    48.12,
+    52.62
+  ]
+}

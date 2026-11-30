@@ -1,0 +1,7 @@
+controller_type,n_proxies,pct
+EOA,17599,44.41
+UUPS-Opaque,8924,22.52
+Safe,6497,16.39
+Contract/Other,5015,12.66
+Timelock,1423,3.59
+DAO/Governor,170,0.43

@@ -1,0 +1,8 @@
+analysis,records,weight_share_of_full_pct,first_address_count,comparison_address_count,n50_first,n50_comparison
+full,30704,100.00,,,1320,819
+exclude_e4_n_p_d,29358,96.40,,,1192,737
+broad_e9_evidence,27102,89.63,,,1200,730
+strict_e9_pass,21697,71.16,,,867,511
+untestable_wrappers_at_first,30704,100.00,,,1320,824
+audit_nominated,150,0.487,141,138,42,42
+audit_confirmed,112,0.378,108,106,33,33

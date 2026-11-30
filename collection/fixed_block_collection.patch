@@ -1,0 +1,198 @@
+--- a/src/collect/rpc_client.py
++++ b/src/collect/rpc_client.py
+@@ -23,7 +23,46 @@
+ 
+ # Repo root = two levels up from this file (src/collect/rpc_client.py)
+ ROOT = Path(__file__).resolve().parents[2]
+-CACHE_DIR = ROOT / "data" / "raw" / "rpc"
++
++
++def block_tag(value):
++    """A numeric value pins state; an absent setting preserves the v11 default."""
++    if value is None:
++        return "latest"
++    text = str(value).strip()
++    if not text or text.startswith("-"):
++        raise ValueError("SNAPSHOT_BLOCK must be a non-negative block number")
++    number = int(text, 16 if text.lower().startswith("0x") else 10)
++    if number < 0:
++        raise ValueError("SNAPSHOT_BLOCK must be a non-negative block number")
++    return hex(number)
++
++
++SNAPSHOT_TAG = block_tag(os.environ.get("SNAPSHOT_BLOCK"))
++DATA = ROOT / "data"
++if SNAPSHOT_TAG != "latest":
++    DATA = DATA / "snapshots" / SNAPSHOT_TAG
++
++
++def cohort_cache(path, source):
++    """Separate pinned resume data across inputs, including runs on the same block."""
++    if SNAPSHOT_TAG == "latest":
++        return path
++    from hashlib import sha256
++    with open(source, "rb") as stream:
++        digest = sha256()
++        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
++            digest.update(chunk)
++    return path.parent / digest.hexdigest() / path.name
++
++
++def check_snapshot(frame):
++    if SNAPSHOT_TAG != "latest":
++        if "snapshot_block" not in frame or not frame["snapshot_block"].eq(SNAPSHOT_TAG).fillna(False).all():
++            raise ValueError("input requires classifier records from the configured snapshot block")
++
++
++CACHE_DIR = DATA / "raw" / "rpc"
+ CACHE_DIR.mkdir(parents=True, exist_ok=True)
+ 
+ DEFAULT_RPC = os.environ.get("ETH_RPC_URL", "https://ethereum-rpc.publicnode.com")
+@@ -45,6 +84,7 @@
+ class RPCClient:
+     def __init__(self, url: str | None = None, max_retries: int = 4, timeout: int = 20):
+         self.url = url or DEFAULT_RPC
++        self.block = SNAPSHOT_TAG
+         self.max_retries = max_retries
+         self.timeout = timeout
+         self._id = 0
+@@ -77,7 +117,7 @@
+     def get_code(self, address: str) -> str:
+         """Return bytecode hex. '0x' (or empty) means EOA / no contract."""
+         addr = to_checksum_address(address)
+-        return self._call("eth_getCode", [addr, "latest"])
++        return self._call("eth_getCode", [addr, self.block])
+ 
+     def is_contract(self, address: str) -> bool:
+         code = self.get_code(address)
+@@ -86,13 +126,13 @@
+     def get_storage_at(self, address: str, slot: str) -> str:
+         """Read a 32-byte storage slot. Returns 0x-prefixed 32-byte hex."""
+         addr = to_checksum_address(address)
+-        return self._call("eth_getStorageAt", [addr, slot, "latest"])
++        return self._call("eth_getStorageAt", [addr, slot, self.block])
+ 
+     def eth_call(self, to: str, data: str) -> str:
+         """Low-level eth_call. `data` is 0x-prefixed calldata (selector+args).
+         Returns 0x-prefixed return data, or raises RPCError on revert."""
+         addr = to_checksum_address(to)
+-        return self._call("eth_call", [{"to": addr, "data": data}, "latest"])
++        return self._call("eth_call", [{"to": addr, "data": data}, self.block])
+ 
+     def try_call(self, to: str, data: str):
+         """eth_call that returns None instead of raising (function may not exist).
+--- a/src/detect/run_detection.py
++++ b/src/detect/run_detection.py
+@@ -26,17 +26,13 @@
+ ROOT = Path(__file__).resolve().parents[2]
+ sys.path.insert(0, str(ROOT / "src"))
+ 
+-from collect.rpc_client import RPCClient  # noqa: E402
++from collect.rpc_client import DATA, SNAPSHOT_TAG, RPCClient, cohort_cache  # noqa: E402
+ from detect.proxy_slots import detect  # noqa: E402
+ 
+-CACHE = ROOT / "data" / "interim" / "proxy_detection" / "detection_cache.jsonl"
+-CACHE.parent.mkdir(parents=True, exist_ok=True)
+-
+-
+-def load_done() -> set[str]:
++def load_done(cache_path) -> set[str]:
+     done = set()
+-    if CACHE.exists():
+-        with open(CACHE) as f:
++    if cache_path.exists():
++        with open(cache_path) as f:
+             for line in f:
+                 try:
+                     done.add(json.loads(line)["proxy_address"].lower())
+@@ -48,7 +44,7 @@
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument("--input", default=str(ROOT / "data" / "pilot_proxies.csv"))
+-    ap.add_argument("--output", default=str(ROOT / "data" / "processed" / "proxies.parquet"))
++    ap.add_argument("--output", default=str(DATA / "processed" / "proxies.parquet"))
+     ap.add_argument("--delay", type=float, default=0.05, help="seconds between addresses")
+     ap.add_argument("--limit", type=int, default=None, help="process at most N new addresses")
+     args = ap.parse_args()
+@@ -57,7 +53,9 @@
+     print(f"RPC endpoint: {rpc.url}")
+ 
+     addrs = pd.read_csv(args.input)["address"].str.lower().tolist()
+-    done = load_done()
++    cache_path = cohort_cache(DATA / "interim/proxy_detection/detection_cache.jsonl", args.input)
++    cache_path.parent.mkdir(parents=True, exist_ok=True)
++    done = load_done(cache_path)
+     todo = [a for a in addrs if a not in done]
+     if args.limit:
+         todo = todo[: args.limit]
+@@ -65,7 +63,7 @@
+ 
+     t0 = time.time()
+     errors = 0
+-    with open(CACHE, "a") as cache:
++    with open(cache_path, "a") as cache:
+         for i, addr in enumerate(todo, 1):
+             try:
+                 rec = detect(rpc, addr)
+@@ -84,12 +82,14 @@
+ 
+     # consolidate cache -> parquet
+     rows = []
+-    with open(CACHE) as f:
++    with open(cache_path) as f:
+         for line in f:
+             r = json.loads(line)
+             if "error" not in r:
+                 rows.append(r)
+     df = pd.DataFrame(rows)
++    if SNAPSHOT_TAG != "latest":
++        df["snapshot_block"] = SNAPSHOT_TAG
+     Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+     df.to_parquet(args.output, index=False)
+     print(f"\nConsolidated {len(df):,} detected -> {args.output}")
+--- a/src/resolve/controller_resolver.py
++++ b/src/resolve/controller_resolver.py
+@@ -40,7 +40,7 @@
+ ROOT = Path(__file__).resolve().parents[2]
+ sys.path.insert(0, str(ROOT / "src"))
+ 
+-from collect.rpc_client import RPCClient, slot_to_address  # noqa: E402
++from collect.rpc_client import DATA, SNAPSHOT_TAG, RPCClient, check_snapshot, cohort_cache, slot_to_address  # noqa: E402
+ 
+ # function selectors (keccak[:4], verified)
+ SEL = {
+@@ -255,13 +255,13 @@
+     import pandas as pd
+ 
+     ap = argparse.ArgumentParser()
+-    ap.add_argument("--input", default=str(ROOT / "data" / "processed" / "proxies.parquet"))
+-    ap.add_argument("--output", default=str(ROOT / "data" / "processed" / "controllers.parquet"))
++    ap.add_argument("--input", default=str(DATA / "processed" / "proxies.parquet"))
++    ap.add_argument("--output", default=str(DATA / "processed" / "controllers.parquet"))
+     ap.add_argument("--delay", type=float, default=0.05)
+     ap.add_argument("--limit", type=int, default=None)
+     args = ap.parse_args()
+ 
+-    cache = ROOT / "data" / "interim" / "controller_resolution" / "controller_cache.jsonl"
++    cache = cohort_cache(DATA / "interim/controller_resolution/controller_cache.jsonl", args.input)
+     cache.parent.mkdir(parents=True, exist_ok=True)
+ 
+     done = set()
+@@ -273,6 +273,7 @@
+                 pass
+ 
+     df = pd.read_parquet(args.input)
++    check_snapshot(df)
+     # only resolve actual proxies (skip Custom/Opaque, EOA)
+     df = df[df["proxy_type"].isin(["Transparent", "UUPS", "Beacon"])]
+     todo = df[~df["proxy_address"].str.lower().isin(done)]
+@@ -302,6 +303,9 @@
+ 
+     rows = [json.loads(l) for l in open(cache) if '"error"' not in l]
+     out = pd.DataFrame(rows)
++    if SNAPSHOT_TAG != "latest":
++        out["snapshot_block"] = SNAPSHOT_TAG
++    Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+     out.to_parquet(args.output, index=False)
+     print(f"\nWrote {len(out):,} -> {args.output}")
+     print("\ncontroller_type distribution:")

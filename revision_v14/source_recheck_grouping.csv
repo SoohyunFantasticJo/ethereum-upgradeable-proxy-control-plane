@@ -1,0 +1,6 @@
+scope,records,same_frozen_final_rechecked_candidate,same_operational_owner_rechecked_candidate,different_frozen_first_final,first_addresses,first_n50,final_addresses,final_n50,rechecked_candidate_addresses,rechecked_candidate_n50
+all_decidable,180,179,130,107,176,51,174,50,174,50
+transparent_decidable,115,115,65,104,112,34,111,34,111,34
+transparent_proxyadmin_owner_recheck,104,104,64,104,101,31,100,31,100,31
+uups_source_onlyowner_decidable,63,62,63,1,62,17,62,17,62,17
+beacon_decidable,2,2,2,2,2,1,2,1,2,1
